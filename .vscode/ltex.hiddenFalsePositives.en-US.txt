@@ -1,0 +1,2 @@
+{"rule":"SEND_PRP_AN_EMAIL","sentence":"^\\QInstead of standing up and walking to their desk, you send them an email.\\E$"}
+{"rule":"MONTH_OF_XXXX","sentence":"^\\QAccording to Tim Berners-Lee, the inventor of HTML, only 70 World Wide Web servers existed at all in the entire world by May of 1993.\\E$"}
