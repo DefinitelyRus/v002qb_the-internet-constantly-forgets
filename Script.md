@@ -116,7 +116,7 @@ Basically, websites linked to other websites which helped discoverability across
 
 There were also hosting services like Geocities and Angelfire that allowed users to build and deploy their websites without hosting it on their own computers.
 
-And if you were one of these, you'd be labeled a "Webmaster".
+Whether or not you used these services or hosted by yourself, if you had built a website, you'd be called a "Webmaster".
 
 None of the websites back then had clean corporate designs.
 
@@ -149,7 +149,7 @@ Thankfully, the few that did think of it, managed to preserve quite a lot.
 - International Internet Preservation Consortium (IIPC)
 -->
 
-Even Google accidentally became a prominent archive tool when they'd cache a website that no longer existed some time after.
+Even Google accidentally became a prominent archive tool, albeit a temporary one, when they'd cache a website that no longer existed some time after.
 
 And that's particularly notable today because the internet as a whole has gotten so hard to search through!
 
@@ -166,7 +166,7 @@ There were plenty of cases as well where websites' domain names would change or 
 
 Remember, websites used to link to one another.
 
-When a site's hyperlink stopped working, at best, it led to a dead link, or worse, it linked to a hot 25-year-old near you.
+When a hyperlink to a site stopped working, at best, it led to a dead link, or worse, it linked to a hot 25-year-old near you.
 
 They weren't exactly *gone*, but access to them were reduced if not outright eradicated.
 
@@ -184,27 +184,13 @@ But unlike malls, *this* was a new frontier!
 
 We were literally in the forefront of the age of information, and we haven't had a single clue that we were in it until it was too late!
 
-## Commercial Internet
-
 Once we did realize its potential, corporations were **quick** to join the unseen gold rush.
 
-Remember the dot-com bubble?
-
-I don't; I wasn't alive yet.
-
-Simply having a dot com domain easily boosted a website's value, and therefore the product or service that resides in it.
-
-October 1994 also marked the first time a clickable banner ad existed, the same kind that you probably don't see today&mdash;because you have adblock on.
-
-(How did commercialization end up in lost/forgotten data, if it did at all?)
-
-<!-- TODO: Continue -->
-
----
+But while all that was happening, there was a *teeny-tiny* problem that was... slowly approaching.
 
 ## The Y2K
 
-As the turn of the millennium approached, a critical program began to surface&mdash;the Y2K bug.
+As the turn of the millennium approached, a critical problem began to surface&mdash;the Y2K bug.
 
 Remember those methods that banks used to squeeze data in hard drives?
 
@@ -258,6 +244,106 @@ So when they fail, we've got no choice to accept the losses.
 
 It should have served as a warning, but as we'll see later, you start question whether we really learned the right lesson.
 
+## Commercial Internet
+
+Remember the dot-com bubble?
+
+I don't; I wasn't alive yet.
+
+Simply having a dot com domain easily boosted a website's value, and therefore the product or service that resides in it.
+
+October 1994 also marked the first time a clickable banner ad existed, the same kind that you probably don't see today&mdash;because you have adblock on.
+<!-- TODO: Cite -->
+
+Among the biggest dot-coms at the time was Geocities.
+And just so we're not showcasing a one-off, we'll include Angelfire for good measure.
+
+See, both offered an early version of the *freemium* model.
+
+There's the free tier, which is usually good enough for most users.
+
+Angelfire added a banner ad at the top of every free webpage, but Geocities was actually ahead of its time as it accurately represents the modern internet.
+<!-- VIS: Angelfire site with one banner ad -->
+<!-- VIS: Geocities site littered with ads -->
+
+If you didn't want ads on your webpage, or if you wanted more storage or more advanced features, you'd have to pay for a subscription.
+
+Geocities in particular tried to turn itself into an early version of Shopify.
+
+I, for one, think this is fine!
+I mean, they gotta pay for those servers somehow.
+
+But as it turns out, those ads and subscriptions weren't even close to covering the costs of running the servers!
+
+They were only still afloat because of venture capital and corporate sponsorships.
+
+The end goal was never really to make the platforms profitable.
+They knew their sites had massive value, but not in cash.
+
+Lycos bought Angelfire in 1998 for 58 million dollars. <!-- TODO: Cite & verify -->
+Then, just a year later, Yahoo bought Geocities for 3.6 **billion** dollars in stocks. <!-- TODO: Cite -->
+
+<!-- VO: ??? -->
+Why would they buy these sites for so much when they're not even profitable?
+
+Surely they checked before even making an offer, right?
+
+<!-- VO: Rus -->
+That's a good point!
+
+While they didn't have profits, what they *did* have were many, **many** users.
+Which, to an acquiring company, is basically analogous to "humans whose wallets shall be extracted".
+
+What, did you think they bought a crippling company out of the goodness of their hearts?
+You must be new here!
+
+By law, a publicly-traded company is required to answer to its shareholders who, collectively *and* effectively, only care about growing their investment.
+
+If the shareholders don't believe the company is acting in *their* best interest&mdash;say, for example, that the CEO decided being unprofitable now meant better returns later&mdash;the shareholders could demand to get the CEO replaced, because the line must go up, and **only** up, no matter what.
+
+So thanks to Wall Street, the company essentially **has** to be soulless and driven *primarily* by profit!
+
+With Yahoo having invested billions on Geocities, you bet they'd monetize that thing to hell and back!
+Even more intrusive ads? Check.
+Prioritize subscriptions? Check!
+Selling your data? Check.
+
+And, surprise-surprise, Lycos did basically the same thing to Angelfire.
+
+Oh, that last part?
+Geocities was already doing that *before* Yahoo acquired them, so it was **never** truly free to begin with!
+<!-- Cite: https://www.ftc.gov/legal-library/browse/cases-proceedings/982-3015-geocities -->
+<!-- TEXT: They had a subscription tier as well before the acquisition, but I found them to be reasonable enough to not point out as a bad thing. -->
+
+In both cases, users felt that they've been tricked, that they've been backstabbed, and that they've been&mdash;quite possibly&mdash;bamboozled.
+So they left!
+
+In their attempts to capitalize on the userbase, all they got in the end were services that nobody wanted to use.
+
+It eventually became unsustainable to keep up&ndash; not that it was *ever* truly sustainable.
+
+Then, in 2009, Yahoo finally ripped the band-aid and killed Geocities altogether!
+Which meant that any webpages left unarchived... were gone forever.
+
+Angelfire still exists today but is nothing more than a husk of its former self.
+
+Even if *they* didn't pull a Thanos on user webpages, they do expire inactive accounts, along with the content associated with them.
+
+And even for **active** accounts, the content themselves weren't safe either.
+Media sites like Photobucket and Webshots ran on similar business models: burn money now, profit later&ndash; maybe.
+Most of them eventually either died or pulled some level 1 Mafia moves.
+Either way, the media they hosted are gone, even if the sites they were displayed on are still active.
+
+---
+
+Regardless of what platform died or how much they lost&ndash;
+
+Unsustainable Capitalism.
+**That's** what ultimately decimated our record of the early internet culture.
+*Millions* of users' self-expression gone overnight. Just like that.
+
+<!-- Add to list: Unsustainable Capitalism -->
+
 ---
 
 ## Proprietary/Dead Formats
@@ -282,13 +368,16 @@ Anandtech
 
 DPReview (revived)
 
-Video games (Supreme Commander? The Crew 2?)
+Video games (Supreme Commander? The Crew 2? Concorde?)
 StopKillingGames
 
+Limited-time events (Fortnite, Gachas)
 
-## Online Riots
+## User Actions
 
 Reddit boycott
+
+Unus Annus
 
 ## Legal action
 
