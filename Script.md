@@ -6,7 +6,7 @@
 
 It's a popular enough belief that grew because, once something hits the internet, someone somewhere is bound to make a copy of it, whether you like it or not.
 
-<!-- TODO: Write this lol -->
+<!-- TODO: Write this once all other sections are done -->
 
 ## The Beginning
 
@@ -244,7 +244,7 @@ So when they fail, we've got no choice to accept the losses.
 
 It should have served as a warning, but as we'll see later, you start question whether we really learned the right lesson.
 
-## Commercial Internet
+## Acquisitions
 
 Remember the dot-com bubble?
 
@@ -259,47 +259,45 @@ Among the biggest dot-coms at the time was Geocities.
 And just so we're not showcasing a one-off, we'll include Angelfire for good measure.
 
 See, both offered an early version of the *freemium* model.
+They had to pay for their Monster pallets somehow.
 
 There's the free tier, which is usually good enough for most users.
 
 Angelfire added a banner ad at the top of every free webpage, but Geocities was actually ahead of its time as it accurately represents the modern internet.
 <!-- VIS: Angelfire site with one banner ad -->
-<!-- VIS: Geocities site littered with ads -->
-
-If you didn't want ads on your webpage, or if you wanted more storage or more advanced features, you'd have to pay for a subscription.
+<!-- VIS: Geocities site littered with ads --> <!-- TEXT: /s -->
 
 Geocities in particular tried to turn itself into an early version of Shopify.
 
-I, for one, think this is fine!
-I mean, they gotta pay for those servers somehow.
+And if you didn't want ads on your webpage, or if you wanted more advanced features, you'd have to pay for a subscription.
 
-But as it turns out, those ads and subscriptions weren't even close to covering the costs of running the servers!
+I, for one, think this is fine!
+Again, those Monsters may be cheap, but the server guys aren't exactly easy to quench.
+
+As it turns out, those ads and subscriptions weren't even *close* to covering the costs of running the servers!
 
 They were only still afloat because of venture capital and corporate sponsorships.
 
 The end goal was never really to make the platforms profitable.
-They knew their sites had massive value, but not in cash.
+They knew their sites had massive value, but it wasn't in cash.
 
 Lycos bought Angelfire in 1998 for 58 million dollars. <!-- TODO: Cite & verify -->
 Then, just a year later, Yahoo bought Geocities for 3.6 **billion** dollars in stocks. <!-- TODO: Cite -->
 
-<!-- VO: ??? -->
 Why would they buy these sites for so much when they're not even profitable?
 
 Surely they checked before even making an offer, right?
 
-<!-- VO: Rus -->
-That's a good point!
-
 While they didn't have profits, what they *did* have were many, **many** users.
 Which, to an acquiring company, is basically analogous to "humans whose wallets shall be extracted".
+<!-- VIS: Inspect Element on Thesaurus.com: "User" = "Humans whose wallets shall be extracted" -->
 
 What, did you think they bought a crippling company out of the goodness of their hearts?
 You must be new here!
 
 By law, a publicly-traded company is required to answer to its shareholders who, collectively *and* effectively, only care about growing their investment.
 
-If the shareholders don't believe the company is acting in *their* best interest&mdash;say, for example, that the CEO decided being unprofitable now meant better returns later&mdash;the shareholders could demand to get the CEO replaced, because the line must go up, and **only** up, no matter what.
+If the shareholders don't believe the company is acting in *their* best interest&mdash;say, for example, that the CEO decided being unprofitable now, meant better returns later&mdash;the shareholders could demand to get the CEO replaced, because the line must go up, and **only** up, no matter what.
 
 So thanks to Wall Street, the company essentially **has** to be soulless and driven *primarily* by profit!
 
@@ -329,10 +327,41 @@ Angelfire still exists today but is nothing more than a husk of its former self.
 
 Even if *they* didn't pull a Thanos on user webpages, they do expire inactive accounts, along with the content associated with them.
 
-And even for **active** accounts, the content themselves weren't safe either.
+And even for **active** accounts *on active platforms*, the content themselves weren't safe either.
 Media sites like Photobucket and Webshots ran on similar business models: burn money now, profit later&ndash; maybe.
 Most of them eventually either died or pulled some level 1 Mafia moves.
 Either way, the media they hosted are gone, even if the sites they were displayed on are still active.
+
+### Modern Acquisition
+
+If you think this kind of thing is a relic of the decades past, you'd be dead wrong.
+
+In 2014, Purch bought a well-trusted publication and go-to tech forum, Anandtech.
+
+Now, this is actually a bit of a curveball because Purch was arguably a net good for Anandtech.
+
+What you didn't expect is that there's another curveball!
+While no one else bought Anandtech and tried to encrappify it...
+Someone bought the brand that owned it!
+<!-- VIS, Cite: https://www.mediapost.com/publications/article/324817/future-plc-acquires-purchs-b2c-brands-b2b-divisi.html -->
+<!-- Cite: https://futureplc.com/news/future-to-gain-us-market-leadership-with-proposed-acquisition-of-purchs-consumer-division/ -->
+
+Then, they found out that written media is not nearly as profitable as it once was, so they began cutting costs!
+<!-- Cite: https://arstechnica.com/gadgets/2024/08/anandtech-mainstay-of-computer-hardware-reviews-closes-after-27-years/ -->
+
+Future PLC, the company that acquired Purch, promised to keep the Anandtech archive indefinitely.
+And they sure did!
+They did keep it, and did so for a *not-definite* amount of time!
+
+Oh, you wanted to be able to *view* them?
+Ah, too bad, that's not what we promised~!
+
+Now, there's more to this exact story, but none of it really matters for our topic here.
+
+Twenty-seven years of high-quality articles about technology, was just gone!
+
+Thankfully, the archiving efforts were a lot more on it this time, so most&ndash;if not all Anandtech articles were republicized.
+If it weren't for them, we very well could have lost a wealth of information from this one website alone.
 
 ---
 
@@ -340,7 +369,9 @@ Regardless of what platform died or how much they lost&ndash;
 
 Unsustainable Capitalism.
 **That's** what ultimately decimated our record of the early internet culture.
-*Millions* of users' self-expression gone overnight. Just like that.
+*Millions* of users' self-expression.
+*Twenty-seven years* of high-quality articles.
+Gone overnight. Just like that.
 
 <!-- Add to list: Unsustainable Capitalism -->
 
@@ -356,28 +387,26 @@ Reboot Rewind
 
 Flash Games
 
-## Server/Website Shutdowns
+## Other Shutdowns
 
 MySpace
+why did MySpace die?
 
 Digg
-
-Amino? (idk if it still exists)
-
-Anandtech
-
-DPReview (revived)
+why did Reddit replace Digg?
 
 Video games (Supreme Commander? The Crew 2? Concorde?)
 StopKillingGames
 
+## Ephemeral by Design
+
 Limited-time events (Fortnite, Gachas)
+
+Unus Annus
 
 ## User Actions
 
 Reddit boycott
-
-Unus Annus
 
 ## Legal action
 
