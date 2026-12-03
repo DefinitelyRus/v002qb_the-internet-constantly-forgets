@@ -388,9 +388,65 @@ Gone overnight. Just like that.
 
 ---
 
+## Community Revivals
+
+<!-- VIS: Boxhead 2Play gameplay (flash game) -->
+
+'Kay, we're 4 items in, and I'm already getting exhausted from all the doom & gloom.
+
+I wanna take a bit of a break and show that, for some things, the internet really tries *not* to forget.
+
+DPReview was dragged out of Amazon's guillutine because someone cared enough to buy them another lease on life.
+
+And thanks to the online community, a lot of content was saved from becoming lost media.
+
+### Flash Games
+
+What you're seeing on screen right now was one of the many games I used to play since I was 18, the age I submitted when I was 7.
+
+It ran on Adobe Flash, which many of you would know, is gone-.
+
+This meant I suddenly couldn't play Boxhead on the school computer!
+This was a huge problem.
+What do you expect me to do, pay attention in class?!
+(scoff)
+
+To be fair, there were valid reasons behind this move.
+HTML5 and JavaScript were getting capable enough that you could make far more complex games without having to pay for a several-hundred-dollar license for Macromedia Flash...
+
+Of course, many just obtained it through... *alternative means*.
+But that wasn't the only reason to leave either.
+
+There were massive security vulnerabilities, and it performed so poorly that Steve Jobs himself published an article explaining why Apple doesn't allow Flash on their devices.
+<!-- TEXT: The original article is gone. More on this later. -->
+
+So, in late 2020, Adobe stopped supporting Flash entirely, and browsers followed suit soon after, leaving us with millions of unplayable Flash games.
+
+The online community obviously was **not** thrilled about this.
+<!-- VIS: https://www.reddit.com/r/webdev/comments/1qu7yqc/adobe_animate_formerly_flash_will_be_discontinued/ -->
+
+It didn't take long until efforts began to revive Flash games into existence.
+Some time later, Flash emulators like Ruffle and Flashpoint were usable enough that people could play Flash games again.
+
+### ReBoot
+
+<!-- TODO: Talk about Reboot Rewind -->
+
+This one's not entirely related to the internet, but I think it's worth including:
+
+ReBoot ReWind
+<!-- ps ReBoot ReWind is the documentary about the ressurection of ReBoot, and the efforts made to bring it back to a newer format directly from its master tapes -->
+
+<!-- TODO: Briefly talk about The Internet Archive, then transition to how even they are under active threat. -->
+
+<!-- TODO: Talk about other dying media formats, insert Thinking Different clip -->
+
+## Legal Action
+
 ## Proprietary/Dead Formats
 
-Reboot Rewind
+
+
 
 (formats that were obsoleted and forgotten because of the internet)
 
