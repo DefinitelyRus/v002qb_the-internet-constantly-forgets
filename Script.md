@@ -452,8 +452,6 @@ ReBoot ReWind
 
 (get more examples, ideally ones that were related to the internet)
 
-Flash Games
-
 ## Other Shutdowns
 
 MySpace
@@ -471,7 +469,9 @@ Limited-time events (Fortnite, Gachas)
 
 Unus Annus
 
-## User Actions
+## Deliberate Deletions
+
+Apple deleting 28 years of help articles
 
 Reddit boycott
 
