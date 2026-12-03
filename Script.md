@@ -361,13 +361,24 @@ Now, there's more to this exact story, but none of it really matters for our top
 Twenty-seven years of high-quality articles about technology, was just gone!
 
 Thankfully, the archiving efforts were a lot more on it this time, so most&ndash;if not all Anandtech articles were republicized.
-If it weren't for them, we very well could have lost a wealth of information from this one website alone.
 
----
+But what if nobody thought to archive it?
+It's just gone?
+Yeah!
+It's just gone.
+
+Don't get me wrong; acquisitions aren't necessarily a bad thing.
+
+DPReview, a digital photography website, was almost permanently closed under Amazon's ownership.
+Having heard of the news, Gear Patrol purchased DPReview and continued its operation.
+
+But realistically, that's the exception, not the norm.
+For every good acquisition story I could find, there are 20 others that weren't so lucky.
 
 Regardless of what platform died or how much they lost&ndash;
 
 Unsustainable Capitalism.
+
 **That's** what ultimately decimated our record of the early internet culture.
 *Millions* of users' self-expression.
 *Twenty-seven years* of high-quality articles.
