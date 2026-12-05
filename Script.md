@@ -388,7 +388,7 @@ Gone overnight. Just like that.
 
 ---
 
-## Obsolete Media
+## Media Formats
 
 <!-- VIS: Boxhead 2Play gameplay (flash game) -->
 
@@ -464,19 +464,40 @@ At the end of the day, dead formats remain as one of the challenges that keep th
 
 Although these are success stories, there are countless others that may never see the light of day again.
 
-## Legal action
+## Apple
 
 Apple suing archive organizations
 
-Other similar actions
+Apple deleting 28 years of help articles
+People afraid that the internet archive will be attacked again, so they start scraping it themselves
+
+<!-- list item: Legal action -->
+
+## Licenses
+
+Netflix and other streaming services geoblocking or deleting shows
+feat. licensing agreements
+
+Video games shut down cus of copyrighted content
+devs cite not worth maintaining
+StopKillingGames
+
+<!-- list item: Licensing issues -->
+
+## User revolt
+
+Digg
+why did users leave digg?
+
+Reddit boycott
 
 ## Other Shutdowns
 
 MySpace
-why did MySpace die?
+(why did MySpace die?)
 
 Digg
-why did Reddit replace Digg?
+(why did Reddit replace Digg?)
 
 Video games (Supreme Commander? The Crew 2? Concorde?)
 StopKillingGames
@@ -486,15 +507,6 @@ StopKillingGames
 Limited-time events (Fortnite, Gachas)
 
 Unus Annus
-
-## Deliberate Deletions
-
-Apple deleting 28 years of help articles
-
-Netflix and other streaming services geoblocking or deleting shows
-feat. licensing agreements
-
-Reddit boycott
 
 ---
 
