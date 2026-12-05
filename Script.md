@@ -388,17 +388,15 @@ Gone overnight. Just like that.
 
 ---
 
-## Community Revivals
+## Obsolete Media
 
 <!-- VIS: Boxhead 2Play gameplay (flash game) -->
 
-'Kay, we're 4 items in, and I'm already getting exhausted from all the doom & gloom.
+I wanna take a bit of a break from all this doom & gloom and show that, for some things, the internet really does at least *try* not to forget.
 
-I wanna take a bit of a break and show that, for some things, the internet really tries *not* to forget.
+We've already covered one example of this, with DPReview, which is more about websites.
 
-DPReview was dragged out of Amazon's guillutine because someone cared enough to buy them another lease on life.
-
-And thanks to the online community, a lot of content was saved from becoming lost media.
+What we probably don't think about enough is the very formats our media is built upon.
 
 ### Flash Games
 
@@ -412,7 +410,7 @@ What do you expect me to do, pay attention in class?!
 (scoff)
 
 To be fair, there were valid reasons behind this move.
-HTML5 and JavaScript were getting capable enough that you could make far more complex games without having to pay for a several-hundred-dollar license for Macromedia Flash...
+HTML5 and JavaScript were getting capable enough that you could make far more complex games without having to pay for a several-hundred-dollar license for Adobe Flash...
 
 Of course, many just obtained it through... *alternative means*.
 But that wasn't the only reason to leave either.
@@ -430,27 +428,47 @@ Some time later, Flash emulators like Ruffle and Flashpoint were usable enough t
 
 ### ReBoot
 
-<!-- TODO: Talk about Reboot Rewind -->
+But can you *watch* old shows again.
+What do you reckon happened to those?
 
-This one's not entirely related to the internet, but I think it's worth including:
+The exact formats they were recorded on varied, but the problem remains the same.
 
-ReBoot ReWind
-<!-- ps ReBoot ReWind is the documentary about the ressurection of ReBoot, and the efforts made to bring it back to a newer format directly from its master tapes -->
+ReBoot's master copy, for example, was recorded on D-1 tapes, a now-obsolete format that's now near impossible to access.
+Because D-1 playback machines are niche, expensive, and takes up the space of a large oven. <!-- See Bosch BTS DCR-300, DCR-500 -->
+The people who decided to keep them around now ask for exorbitant amounts knowing the importance of what they have.
 
-<!-- TODO: Briefly talk about The Internet Archive, then transition to how even they are under active threat. -->
+ReBoot was particularly notable because, in a time when computer-animated 3D renders lasted a few minutes at most, the show had a half-hour runtime **per episode**!
+Match that with good storytelling and an interesting premise, and you have yourself a show worth keeping in the history of media.
 
-<!-- TODO: Talk about other dying media formats, insert Thinking Different clip -->
+Now, this isn't entirely related to the internet given it was actually aired on TV, but I think it's worth mentioning because its restoration was aided in large part thanks to the support of the online community.
 
-## Legal Action
+There *were* copies of the show, but it was limited to compressed formats.
+It's kinda like watching here on YouTube&mdash;it gets the job done, but it's not exactly a 1:1 copy of the original.
 
-## Proprietary/Dead Formats
+It wasn't until the ReBoot ReWind team launched an effort to bring the show back in its original quality, even making a documentary to highlight why these efforts are so important.
 
+Mainframe Studios, the intellectual property owner behind ReBoot, granted the ReWind team access to the *original* D-1 master tapes with *zero* licensing cost.
 
+Despite that, it wasn't a cheap endeavor, nor a simple one.
 
+To actually play back those tapes, they had to source 3 D-1 tape decks from Germany and haul them all the way to Canada, which you can imagine is&ndash; **not cheap**-!
 
-(formats that were obsoleted and forgotten because of the internet)
+Then, they had to look for manuals and missing parts, and a specialist to actually work on the damn thing.
 
-(get more examples, ideally ones that were related to the internet)
+This whole project was **only** possible at all thanks to the monetary contributions from Telus Storyhive, their GoFundMe, and individual donations.
+
+---
+
+At the end of the day, dead formats remain as one of the challenges that keep the past stuck in the past.
+<!-- Add "Dead Formats" to the list -->
+
+Although these are success stories, there are countless others that may never see the light of day again.
+
+## Legal action
+
+Apple suing archive organizations
+
+Other similar actions
 
 ## Other Shutdowns
 
@@ -473,13 +491,10 @@ Unus Annus
 
 Apple deleting 28 years of help articles
 
+Netflix and other streaming services geoblocking or deleting shows
+feat. licensing agreements
+
 Reddit boycott
-
-## Legal action
-
-Apple suing archive organizations
-
-Other similar actions
 
 ---
 
