@@ -12,81 +12,50 @@ It's a popular enough belief that grew because, once something hits the internet
 
 <!-- TRANSITION CARD -->
 
-The internet escaped Area 51 around the 1970s when internet-connected computers became more widespread and accessible by the John Developers of the world.[^1]
+The internet escaped Area 51 around the 1970s when internet-connected computers became more widespread and accessible by the John Developers of the world.
+<!-- TEXT: *It did not actually come from Area 51... as far as I know. -->
 <!-- This is to imply that the technology was military-only up until this point. -->
+<!-- Cite: https://internethistory.org/early-internet/ -->
 
-We were already able to communicate directly from person to person.
-For those unaware of this phenomenon, this is called "talking".
+At this point, we were already able to communicate directly from human to human.
+For those unaware of this technology, this is called "talking".
+<!-- Cite: https://www.history.com/articles/early-humans-language -->
+<!-- This citation is supposed to be a joke, but it's valid anyway. -->
 
-Computers were also capable of transmitting data to another computer, although in a language humans don't understand... usually.
+Computers can do that too, just... in a language people don't understand.
 
-It wasn't until 1972 when they made the first form of email software that was capable of both reading **and sending** email.
+It wasn't until the early 1970s when the first send-and-receive email software was ready,
+pioneering what would eventually evolve into terminally online men pretending to be cute anime girls.
 
-This allowed humans to communicate to a computer, which communicates to another computer, which communicates to another human.[^1]
+This allowed humans to communicate through their computers, even if the two parties are miles apart!
 
-It made communication between researchers and developers **way** more efficient.
+It was revolutionary as modern standards such as IP over Avian Carriers won't have existed for a few more decades.
 
-Instead of talking to the person right next to you, you email them instead!
-What a marvelous technology indeed.
+Unlike IP over Avian Carriers, a major downside of the ARPANET email is its use of digital storage.
+While it is near-instantaneous and therefore far more convenient, the medium these messages are stored on are several magnitudes more expensive per character than traditional mail.
+<!-- Cite: https://www.retrowow.co.uk/social_history/70s/cost_1970_usa.php -->
+<!-- Cite: https://makeonepagers.com/blog/how-many-words-on-one-page -->
+<!-- VIS: 1970 New York Times newspaper -->
+<!-- TEXT: A New York Times Newspaper costed 83 today-cents, there were multiple pages, and it had printed stuff on it! -->
+<!-- VIS: Magnetic Tape -->
+<!-- TEXT: 31.5 today-dollars per 1000 words! -->
+<!-- TEXT (bottom): im obviously being fecitious here lol -->
 
-However, this apparent laziness was undeniably useful.
+Well, for banks, this was just cost of doing business; they did benefit quite a lot from this whole digital storage thing.
+But researchers? And, engineers? They're practically homeless compared to them.
+<!-- TEXT: /s -->
 
-Everyone wanted their hands on this technology!
-So they, too, can avoid talking to people.
+So, while they had their fancy new email technology, they actually couldn't afford to store more of their messages,
+because they had to prioritize saving "important" things like *scientific research*, and, *government secrets*.
+Ugh, who cares!
 
-Sent emails were stored in a centralized storage or delivered directly to the recipient's machine, then ultimately landing on a mail spool inside their mainframe.
+To be fair, if a conversation was important enough, they often fall back to older technology and print it on paper, making it *completely immune*... to water damage.
 
-These were massive machines&mdash;half mechanical, half electronic in nature.
-
-But storage was scarce and expensive, costing around 31.5 today-dollars *per **kilo**byte*.
-<!-- TEXT: Today-dollar = 1 USD in 2020. -->
-
-That might not sound like *that much* considering the technology back then, but consider this:
-
-If you have 5 megabytes allocated to all banking data, writing them verbatim would only allow you to record 38,000 of John A. Customer's records.
-<!-- TEXT: 1234567890; Johnathan Averaige Customer; $420,069.67; 1960/04/01; Active, Standard Account, No Hold, No Overdraft, Standard Charges -->
-<!-- TEXT: 38,461 records to be exact -->
-
-This assumes that all data in all records are of the same length&mdash;which, they are not.
-But to skip technical details about hard drives, let's just say it was not viable.
-<!-- NOTE: I am talking about data fragmentation. -->
-
-Don't get me wrong, 38,000 records is a lot, but cities tend to have slightly more than 38,000 people.
-<!-- Cite: https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/historical-population/nyc_total_pop_1900-2010.pdf -->
-<!-- VIS: nyc.gov NYC population count document. Reads 7.8 million residents. -->
-
-Truncating all data to a fixed length and only keeping the most important data like this allows you to store over 104 thousand records.
-<!-- TEXT: 1234567890John A Customer+00042006967600401ASNNS -->
-<!-- TEXT: 104,166 records to be exact -->
-
-Even adding back just the first two digits of the year results in over 4000 sad customers because you decided the 19 was too important.
-You don't want 4000 sad customers, do you?
-
-To be clear, 104 thousand records still won't cover for the population of New York City.
-But scale it up to a few more, higher capacity hard drives, suddenly, those 2 digits of savings start to matter a lot more.
-
-Banks were also notoriously risk-averse; data was often backed up to tape or paper, so there wasn't much concern from customers that their data would be lost.
-
-And those records were inherently private, so there wasn't much interest in keeping them around for public viewing anyway.
-
-In contrast to banks, researchers were **broke**.
-<!-- TEXT: i may or may not be exaggerating greatly -->
-
-Spending money on drives just to store chats?
-Who does that?
-Ewww!
-
-To be fair, if a conversation was important enough, it was often printed on paper, making it *completely immune*... to water damage.
-<!-- Verbal irony -->
-<!-- TEXT: Alternatively, stored onto magnetic tape. -->
-
-*But*, you bet most of them were considered ephemeral by design.
-
-If a message **were** to get lost, well, just send it again!
+And if it gets lost, well, just send it again!
 
 That's not to say it wasn't inconvenient, but it was a helluvalot better than walking across the room~!
 
-We don't know much of that yapping is worth anything to us today, but nonetheless, that marks one of the first losses of data attributable to the internet: Limitations of Technology
+We don't know much of that chitchat is worth anything to us today, but nonetheless, that marks one of the first losses of data attributable to the internet: Limitations of Technology
 
 <!-- Add "Limitations of Technology" to the list -->
 
