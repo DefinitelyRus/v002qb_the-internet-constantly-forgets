@@ -424,8 +424,3 @@ Unus Annus
 
 You don't browse websites anymore, you **use** them.
 
-Sources
-
-[^1]: Internet History - Early Internet: <https://internethistory.org/early-internet/>
-[^2]: Our world in Data - Historical price of computer memory and storage: <https://ourworldindata.org/grapher/historical-cost-of-computer-memory-and-storage/>
-[^3]: Internet History - Commercialization: <https://internethistory.org/commercialization/>
