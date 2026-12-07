@@ -147,63 +147,6 @@ We were **literally** in the forefront of the *age of information*, and we haven
 
 Once we **did** realize its potential, corporations were *quick* to join the unseen gold rush.
 
-
-## The Y2K
-
-As the turn of the millennium approached, a critical problem began to surface&mdash;the Y2K bug.
-
-Remember those methods that banks used to squeeze data in hard drives?
-
-It turns out that truncating the year would bite them in the ass.
-
-That's gotta hurt!
-
-To quote, "\[I\] was proud of the fact that I was able to squeeze a few elements of space out of my program by not having to put a 19 before the year. Back then, it was very important. \[...\] It never entered our minds that those programs would have lasted more than a few years."
-<!-- TODO: Cite -->
-
-A lot of engineers in the 90s weren't so restricted with compute and storage anymore, and as such, have actually already resolved the bug.
-
-The problem is that new systems still had to work with old systems that **did** still have the bug.
-
-System A received a record from System B, but the info was incomplete, so System A had to extrapolate.
-<!-- TEXT: "The Bite", "111487" -->
-
-Humans usually come pre-installed with Common Sense™, so they'll deduce that it's *probably* 1987.
-
-On the other hand, computers are *great* at being deterministic.
-9 plus 10 will **always** be 19&mdash;I'm sorry to break it to you.
-But when it's time to ask what 87 expands to, it'll just attach a 19 and call it a day, 'cus it's what the engineer told it to do.
-
-This bug was such a scare that people began stocking up on basic supplies and withdrew massive amounts from their banks.
-<!-- TODO: Cite -->
-
-Had it gone unresolved, some estimated that it would cost 400 to 600 **billion** dollars to fix.
-<!-- TODO: Cite -->
-
-By the turn of the century, most **have** fixed the issue, but not all of them.
-
-Some rental car companies began erraneously billing their customers and expiring perfectly valid accounts.
-<!-- TODO: Cite -->
-
-The US Naval Oberservatory accidentally made a time machine and jumped to the year 19,100.
-Unfortunately, *or* fortunately, it was just a broken clock display.
-<!-- TODO: Cite -->
-
-Nuclear power plants.
-Japan was spooked with only a minor warning error as a direct result of Y2K.
-What if it quietly affected the clock that ran their cooling system?
-It's not so fun now, is it?
-<!-- TODO: Cite -->
-
-We didn't exactly *lose* much data during this time.
-Hell, it wasn't even that related to the internet!
-In fact, it helped build sturdier systems!
-
-But I mention this because it serves as a great example of how reliant we've become on these systems!
-So when they fail, we've got no choice to accept the losses.
-
-It should have served as a warning, but as we'll see later, you start question whether we really learned the right lesson.
-
 ## Acquisitions
 
 Remember the dot-com bubble?
