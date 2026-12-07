@@ -69,9 +69,10 @@ Before the World Wide Web, you could only send virtual boobies to your employer 
 
 According to Tim Berners-Lee, the inventor of HyperText Markup Language&mdash;or, HTML for short&mdash;only **70** World Wide Web servers existed *at all* **in the entire world** in May of 1993.
 
-By the end of 1994, that number ballooned to over **10,000** servers.[^3]
+By the end of 1994, that number ballooned to over **10,000** servers.
+<!-- Cite: https://internethistory.org/commercialization/ -->
 
-Governments, corporations, and individuals alike used computers and the internet to send all kinds of media across the planet through the World Wide Web, made accessible by HTML.
+Governments, corporations, and individuals alike used the internet to send all kinds of media across the planet through the World Wide Web, made accessible by HTML.
 
 This was the early days of online web, so websites were largely read-only.
 
@@ -85,8 +86,6 @@ Basically, websites linked to other websites which helped discoverability across
 
 There were also hosting services like Geocities and Angelfire that allowed users to build and deploy their websites without hosting it on their own computers.
 
-Whether or not you used these services or hosted by yourself, if you had built a website, you'd be called a "Webmaster".
-
 None of the websites back then had clean corporate designs.
 
 Well, it's not like those existed back then, but that's kind of the point!
@@ -95,9 +94,7 @@ Each and every one of them had an identity, even corporate ones!
 
 As the technology evolved, along with more people learning to use them, the websites **themselves** evolved.
 
-Some stopped being view-only and became a little more interactible.
-
-They began implementing online purchases and sign-up forms.
+Some stopped being view-only and became a little more interactible, adding stuff like online purchases and sign-up forms.
 
 Some even launched online retail stores.
 Sound familiar?
@@ -105,11 +102,13 @@ Sound familiar?
 
 But the catch was, this evolution was itself a problem.
 
+Wait... whuh? Wuhduyumean?
+
 Everyone was so busy building their presence online that most didn't really ask if they should just be overwriting the old with the new.
 
-They were just building cool stuff, so it's fair that it didn't really cross their minds!
+It didn't really cross many people's minds cus, to them, it was nothing more than a cool new thing to tinker with.
 
-Thankfully, the few that did think of it, managed to preserve quite a lot.
+Thankfully, the few that *did* think of it, managed to preserve quite a lot.
 <!-- See:
 - The Internet Archive
 - The Royal Library of Sweden
@@ -118,31 +117,24 @@ Thankfully, the few that did think of it, managed to preserve quite a lot.
 - International Internet Preservation Consortium (IIPC)
 -->
 
-Even Google accidentally became a prominent archive tool, albeit a temporary one, when they'd cache a website that no longer existed some time after.
+That said, I'd wager most of them weren't and were simply lost to history.
 
-And that's particularly notable today because the internet as a whole has gotten so hard to search through!
+---
 
-Need a guide for some obscure product?
-Best hope it's not inside a Discord server.
+Besides them going offline, their domain names could also just change or expire!
 
-We may not have lost data, but we certainly can't access it.
+If another website linked to them and their domain name didn't work,
+at best, it led to a dead link,
+or worse, it linked to a hot 25-year-old near you.
 
-We'll talk about that in another video, so get subscribed.
+They didn't exactly vanish out of existence, but if you wanted to visit your neighbor and you found out they've moved out...
+Vanished, relocated&mdash;what's the difference, right?
+The result is the same!
+That neighbour would soon be forgotten.
 
-Besides the webpages that **were** archived, the rest were unfortunately just lost to history.
+---
 
-There were plenty of cases as well where websites' domain names would change or expire.
-
-Remember, websites used to link to one another.
-
-When a hyperlink to a site stopped working, at best, it led to a dead link, or worse, it linked to a hot 25-year-old near you.
-
-They weren't exactly *gone*, but access to them were reduced if not outright eradicated.
-
-Nonetheless, that site would soon be forgotten.
-
-Both this and the late arrival of archiving ultimately chalked up to the same culprit: Human Oversight
-
+The websites' rapid evolution, inaccessible domain names, and the late arrival of archiving efforts ultimately chalked up to the same culprit: Human Oversight
 <!-- Add "Human Oversight" to the list -->
 
 No one was really at fault~!
@@ -151,11 +143,10 @@ Going back to the mall analogy, it's not like you expect there to be photos of e
 
 But unlike malls, *this* was a new frontier!
 
-We were literally in the forefront of the age of information, and we haven't had a single clue that we were in it until it was too late!
+We were **literally** in the forefront of the *age of information*, and we haven't had a *single* clue that we were in it until it was too late!
 
-Once we did realize its potential, corporations were **quick** to join the unseen gold rush.
+Once we **did** realize its potential, corporations were *quick* to join the unseen gold rush.
 
-But while all that was happening, there was a *teeny-tiny* problem that was... slowly approaching.
 
 ## The Y2K
 
