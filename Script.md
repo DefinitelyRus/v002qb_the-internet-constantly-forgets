@@ -276,79 +276,75 @@ Gone overnight. Just like that.
 
 ## Media Formats
 
-<!-- VIS: Boxhead 2Play gameplay (flash game) -->
-
-I wanna take a bit of a break from all this doom & gloom and show that, for some things, the internet really does at least *try* not to forget.
-
-We've already covered one example of this, with DPReview, which is more about websites.
-
-What we probably don't think about enough is the very formats our media is built upon.
+<!-- TRANSITION -->
 
 ### Flash Games
 
-What you're seeing on screen right now was one of the many games I used to play since I was 18, the age I submitted when I was 7.
+<!-- VIS: Boxhead 2Play gameplay (flash game) -->
+
+What you're seeing on screen right now is one of the many games I used to play since I was 18, the age I submitted when I was 7.
 
 It ran on Adobe Flash, which many of you would know, is gone-.
 
 This meant I suddenly couldn't play Boxhead on the school computer!
 This was a huge problem.
 What do you expect me to do, pay attention in class?!
-(scoff)
 
 To be fair, there were valid reasons behind this move.
 HTML5 and JavaScript were getting capable enough that you could make far more complex games without having to pay for a several-hundred-dollar license for Adobe Flash...
 
 Of course, many just obtained it through... *alternative means*.
-But that wasn't the only reason to leave either.
 
-There were massive security vulnerabilities, and it performed so poorly that Steve Jobs himself published an article explaining why Apple doesn't allow Flash on their devices.
+There were also massive security issues, and it performed so poorly that Steve Jobs himself published an article explaining why Apple doesn't allow Flash on their devices.
+<!-- VIS: https://www.apple.com/hotnews/thoughts-on-flash/ (404) -->
 <!-- TEXT: The original article is gone. More on this later. -->
+<!-- Cite: https://abcnews.com/Technology/apples-steve-jobs-posts-public-letter-adobe-flash/story?id=10508997 -->
 
 So, in late 2020, Adobe stopped supporting Flash entirely, and browsers followed suit soon after, leaving us with millions of unplayable Flash games.
 
 The online community obviously was **not** thrilled about this.
 <!-- VIS: https://www.reddit.com/r/webdev/comments/1qu7yqc/adobe_animate_formerly_flash_will_be_discontinued/ -->
 
-It didn't take long until efforts began to revive Flash games into existence.
-Some time later, Flash emulators like Ruffle and Flashpoint were usable enough that people could play Flash games again.
+It didn't take long until people made Flash emulators that were usable enough that people could play Flash games again.
+<!-- See: Ruffle and Flashpoint -->
 
 ### ReBoot
 
 But can you *watch* old shows again.
 What do you reckon happened to those?
 
-The exact formats they were recorded on varied, but the problem remains the same.
+Not that many people outside of *Canada* heard of Reboot.
+<!-- Purposely mispronounce Canada as /ca-nay-dah/ -->
+<!-- VIS: Reddit failing to draw a maple leaf in r/place -->
 
-ReBoot's master copy, for example, was recorded on D-1 tapes, a now-obsolete format that's now near impossible to access.
-Because D-1 playback machines are niche, expensive, and takes up the space of a large oven. <!-- See Bosch BTS DCR-300, DCR-500 -->
-The people who decided to keep them around now ask for exorbitant amounts knowing the importance of what they have.
+It pioneered long-format computer animations that had a half-hour runtime **per episode**, in a time when such animations are limited to short music videos and commercials.
 
-ReBoot was particularly notable because, in a time when computer-animated 3D renders lasted a few minutes at most, the show had a half-hour runtime **per episode**!
-Match that with good storytelling and an interesting premise, and you have yourself a show worth keeping in the history of media.
+Mainframe Studios understood the ReBoot ReWind team's passion for restoring the show at its original quality,
+so they were granted access to the *original* D-1 master tapes with *zero* licensing cost.
 
-Now, this isn't entirely related to the internet given it was actually aired on TV, but I think it's worth mentioning because its restoration was aided in large part thanks to the support of the online community.
+However, Sony D-1 is a now-obsolete format that's decaying with each minute that passes.
 
-There *were* copies of the show, but it was limited to compressed formats.
-It's kinda like watching here on YouTube&mdash;it gets the job done, but it's not exactly a 1:1 copy of the original.
+And because D-1 playback machines are niche, heavy, and takes up the space of a damn oven, you'd be hard-pressed to find a working one for cheap!
 
-It wasn't until the ReBoot ReWind team launched an effort to bring the show back in its original quality, even making a documentary to highlight why these efforts are so important.
+So, they went and bought 3 of them from some guy in Germany and shipped them *all the way* to Canada.
+<!-- VIS: Bosch BTS DCR-300 & DCR-500 in Germany, flown to Vancouver, Canada. -->
+<!-- Linked video: LTT ReBoot ReWind video -->
 
-Mainframe Studios, the intellectual property owner behind ReBoot, granted the ReWind team access to the *original* D-1 master tapes with *zero* licensing cost.
+Then, they sourced all the missing parts and manuals, then got a specialist to repair and operate these machines.
 
-Despite that, it wasn't a cheap endeavor, nor a simple one.
+That's to say, **it wasn't cheap**!
 
-To actually play back those tapes, they had to source 3 D-1 tape decks from Germany and haul them all the way to Canada, which you can imagine is&ndash; **not cheap**-!
-
-Then, they had to look for manuals and missing parts, and a specialist to actually work on the damn thing.
-
-This whole project was **only** possible at all thanks to the monetary contributions from Telus Storyhive, their GoFundMe, and individual donations.
+This whole project, was **only** possible thanks to the contributions from Telus Storyhive, their GoFundMe, and various other donations.
 
 ---
 
-At the end of the day, dead formats remain as one of the challenges that keep the past stuck in the past.
-<!-- Add "Dead Formats" to the list -->
+So while *these* were success stories...
 
-Although these are success stories, there are countless others that may never see the light of day again.
+Dead formats.
+
+They remain as one of the problems that keep the past, *stuck* in the past.
+
+<!-- Add "Dead Formats" to the list -->
 
 ## Apple
 
