@@ -2,11 +2,22 @@
 
 ## Intro
 
-"The Internet Never Forgets"
+The Internet *Never* Forgets.
 
-It's a popular enough belief that grew because, once something hits the internet, someone somewhere is bound to make a copy of it, whether you like it or not.
+It sounds plausible enough-.
 
-<!-- TODO: Write this once all other sections are done -->
+Once you upload something to the internet, you might as well assume someone&mdash;or some*thing*&mdash;is going to save it!
+
+I mean, people get cancelled *all the time* for things they said or did, **years** ago!
+<!-- VIS: James Gunn 2008-2012 Tweets, resulting in a lost job and global backlash -->
+
+Or, some piece of info could lay dormant **for decades**, maybe in some *internal database*, then suddenly become a *critical piece* to some long-running mystery!
+<!-- VIS/Cite: https://www.npr.org/sections/thetwo-way/2018/04/27/606624218/in-hunt-for-golden-state-killer-investigators-uploaded-his-dna-to-genealogy-site -->
+<!-- VIS/Cite: https://www.latimes.com/local/lanow/la-me-golden-state-dna-match-20180427-story.html -->
+
+But at the same time... I can't help but feel like it couldn't be further from the truth.
+
+<!-- Slap "CONSTANTLY" sticky note on "Never" in "The Internet Never Forgets" -->
 
 ## The Beginning
 
