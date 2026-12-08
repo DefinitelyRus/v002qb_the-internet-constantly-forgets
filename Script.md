@@ -44,9 +44,13 @@ This allowed humans to communicate through their computers, even if the two part
 It was revolutionary as modern standards such as IP over Avian Carriers won't have existed for a few more decades.
 
 Unlike IP over Avian Carriers, a major downside of the ARPANET email is its use of digital storage.
+<!-- Cite 01-03: https://www.rfc-editor.org/info/rfc1149/ -->
+<!-- VIS: Pigeon holding a letter -->
+
 While it is near-instantaneous and therefore far more convenient, the medium these messages are stored on are several magnitudes more expensive per character than traditional mail.
-<!-- Cite 01-03: https://www.retrowow.co.uk/social_history/70s/cost_1970_usa.php -->
-<!-- Cite 01-04: https://makeonepagers.com/blog/how-many-words-on-one-page -->
+<!-- Cite 01-04: https://www.retrowow.co.uk/social_history/70s/cost_1970_usa.php -->
+<!-- Cite 01-05: https://makeonepagers.com/blog/how-many-words-on-one-page -->
+<!-- Cite 01-06: https://ourworldindata.org/grapher/historical-cost-of-computer-memory-and-storage -->
 <!-- VIS: 1970 New York Times newspaper -->
 <!-- TEXT: A New York Times Newspaper costed 83 today-cents, there were multiple pages, and it had printed stuff on it! -->
 <!-- VIS: Magnetic Tape -->
@@ -177,7 +181,8 @@ As it turns out, those ads and subscriptions weren't even **close** to covering 
 
 They were only still afloat because of corporate sponsorships!
 
-Yet, in 1999, Yahoo bought Geocities for 3.6 **billion** dollars in stocks. <!-- TODO: Cite -->
+Yet, in 1999, Yahoo bought Geocities for 3.6 **billion** dollars in stocks.
+<!-- Cite: https://www.cnet.com/tech/services-and-software/yahoo-buys-geocities/ -->
 
 <!-- VO: X -->
 
@@ -219,7 +224,9 @@ Which meant that any webpages left unarchived... were gone forever.
 
 ### Hotlinks & Embeds
 
-Angelfire, its competitor at the time, may still be around today but is nothing more than a husk of its former self.
+Angelfire, its competitor at the time, may have still been alive less than a year ago, but was nothing more than a husk of its former self.
+<!-- VIS: https://www.webdesignmuseum.org/gallery/angelfire-in-2026 -->
+<!-- VIS: https://web.archive.org/web/19990208011339/http://www.angelfire.com/ -->
 
 Even if *they* didn't pull a Thanos on user webpages, they still expire inactive accounts~, along with the content associated with them.
 
@@ -280,7 +287,8 @@ Gone overnight. Just like that.
 
 ### Flash Games
 
-<!-- VIS: Boxhead 2Play gameplay (flash game) -->
+<!-- VIS: Boxhead 2Play gameplay (flash game) https://www.y8.com/games/box_head_2play -->
+
 
 What you're seeing on screen right now is one of the many games I used to play since I was 18, the age I submitted when I was 7.
 
@@ -318,6 +326,7 @@ Not that many people outside of *Canada* heard of Reboot.
 <!-- VIS: Reddit failing to draw a maple leaf in r/place -->
 
 It pioneered long-format computer animations that had a half-hour runtime **per episode**, in a time when such animations are limited to short music videos and commercials.
+<!-- VIS: https://jacobweldon.com/rebootrewind, https://www.youtube.com/@ReBootRewindDoc -->
 
 Mainframe Studios understood the ReBoot ReWind team's passion for restoring the show at its original quality,
 so they were granted access to the *original* D-1 master tapes with *zero* licensing cost.
@@ -394,3 +403,4 @@ MySpace
 
 ## Outro
 
+...
