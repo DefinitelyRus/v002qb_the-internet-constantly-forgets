@@ -21,22 +21,23 @@ But at the same time... I can't help but feel like it couldn't be further from t
 
 ## The Beginning
 
-<!-- TRANSITION CARD -->
+<!-- TRANSITION -->
 
 The internet escaped Area 51 around the 1970s when internet-connected computers became more widespread and accessible by the John Developers of the world.
 <!-- TEXT: *It did not actually come from Area 51... as far as I know. -->
 <!-- This is to imply that the technology was military-only up until this point. -->
-<!-- Cite: https://internethistory.org/early-internet/ -->
+<!-- Cite 01-01: https://internethistory.org/early-internet/ -->
 
 At this point, we were already able to communicate directly from human to human.
 For those unaware of this technology, this is called "talking".
-<!-- Cite: https://www.history.com/articles/early-humans-language -->
+<!-- Cite 01-02: https://www.history.com/articles/early-humans-language -->
 <!-- This citation is supposed to be a joke, but it's valid anyway. -->
 
 Computers can do that too, just... in a language people don't understand.
 
 It wasn't until the early 1970s when the first send-and-receive email software was ready,
 pioneering what would eventually evolve into terminally online men pretending to be cute anime girls.
+<!-- Cite 01-01 -->
 
 This allowed humans to communicate through their computers, even if the two parties are miles apart!
 
@@ -44,8 +45,8 @@ It was revolutionary as modern standards such as IP over Avian Carriers won't ha
 
 Unlike IP over Avian Carriers, a major downside of the ARPANET email is its use of digital storage.
 While it is near-instantaneous and therefore far more convenient, the medium these messages are stored on are several magnitudes more expensive per character than traditional mail.
-<!-- Cite: https://www.retrowow.co.uk/social_history/70s/cost_1970_usa.php -->
-<!-- Cite: https://makeonepagers.com/blog/how-many-words-on-one-page -->
+<!-- Cite 01-03: https://www.retrowow.co.uk/social_history/70s/cost_1970_usa.php -->
+<!-- Cite 01-04: https://makeonepagers.com/blog/how-many-words-on-one-page -->
 <!-- VIS: 1970 New York Times newspaper -->
 <!-- TEXT: A New York Times Newspaper costed 83 today-cents, there were multiple pages, and it had printed stuff on it! -->
 <!-- VIS: Magnetic Tape -->
@@ -72,7 +73,7 @@ We don't know much of that chitchat is worth anything to us today, but nonethele
 
 ## World Wide Web
 
-<!-- TRANSITION CARD -->
+<!-- TRANSITION -->
 
 Before the World Wide Web, you could only send virtual boobies to your employer using ASCII art.
 
@@ -380,6 +381,8 @@ Although these are success stories, there are countless others that may never se
 
 ## Apple
 
+<!-- TRANSITION -->
+
 Apple suing archive organizations
 
 Apple deleting 28 years of help articles
@@ -387,7 +390,7 @@ People afraid that the internet archive will be attacked again, so they start sc
 
 <!-- list item: Legal action -->
 
-## Licenses
+## Because the bigwigs said so
 
 Netflix and other streaming services geoblocking or deleting shows
 feat. licensing agreements
@@ -398,40 +401,29 @@ StopKillingGames
 
 <!-- list item: Licensing issues -->
 
-## User revolt
+## Forum Saga
 
 Digg
 why did users leave digg?
 
 Reddit boycott
 
-## Other Shutdowns
+<!-- List item: User Revolt -->
 
-MySpace
-(why did MySpace die?)
-
-Digg
-(why did Reddit replace Digg?)
-
-Video games (Supreme Commander? The Crew 2? Concorde?)
-StopKillingGames
-
-## Ephemeral by Design
+## To be deleted was the point
 
 Limited-time events (Fortnite, Gachas)
 
 Unus Annus
 
----
+<!-- List item: Ephemeral by Design -->
 
----
+## MySpace
 
-> [!IMPORTANT]
-> From this point on, all text are not part of the final script.
+MySpace
+(why did MySpace die?)
 
----
+<!-- List item: Competition -->
 
-<!-- UNUSED DRAFTS -->
-
-You don't browse websites anymore, you **use** them.
+## Outro
 
