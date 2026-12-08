@@ -161,110 +161,89 @@ Once we **did** realize its potential, corporations were *quick* to join the uns
 
 ## Acquisitions
 
-Remember the dot-com bubble?
+<!-- TRANSITION -->
 
+Remember the dot-com bubble?
 I don't; I wasn't alive yet.
 
-Simply having a dot com domain easily boosted a website's value, and therefore the product or service that resides in it.
+Among the biggest dot-coms at the time was Geocities which had a freemium model.
 
-October 1994 also marked the first time a clickable banner ad existed, the same kind that you probably don't see today&mdash;because you have adblock on.
-<!-- TODO: Cite -->
+Sites was made with a free account were inundated with ads.
+Geocities was actually ahead of its time with this one, as it accurately represented the modern internet.
+<!-- VIS: Geocities site littered with ads -->
+<!-- TEXT: /s -->
 
-Among the biggest dot-coms at the time was Geocities.
-And just so we're not showcasing a one-off, we'll include Angelfire for good measure.
+As it turns out, those ads and subscriptions weren't even **close** to covering the expenses of running the servers!
 
-See, both offered an early version of the *freemium* model.
-They had to pay for their Monster pallets somehow.
+They were only still afloat because of corporate sponsorships!
 
-There's the free tier, which is usually good enough for most users.
+Yet, in 1999, Yahoo bought Geocities for 3.6 **billion** dollars in stocks. <!-- TODO: Cite -->
 
-Angelfire added a banner ad at the top of every free webpage, but Geocities was actually ahead of its time as it accurately represents the modern internet.
-<!-- VIS: Angelfire site with one banner ad -->
-<!-- VIS: Geocities site littered with ads --> <!-- TEXT: /s -->
+<!-- VO: X -->
 
-Geocities in particular tried to turn itself into an early version of Shopify.
+Wait, they're not even profitable!
+Why would anyone want to buy it?
+Surely, they checked before making an offer, right?
 
-And if you didn't want ads on your webpage, or if you wanted more advanced features, you'd have to pay for a subscription.
+<!-- VO: Rus -->
 
-I, for one, think this is fine!
-Again, those Monsters may be cheap, but the server guys aren't exactly easy to quench.
+Yeah, so... Geocities never really intended to become profitable.
+But they knew they had something corporations *really wanted*, so they just waited for a big enough offer, then sold out.
 
-As it turns out, those ads and subscriptions weren't even *close* to covering the costs of running the servers!
+That *something* was the *sheer volume* of users they had.
+Which, to an acquiring company, is basically synonymous to humans whose wallets shall be harvested.
+<!-- VIS: Inspect Element on Thesaurus.com: "User" = "Human whose wallet shall be harvested" -->
 
-They were only still afloat because of venture capital and corporate sponsorships.
-
-The end goal was never really to make the platforms profitable.
-They knew their sites had massive value, but it wasn't in cash.
-
-Lycos bought Angelfire in 1998 for 58 million dollars. <!-- TODO: Cite & verify -->
-Then, just a year later, Yahoo bought Geocities for 3.6 **billion** dollars in stocks. <!-- TODO: Cite -->
-
-Why would they buy these sites for so much when they're not even profitable?
-
-Surely they checked before even making an offer, right?
-
-While they didn't have profits, what they *did* have were many, **many** users.
-Which, to an acquiring company, is basically analogous to "humans whose wallets shall be extracted".
-<!-- VIS: Inspect Element on Thesaurus.com: "User" = "Humans whose wallets shall be extracted" -->
-
-What, did you think they bought a crippling company out of the goodness of their hearts?
+What, did you think they bought a crippling business out of the goodness of their hearts?
 You must be new here!
 
-By law, a publicly-traded company is required to answer to its shareholders who, collectively *and* effectively, only care about growing their investment.
+By law, a publicly-traded company is required to answer to its shareholders.
+<!-- TEXT: Not legal advice. -->
+<!-- TODO: Cite -->
 
-If the shareholders don't believe the company is acting in *their* best interest&mdash;say, for example, that the CEO decided being unprofitable now, meant better returns later&mdash;the shareholders could demand to get the CEO replaced, because the line must go up, and **only** up, no matter what.
+If the shareholders don't believe the company is acting in *their* best interest&mdash;
+say, for example, that the CEO decided to focus on long-term results, at the cost of short-term gains&mdash;
+the shareholders could demand for the CEO to be replaced, because the line **must** go up.
+
+So thanks to Wall Street, they're essentially **forced** to be soulless and driven *primarily* by profit.
+
+And since Yahoo is one such company, you **bet** their investment meant squeezing every penny out of Geocities.
 
 So thanks to Wall Street, the company essentially **has** to be soulless and driven *primarily* by profit!
 
-With Yahoo having invested billions on Geocities, you bet they'd monetize that thing to hell and back!
-Even more intrusive ads? Check.
-Prioritize subscriptions? Check!
-Selling your data? Check.
+Users, felt that they've been tricked, that they've been backstabbed, and that they've been&mdash;quite possibly&mdash;bamboozled.
+So they left-.
 
-And, surprise-surprise, Lycos did basically the same thing to Angelfire.
-
-Oh, that last part?
-Geocities was already doing that *before* Yahoo acquired them, so it was **never** truly free to begin with!
-<!-- Cite: https://www.ftc.gov/legal-library/browse/cases-proceedings/982-3015-geocities -->
-<!-- TEXT: They had a subscription tier as well before the acquisition, but I found them to be reasonable enough to not point out as a bad thing. -->
-
-In both cases, users felt that they've been tricked, that they've been backstabbed, and that they've been&mdash;quite possibly&mdash;bamboozled.
-So they left!
-
-In their attempts to capitalize on the userbase, all they got in the end were services that nobody wanted to use.
-
-It eventually became unsustainable to keep up&ndash; not that it was *ever* truly sustainable.
-
-Then, in 2009, Yahoo finally ripped the band-aid and killed Geocities altogether!
+Then, in 2009, Yahoo finally ripped the band-aid and killed Geocities altogether.
 Which meant that any webpages left unarchived... were gone forever.
 
-Angelfire still exists today but is nothing more than a husk of its former self.
+### Hotlinks & Embeds
 
-Even if *they* didn't pull a Thanos on user webpages, they do expire inactive accounts, along with the content associated with them.
+Angelfire, its competitor at the time, may still be around today but is nothing more than a husk of its former self.
 
-And even for **active** accounts *on active platforms*, the content themselves weren't safe either.
-Media sites like Photobucket and Webshots ran on similar business models: burn money now, profit later&ndash; maybe.
-Most of them eventually either died or pulled some level 1 Mafia moves.
-Either way, the media they hosted are gone, even if the sites they were displayed on are still active.
+Even if *they* didn't pull a Thanos on user webpages, they still expire inactive accounts~, along with the content associated with them.
 
-### Modern Acquisition
+And even for **active** accounts on **active** platforms, the content themselves aren't safe either.
+
+Media sites like Photobucket and Webshots ran on similar business models: burn money now, profit later&ndash; maybe-.
+
+Most of them eventually either died or pulled some level 1 Mafia moves. <!-- tried to coerce users into paying -->
+
+So now, you'll see forum threads from 13 years ago with dead links.
+<!-- VIS: https://linustechtips.com/topic/312-count-to-1000-with-pictures/ -->
+
+### Modern-day Acquisition
 
 If you think this kind of thing is a relic of the decades past, you'd be dead wrong.
 
-In 2014, Purch bought a well-trusted publication and go-to tech forum, Anandtech.
-
-Now, this is actually a bit of a curveball because Purch was arguably a net good for Anandtech.
-
-What you didn't expect is that there's another curveball!
-While no one else bought Anandtech and tried to encrappify it...
-Someone bought the brand that owned it!
+In 2018, Future PLC bought Purch, which owned a well-trusted publication and tech forum called Anandtech.
 <!-- VIS, Cite: https://www.mediapost.com/publications/article/324817/future-plc-acquires-purchs-b2c-brands-b2b-divisi.html -->
 <!-- Cite: https://futureplc.com/news/future-to-gain-us-market-leadership-with-proposed-acquisition-of-purchs-consumer-division/ -->
 
-Then, they found out that written media is not nearly as profitable as it once was, so they began cutting costs!
+Then, they found out that written media is not nearly as profitable as it once was, so they began cutting stuff.
 <!-- Cite: https://arstechnica.com/gadgets/2024/08/anandtech-mainstay-of-computer-hardware-reviews-closes-after-27-years/ -->
 
-Future PLC, the company that acquired Purch, promised to keep the Anandtech archive indefinitely.
+They promised to keep the Anandtech archive indefinitely.
 And they sure did!
 They did keep it, and did so for a *not-definite* amount of time!
 
@@ -282,26 +261,18 @@ It's just gone?
 Yeah!
 It's just gone.
 
-Don't get me wrong; acquisitions aren't necessarily a bad thing.
-
-DPReview, a digital photography website, was almost permanently closed under Amazon's ownership.
-Having heard of the news, Gear Patrol purchased DPReview and continued its operation.
-
-But realistically, that's the exception, not the norm.
-For every good acquisition story I could find, there are 20 others that weren't so lucky.
-
-Regardless of what platform died or how much they lost&ndash;
+---
 
 Unsustainable Capitalism.
 
-**That's** what ultimately decimated our record of the early internet culture.
-*Millions* of users' self-expression.
-*Twenty-seven years* of high-quality articles.
-Gone overnight. Just like that.
-
 <!-- Add to list: Unsustainable Capitalism -->
 
----
+**That's** what ultimately decimated our record of the early internet culture.
+
+*Millions* of users' self-expression.
+*Twenty-seven years* of high-quality articles.
+
+Gone overnight. Just like that.
 
 ## Media Formats
 
