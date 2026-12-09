@@ -367,6 +367,43 @@ The very containers we trust to keep our past, have left them, *stuck* in the pa
 
 <!-- TRANSITION -->
 
+Apple is an insanely influential company.
+
+They not only innovated and brought us the modern-day smartphone,
+they actively bring high-quality technology to the masses.
+
+They're not exactly the cheapest, and rarely the cutting-edge, but I'll be damned to find a bad Apple produ&ndash; oh.
+
+So, it's natural for people to wanna keep a record of everything they made and did, over the years.
+
+One such effort is the unofficial Apple archive by Sam Henri Gold.
+
+It contained a massive library of Apple ads, keynotes, press photos, and TV commercials, across decades.
+
+But, Apple being Apple, they demanded Squarespace and Vimeo to eradicate their old DMs from their platforms.
+
+---
+
+that site was shut down by Squarespace, its hosting provider, and the videos taken off of Vimeo.
+as they received a wave of DMCA takedown notices demanding that their copyrighted assets be removed from those platforms.
+
+
+While these archiving efforts usually just want to show the progression of their technology,
+that also means including the parts that they don't want the public to remember.
+
+So, they'd much prefer to be the ones in full control.
+
+It's especially bad that Apple does this, because, as Apple does, the rest of the industry tends to follow.
+
+In order protect their trademark, they've gotta prove that they consistently enforce their ownership of it by not allowing others to use it without explicit permission.
+<!-- is it copyright? trademark? patents? i dont remember -->
+Because once a precedent is set that others can just use it willy-nilly, it becomes far more difficult to defend once they do really need to defend it.
+
+Archivists playing guerilla warfare
+
+
+That was true *then*, and it's true *now*.
+
 Apple suing archive organizations
 
 Apple deleting 28 years of help articles
