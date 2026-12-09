@@ -15,7 +15,7 @@ Or, some piece of info could lay dormant **for decades**, maybe in some *interna
 <!-- VIS/Cite: https://www.npr.org/sections/thetwo-way/2018/04/27/606624218/in-hunt-for-golden-state-killer-investigators-uploaded-his-dna-to-genealogy-site -->
 <!-- VIS/Cite: https://www.latimes.com/local/lanow/la-me-golden-state-dna-match-20180427-story.html -->
 
-But at the same time... I can't help but feel like it couldn't be further from the truth.
+But at the same time... I can't help but feel like **this** couldn't be further, from the truth.
 
 <!-- Slap "CONSTANTLY" sticky note on "Never" in "The Internet Never Forgets" -->
 
@@ -192,8 +192,8 @@ Surely, they checked before making an offer, right?
 
 <!-- VO: Rus -->
 
-Yeah, so... Geocities never really intended to become profitable.
-But they knew they had something corporations *really wanted*, so they just waited for a big enough offer, then sold out.
+Yeah, so... Geocities never really wanted to become profitable<?>
+They knew they had something corporations *really wanted*, so they just waited for a big enough offer, then sold out.
 
 That *something* was the *sheer volume* of users they had.
 Which, to an acquiring company, is basically synonymous to humans whose wallets shall be harvested.
@@ -206,25 +206,24 @@ By law, a publicly-traded company is required to answer to its shareholders.
 <!-- TEXT: Not legal advice. -->
 <!-- TODO: Cite -->
 
-If the shareholders don't believe the company is acting in *their* best interest&mdash;
-say, for example, that the CEO decided to focus on long-term results, at the cost of short-term gains&mdash;
+**If** the shareholders don't believe the company is acting in *their* best interest&mdash;
+say, for example, that the CEO decided to lose money now to invest on long-term results&mdash;
 the shareholders could demand for the CEO to be replaced, because the line **must** go up.
 
-So thanks to Wall Street, they're essentially **forced** to be soulless and driven *primarily* by profit.
+They're essentially **forced** to be soulless and driven *primarily* by profit.
+Thanks, Wall Street.
 
 And since Yahoo is one such company, you **bet** their investment meant squeezing every penny out of Geocities.
-
-So thanks to Wall Street, the company essentially **has** to be soulless and driven *primarily* by profit!
 
 Users, felt that they've been tricked, that they've been backstabbed, and that they've been&mdash;quite possibly&mdash;bamboozled.
 So they left-.
 
 Then, in 2009, Yahoo finally ripped the band-aid and killed Geocities altogether.
-Which meant that any webpages left unarchived... were gone forever.
+Which meant that any webpages left unarchived... were gone for good.
 
 ### Hotlinks & Embeds
 
-Angelfire, its competitor at the time, may have still been alive less than a year ago, but was nothing more than a husk of its former self.
+Angelfire, its competitor at the time, may have still been alive less than a year ago, but even then, it was nothing more than a husk of its former self.
 <!-- VIS: https://www.webdesignmuseum.org/gallery/angelfire-in-2026 -->
 <!-- VIS: https://web.archive.org/web/19990208011339/http://www.angelfire.com/ -->
 
@@ -243,11 +242,11 @@ So now, you'll see forum threads from 13 years ago with dead links.
 
 If you think this kind of thing is a relic of the decades past, you'd be dead wrong.
 
-In 2018, Future PLC bought Purch, which owned a well-trusted publication and tech forum called Anandtech.
+In 2018, Future PLC bought Purch, which owned many assets, including a well-trusted publication and tech forum called Anandtech.
 <!-- VIS, Cite: https://www.mediapost.com/publications/article/324817/future-plc-acquires-purchs-b2c-brands-b2b-divisi.html -->
 <!-- Cite: https://futureplc.com/news/future-to-gain-us-market-leadership-with-proposed-acquisition-of-purchs-consumer-division/ -->
 
-Then, they found out that written media is not nearly as profitable as it once was, so they began cutting stuff.
+Then, they found out that, written media is not nearly as profitable as it once was, so they began cutting stuff.
 <!-- Cite: https://arstechnica.com/gadgets/2024/08/anandtech-mainstay-of-computer-hardware-reviews-closes-after-27-years/ -->
 
 They promised to keep the Anandtech archive indefinitely.
@@ -255,7 +254,7 @@ And they sure did!
 They did keep it, and did so for a *not-definite* amount of time!
 
 Oh, you wanted to be able to *view* them?
-Ah, too bad, that's not what we promised~!
+Too bad, that's not what we promised~!
 
 Now, there's more to this exact story, but none of it really matters for our topic here.
 
@@ -289,7 +288,6 @@ Gone overnight. Just like that.
 
 <!-- VIS: Boxhead 2Play gameplay (flash game) https://www.y8.com/games/box_head_2play -->
 
-
 What you're seeing on screen right now is one of the many games I used to play since I was 18, the age I submitted when I was 7.
 
 It ran on Adobe Flash, which many of you would know, is gone-.
@@ -321,39 +319,44 @@ It didn't take long until people made Flash emulators that were usable enough th
 But can you *watch* old shows again.
 What do you reckon happened to those?
 
-Not that many people outside of *Canada* heard of Reboot.
+Not that many people outside, the small country of *Canada*, have heard of Reboot&mdash;
 <!-- Purposely mispronounce Canada as /ca-nay-dah/ -->
 <!-- VIS: Reddit failing to draw a maple leaf in r/place -->
-
-It pioneered long-format computer animations that had a half-hour runtime **per episode**, in a time when such animations are limited to short music videos and commercials.
+a show that pioneered long-format computer animations, in a time when those are limited to short music videos and commercials.
 <!-- VIS: https://jacobweldon.com/rebootrewind, https://www.youtube.com/@ReBootRewindDoc -->
 
-Mainframe Studios understood the ReBoot ReWind team's passion for restoring the show at its original quality,
-so they were granted access to the *original* D-1 master tapes with *zero* licensing cost.
+Having understood the importance of it, a documentary named ReBoot ReWind was launched.
 
-However, Sony D-1 is a now-obsolete format that's decaying with each minute that passes.
+That became a larger undertaking, however, when they found out that the original master tapes were still with Mainframe Studios,
+who&mdash;might I add&mdash;granted them access with *zero* licensing cost.
 
-And because D-1 playback machines are niche, heavy, and takes up the space of a damn oven, you'd be hard-pressed to find a working one for cheap!
+**But**! Those D-1 tapes?
+They're *ancient*! And it probably stinks! I mean, those things are decaying by the minute!
+If they want that original captured, they're gonna have to move fast<?>, and they're gonna have to do it right.
 
-So, they went and bought 3 of them from some guy in Germany and shipped them *all the way* to Canada.
+Mainframe recommended that, they get the same Bosch machines the tapes were written with, to maximize their success,
+and because those machines are, themselves, decaying&mdash;not to mention, are niche, heavy, and are as large as an oven&mdash;you'd be hard-pressed to find one for cheap!
+
+But they bought 3 of them anyway from some guy in Germany, and shipped them *all the way* to Canada.
 <!-- VIS: Bosch BTS DCR-300 & DCR-500 in Germany, flown to Vancouver, Canada. -->
 <!-- Linked video: LTT ReBoot ReWind video -->
 
-Then, they sourced all the missing parts and manuals, then got a specialist to repair and operate these machines.
+Surprise-surprise, it wasn't quite time to start capturing yet.
+They got help from a vertically-challenged Canadian in sourcing parts and manuals, then got a specialist to repair and operate the machines.
 
 That's to say, **it wasn't cheap**!
 
-This whole project, was **only** possible thanks to the contributions from Telus Storyhive, their GoFundMe, and various other donations.
+This whole project, was **only** possible thanks to the contributions from Telus Storyhive, their GoFundMe, logistics help from Linus Media Group, and various donations.
 
 ---
 
-So while *these* were success stories...
+*These* are great success stories showing the *lengths* at which, online communities will go to, just to recover old media...
+But&ndash;
 
 Dead formats.
-
-They remain as one of the problems that keep the past, *stuck* in the past.
-
 <!-- Add "Dead Formats" to the list -->
+
+The very containers we trust to keep our past, have left them, *stuck* in the past.
 
 ## Apple
 
