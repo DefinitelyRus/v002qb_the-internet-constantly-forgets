@@ -57,12 +57,13 @@ While it is near-instantaneous and therefore far more convenient, the medium the
 <!-- TEXT: 31.5 today-dollars per 1000 words! -->
 <!-- TEXT (bottom): im obviously being fecitious here lol -->
 
-Well, for banks, this was just cost of doing business; they did benefit quite a lot from this whole digital storage thing.
+Well, for banks, this was just the cost of doing business; they did benefit quite a lot from this whole digital storage thing.
 But researchers? And, engineers? They're practically homeless compared to them.
 <!-- TEXT: /s -->
 
-So, while they had their fancy new email technology, they actually couldn't afford to store more of their messages,
-because they had to prioritize saving "important" things like *scientific research*, and, *government secrets*.
+So, while they had their fancy new email technology, they actually couldn't afford to store most of their messages.
+
+They had to prioritize saving "important" things like *scientific research*, and, *state secrets*&ndash;
 Ugh, who cares!
 
 To be fair, if a conversation was important enough, they often fall back to older technology and print it on paper, making it *completely immune*... to water damage.
@@ -116,9 +117,13 @@ Some even launched online retail stores.
 Sound familiar?
 <!-- VIS: 1999 Amazon: https://web.archive.org/web/19991013091817/http://amazon.com/ -->
 
-But the catch was, this evolution was itself a problem.
+But the catch was, this evolution was **itself** a problem.
+
+<!-- CUT MUSIC -->
 
 Wait... whuh? Wuhduyumean?
+
+<!-- PLAY MUSIC -->
 
 Everyone was so busy building their presence online that most didn't really ask if they should just be overwriting the old with the new.
 
@@ -133,17 +138,17 @@ Thankfully, the few that *did* think of it, managed to preserve quite a lot.
 - International Internet Preservation Consortium (IIPC)
 -->
 
-That said, I'd wager most of them weren't and were simply lost to history.
+That said, I'd wager most of them weren't archived, and were simply lost to history.
 
 ---
 
 Besides them going offline, their domain names could also just change or expire!
 
-If another website linked to them and their domain name didn't work,
+If another website linked *to* them and their domain name didn't work,
 at best, it led to a dead link,
 or worse, it linked to a hot 25-year-old near you.
 
-They didn't exactly vanish out of existence, but if you wanted to visit your neighbor and you found out they've moved out...
+They didn't exactly vanish out of existence, but like, if you wanted to visit your neighbor, and you found out they've moved out...
 Vanished, relocated&mdash;what's the difference, right?
 The result is the same!
 That neighbour would soon be forgotten.
@@ -157,7 +162,7 @@ No one was really at fault~!
 
 Going back to the mall analogy, it's not like you expect there to be photos of every store every few weeks to see how it evolves&mdash;it's just not reasonable!
 
-But unlike malls, *this* was a new frontier!
+But unlike malls, **this** was a new frontier!
 
 We were **literally** in the forefront of the *age of information*, and we haven't had a *single* clue that we were in it until it was too late!
 
