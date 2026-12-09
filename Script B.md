@@ -1,0 +1,425 @@
+# The Internet Constantly Forgets
+
+## Intro
+
+"The Internet Never Forgets"
+
+It's a popular enough belief that grew because, once something hits the internet, someone somewhere is bound to make a copy of it, whether you like it or not.
+
+<!-- TODO: Write this once all other sections are done -->
+
+## The Beginning
+
+<!-- TRANSITION CARD -->
+
+The internet escaped Area 51 around the 1970s when internet-connected computers became more widespread and accessible by the John Developers of the world.
+<!-- TEXT: *It did not actually come from Area 51... as far as I know. -->
+<!-- This is to imply that the technology was military-only up until this point. -->
+<!-- Cite: https://internethistory.org/early-internet/ -->
+
+At this point, we were already able to communicate directly from human to human.
+For those unaware of this technology, this is called "talking".
+<!-- Cite: https://www.history.com/articles/early-humans-language -->
+<!-- This citation is supposed to be a joke, but it's valid anyway. -->
+
+Computers can do that too, just... in a language people don't understand.
+
+It wasn't until the early 1970s when the first send-and-receive email software was ready,
+pioneering what would eventually evolve into terminally online men pretending to be cute anime girls.
+
+This allowed humans to communicate through their computers, even if the two parties are miles apart!
+
+It was revolutionary as modern standards such as IP over Avian Carriers won't have existed for a few more decades.
+
+Unlike IP over Avian Carriers, a major downside of the ARPANET email is its use of digital storage.
+While it is near-instantaneous and therefore far more convenient, the medium these messages are stored on are several magnitudes more expensive per character than traditional mail.
+<!-- Cite: https://www.retrowow.co.uk/social_history/70s/cost_1970_usa.php -->
+<!-- Cite: https://makeonepagers.com/blog/how-many-words-on-one-page -->
+<!-- VIS: 1970 New York Times newspaper -->
+<!-- TEXT: A New York Times Newspaper costed 83 today-cents, there were multiple pages, and it had printed stuff on it! -->
+<!-- VIS: Magnetic Tape -->
+<!-- TEXT: 31.5 today-dollars per 1000 words! -->
+<!-- TEXT (bottom): im obviously being fecitious here lol -->
+
+Well, for banks, this was just cost of doing business; they did benefit quite a lot from this whole digital storage thing.
+But researchers? And, engineers? They're practically homeless compared to them.
+<!-- TEXT: /s -->
+
+So, while they had their fancy new email technology, they actually couldn't afford to store more of their messages,
+because they had to prioritize saving "important" things like *scientific research*, and, *government secrets*.
+Ugh, who cares!
+
+To be fair, if a conversation was important enough, they often fall back to older technology and print it on paper, making it *completely immune*... to water damage.
+
+And if it gets lost, well, just send it again!
+
+That's not to say it wasn't inconvenient, but it was a helluvalot better than walking across the room~!
+
+We don't know much of that chitchat is worth anything to us today, but nonetheless, that marks one of the first losses of data attributable to the internet: Limitations of Technology
+
+<!-- Add "Limitations of Technology" to the list -->
+
+## World Wide Web
+
+<!-- TRANSITION CARD -->
+
+Before the World Wide Web, you could only send virtual boobies to your employer using ASCII art.
+
+*After* the World Wide Web, you could get fired in HD **and** in color!
+
+According to Tim Berners-Lee, the inventor of HyperText Markup Language&mdash;or, HTML for short&mdash;only **70** World Wide Web servers existed *at all* **in the entire world** in May of 1993.
+
+By the end of 1994, that number ballooned to over **10,000** servers.
+<!-- Cite: https://internethistory.org/commercialization/ -->
+
+Governments, corporations, and individuals alike used the internet to send all kinds of media across the planet through the World Wide Web, made accessible by HTML.
+
+This was the early days of online web, so websites were largely read-only.
+
+Imagine walking around a mall to window-shop&mdash;you're not really there to interact with anything, but it's fun looking around and seeing what's new.
+
+And just like window shopping, surfing the web was&mdash;itself&mdash;part of the appeal.
+
+People began forming "web rings", as search engines weren't yet ubiquitous.
+
+Basically, websites linked to other websites which helped discoverability across the board.
+
+There were also hosting services like Geocities and Angelfire that allowed users to build and deploy their websites without hosting it on their own computers.
+
+None of the websites back then had clean corporate designs.
+
+Well, it's not like those existed back then, but that's kind of the point!
+
+Each and every one of them had an identity, even corporate ones!
+
+As the technology evolved, along with more people learning to use them, the websites **themselves** evolved.
+
+Some stopped being view-only and became a little more interactible, adding stuff like online purchases and sign-up forms.
+
+Some even launched online retail stores.
+Sound familiar?
+<!-- VIS: 1999 Amazon: https://web.archive.org/web/19991013091817/http://amazon.com/ -->
+
+But the catch was, this evolution was itself a problem.
+
+Wait... whuh? Wuhduyumean?
+
+Everyone was so busy building their presence online that most didn't really ask if they should just be overwriting the old with the new.
+
+It didn't really cross many people's minds cus, to them, it was nothing more than a cool new thing to tinker with.
+
+Thankfully, the few that *did* think of it, managed to preserve quite a lot.
+<!-- See:
+- The Internet Archive
+- The Royal Library of Sweden
+- The Library of Congress & PADI
+- National Library of Australia (PANDORA)
+- International Internet Preservation Consortium (IIPC)
+-->
+
+That said, I'd wager most of them weren't and were simply lost to history.
+
+---
+
+Besides them going offline, their domain names could also just change or expire!
+
+If another website linked to them and their domain name didn't work,
+at best, it led to a dead link,
+or worse, it linked to a hot 25-year-old near you.
+
+They didn't exactly vanish out of existence, but if you wanted to visit your neighbor and you found out they've moved out...
+Vanished, relocated&mdash;what's the difference, right?
+The result is the same!
+That neighbour would soon be forgotten.
+
+---
+
+The websites' rapid evolution, inaccessible domain names, and the late arrival of archiving efforts ultimately chalked up to the same culprit: Human Oversight
+<!-- Add "Human Oversight" to the list -->
+
+No one was really at fault~!
+
+Going back to the mall analogy, it's not like you expect there to be photos of every store every few weeks to see how it evolves&mdash;it's just not reasonable!
+
+But unlike malls, *this* was a new frontier!
+
+We were **literally** in the forefront of the *age of information*, and we haven't had a *single* clue that we were in it until it was too late!
+
+Once we **did** realize its potential, corporations were *quick* to join the unseen gold rush.
+
+## Acquisitions
+
+Remember the dot-com bubble?
+
+I don't; I wasn't alive yet.
+
+Simply having a dot com domain easily boosted a website's value, and therefore the product or service that resides in it.
+
+October 1994 also marked the first time a clickable banner ad existed, the same kind that you probably don't see today&mdash;because you have adblock on.
+<!-- TODO: Cite -->
+
+Among the biggest dot-coms at the time was Geocities.
+And just so we're not showcasing a one-off, we'll include Angelfire for good measure.
+
+See, both offered an early version of the *freemium* model.
+They had to pay for their Monster pallets somehow.
+
+There's the free tier, which is usually good enough for most users.
+
+Angelfire added a banner ad at the top of every free webpage, but Geocities was actually ahead of its time as it accurately represents the modern internet.
+<!-- VIS: Angelfire site with one banner ad -->
+<!-- VIS: Geocities site littered with ads --> <!-- TEXT: /s -->
+
+Geocities in particular tried to turn itself into an early version of Shopify.
+
+And if you didn't want ads on your webpage, or if you wanted more advanced features, you'd have to pay for a subscription.
+
+I, for one, think this is fine!
+Again, those Monsters may be cheap, but the server guys aren't exactly easy to quench.
+
+As it turns out, those ads and subscriptions weren't even *close* to covering the costs of running the servers!
+
+They were only still afloat because of venture capital and corporate sponsorships.
+
+The end goal was never really to make the platforms profitable.
+They knew their sites had massive value, but it wasn't in cash.
+
+Lycos bought Angelfire in 1998 for 58 million dollars. <!-- TODO: Cite & verify -->
+Then, just a year later, Yahoo bought Geocities for 3.6 **billion** dollars in stocks. <!-- TODO: Cite -->
+
+Why would they buy these sites for so much when they're not even profitable?
+
+Surely they checked before even making an offer, right?
+
+While they didn't have profits, what they *did* have were many, **many** users.
+Which, to an acquiring company, is basically analogous to "humans whose wallets shall be extracted".
+<!-- VIS: Inspect Element on Thesaurus.com: "User" = "Humans whose wallets shall be extracted" -->
+
+What, did you think they bought a crippling company out of the goodness of their hearts?
+You must be new here!
+
+By law, a publicly-traded company is required to answer to its shareholders who, collectively *and* effectively, only care about growing their investment.
+
+If the shareholders don't believe the company is acting in *their* best interest&mdash;say, for example, that the CEO decided being unprofitable now, meant better returns later&mdash;the shareholders could demand to get the CEO replaced, because the line must go up, and **only** up, no matter what.
+
+So thanks to Wall Street, the company essentially **has** to be soulless and driven *primarily* by profit!
+
+With Yahoo having invested billions on Geocities, you bet they'd monetize that thing to hell and back!
+Even more intrusive ads? Check.
+Prioritize subscriptions? Check!
+Selling your data? Check.
+
+And, surprise-surprise, Lycos did basically the same thing to Angelfire.
+
+Oh, that last part?
+Geocities was already doing that *before* Yahoo acquired them, so it was **never** truly free to begin with!
+<!-- Cite: https://www.ftc.gov/legal-library/browse/cases-proceedings/982-3015-geocities -->
+<!-- TEXT: They had a subscription tier as well before the acquisition, but I found them to be reasonable enough to not point out as a bad thing. -->
+
+In both cases, users felt that they've been tricked, that they've been backstabbed, and that they've been&mdash;quite possibly&mdash;bamboozled.
+So they left!
+
+In their attempts to capitalize on the userbase, all they got in the end were services that nobody wanted to use.
+
+It eventually became unsustainable to keep up&ndash; not that it was *ever* truly sustainable.
+
+Then, in 2009, Yahoo finally ripped the band-aid and killed Geocities altogether!
+Which meant that any webpages left unarchived... were gone forever.
+
+Angelfire still exists today but is nothing more than a husk of its former self.
+
+Even if *they* didn't pull a Thanos on user webpages, they do expire inactive accounts, along with the content associated with them.
+
+And even for **active** accounts *on active platforms*, the content themselves weren't safe either.
+Media sites like Photobucket and Webshots ran on similar business models: burn money now, profit later&ndash; maybe.
+Most of them eventually either died or pulled some level 1 Mafia moves.
+Either way, the media they hosted are gone, even if the sites they were displayed on are still active.
+
+### Modern Acquisition
+
+If you think this kind of thing is a relic of the decades past, you'd be dead wrong.
+
+In 2014, Purch bought a well-trusted publication and go-to tech forum, Anandtech.
+
+Now, this is actually a bit of a curveball because Purch was arguably a net good for Anandtech.
+
+What you didn't expect is that there's another curveball!
+While no one else bought Anandtech and tried to encrappify it...
+Someone bought the brand that owned it!
+<!-- VIS, Cite: https://www.mediapost.com/publications/article/324817/future-plc-acquires-purchs-b2c-brands-b2b-divisi.html -->
+<!-- Cite: https://futureplc.com/news/future-to-gain-us-market-leadership-with-proposed-acquisition-of-purchs-consumer-division/ -->
+
+Then, they found out that written media is not nearly as profitable as it once was, so they began cutting costs!
+<!-- Cite: https://arstechnica.com/gadgets/2024/08/anandtech-mainstay-of-computer-hardware-reviews-closes-after-27-years/ -->
+
+Future PLC, the company that acquired Purch, promised to keep the Anandtech archive indefinitely.
+And they sure did!
+They did keep it, and did so for a *not-definite* amount of time!
+
+Oh, you wanted to be able to *view* them?
+Ah, too bad, that's not what we promised~!
+
+Now, there's more to this exact story, but none of it really matters for our topic here.
+
+Twenty-seven years of high-quality articles about technology, was just gone!
+
+Thankfully, the archiving efforts were a lot more on it this time, so most&ndash;if not all Anandtech articles were republicized.
+
+But what if nobody thought to archive it?
+It's just gone?
+Yeah!
+It's just gone.
+
+Don't get me wrong; acquisitions aren't necessarily a bad thing.
+
+DPReview, a digital photography website, was almost permanently closed under Amazon's ownership.
+Having heard of the news, Gear Patrol purchased DPReview and continued its operation.
+
+But realistically, that's the exception, not the norm.
+For every good acquisition story I could find, there are 20 others that weren't so lucky.
+
+Regardless of what platform died or how much they lost&ndash;
+
+Unsustainable Capitalism.
+
+**That's** what ultimately decimated our record of the early internet culture.
+*Millions* of users' self-expression.
+*Twenty-seven years* of high-quality articles.
+Gone overnight. Just like that.
+
+<!-- Add to list: Unsustainable Capitalism -->
+
+---
+
+## Media Formats
+
+<!-- VIS: Boxhead 2Play gameplay (flash game) -->
+
+I wanna take a bit of a break from all this doom & gloom and show that, for some things, the internet really does at least *try* not to forget.
+
+We've already covered one example of this, with DPReview, which is more about websites.
+
+What we probably don't think about enough is the very formats our media is built upon.
+
+### Flash Games
+
+What you're seeing on screen right now was one of the many games I used to play since I was 18, the age I submitted when I was 7.
+
+It ran on Adobe Flash, which many of you would know, is gone-.
+
+This meant I suddenly couldn't play Boxhead on the school computer!
+This was a huge problem.
+What do you expect me to do, pay attention in class?!
+(scoff)
+
+To be fair, there were valid reasons behind this move.
+HTML5 and JavaScript were getting capable enough that you could make far more complex games without having to pay for a several-hundred-dollar license for Adobe Flash...
+
+Of course, many just obtained it through... *alternative means*.
+But that wasn't the only reason to leave either.
+
+There were massive security vulnerabilities, and it performed so poorly that Steve Jobs himself published an article explaining why Apple doesn't allow Flash on their devices.
+<!-- TEXT: The original article is gone. More on this later. -->
+
+So, in late 2020, Adobe stopped supporting Flash entirely, and browsers followed suit soon after, leaving us with millions of unplayable Flash games.
+
+The online community obviously was **not** thrilled about this.
+<!-- VIS: https://www.reddit.com/r/webdev/comments/1qu7yqc/adobe_animate_formerly_flash_will_be_discontinued/ -->
+
+It didn't take long until efforts began to revive Flash games into existence.
+Some time later, Flash emulators like Ruffle and Flashpoint were usable enough that people could play Flash games again.
+
+### ReBoot
+
+But can you *watch* old shows again.
+What do you reckon happened to those?
+
+The exact formats they were recorded on varied, but the problem remains the same.
+
+ReBoot's master copy, for example, was recorded on D-1 tapes, a now-obsolete format that's now near impossible to access.
+Because D-1 playback machines are niche, expensive, and takes up the space of a large oven. <!-- See Bosch BTS DCR-300, DCR-500 -->
+The people who decided to keep them around now ask for exorbitant amounts knowing the importance of what they have.
+
+ReBoot was particularly notable because, in a time when computer-animated 3D renders lasted a few minutes at most, the show had a half-hour runtime **per episode**!
+Match that with good storytelling and an interesting premise, and you have yourself a show worth keeping in the history of media.
+
+Now, this isn't entirely related to the internet given it was actually aired on TV, but I think it's worth mentioning because its restoration was aided in large part thanks to the support of the online community.
+
+There *were* copies of the show, but it was limited to compressed formats.
+It's kinda like watching here on YouTube&mdash;it gets the job done, but it's not exactly a 1:1 copy of the original.
+
+It wasn't until the ReBoot ReWind team launched an effort to bring the show back in its original quality, even making a documentary to highlight why these efforts are so important.
+
+Mainframe Studios, the intellectual property owner behind ReBoot, granted the ReWind team access to the *original* D-1 master tapes with *zero* licensing cost.
+
+Despite that, it wasn't a cheap endeavor, nor a simple one.
+
+To actually play back those tapes, they had to source 3 D-1 tape decks from Germany and haul them all the way to Canada, which you can imagine is&ndash; **not cheap**-!
+
+Then, they had to look for manuals and missing parts, and a specialist to actually work on the damn thing.
+
+This whole project was **only** possible at all thanks to the monetary contributions from Telus Storyhive, their GoFundMe, and individual donations.
+
+---
+
+At the end of the day, dead formats remain as one of the challenges that keep the past stuck in the past.
+<!-- Add "Dead Formats" to the list -->
+
+Although these are success stories, there are countless others that may never see the light of day again.
+
+## Apple
+
+Apple suing archive organizations
+
+Apple deleting 28 years of help articles
+People afraid that the internet archive will be attacked again, so they start scraping it themselves
+
+<!-- list item: Legal action -->
+
+## Licenses
+
+Netflix and other streaming services geoblocking or deleting shows
+feat. licensing agreements
+
+Video games shut down cus of copyrighted content
+devs cite not worth maintaining
+StopKillingGames
+
+<!-- list item: Licensing issues -->
+
+## User revolt
+
+Digg
+why did users leave digg?
+
+Reddit boycott
+
+## Other Shutdowns
+
+MySpace
+(why did MySpace die?)
+
+Digg
+(why did Reddit replace Digg?)
+
+Video games (Supreme Commander? The Crew 2? Concorde?)
+StopKillingGames
+
+## Ephemeral by Design
+
+Limited-time events (Fortnite, Gachas)
+
+Unus Annus
+
+---
+
+---
+
+> [!IMPORTANT]
+> From this point on, all text are not part of the final script.
+
+---
+
+<!-- UNUSED DRAFTS -->
+
+You don't browse websites anymore, you **use** them.
