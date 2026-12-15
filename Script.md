@@ -445,9 +445,17 @@ Legal action.
 Apple ain't the only one to do it, but dammit, they sure aren't nice about it.
 <!-- List item: Legal action -->
 
+## Outro
 
+<!-- STUB -->
 
+These are only some of the reasons why we lose information.
 
+Why is this a problem?
+
+What can we do about it?
+
+...
 
 
 
@@ -515,11 +523,9 @@ pioneering what would eventually evolve into terminally online men pretending to
 <!-- TEXT: <-- 29-year-old man -->
 <!-- Cite 02-01 -->
 
-## Outro
 This allowed humans to communicate through their computers, even if the two parties are miles apart!
 <!-- VIS: ARPANET map; draw a line between two ends; show rage comic meme :) heads on both ends -->
 
-...
 And unlike telephones, you could just... not reply!
 <!-- VIS: turn one head to D:< -->
 
