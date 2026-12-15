@@ -306,21 +306,19 @@ This was a huge problem.
 What do you expect me to do, pay attention in class?!
 
 To be fair, there were valid reasons behind this move.
-HTML5 and JavaScript were getting capable enough that you could make far more complex games without having to pay for a several-hundred-dollar license for Adobe Flash...
+HTML5 and JavaScript were getting capable enough that you could make *far* more complex games without having to pay for a several-hundred-dollar license for Adobe Flash...
 
 Of course, many just obtained it through... *alternative means*.
 
-There were also massive security issues, and it performed so poorly that Steve Jobs himself published an article explaining why Apple doesn't allow Flash on their devices.
-<!-- VIS: https://www.apple.com/hotnews/thoughts-on-flash/ (404) -->
-<!-- TEXT: The original article is gone. More on this later. -->
+There were also *massive* security issues, and it performed so poorly that Steve Jobs himself published an article explaining why Apple doesn't allow Flash on their devices.
 <!-- Cite: https://abcnews.com/Technology/apples-steve-jobs-posts-public-letter-adobe-flash/story?id=10508997 -->
 
-So, in late 2020, Adobe stopped supporting Flash entirely, and browsers followed suit soon after, leaving us with millions of unplayable Flash games.
+So, in late 2020, Adobe stopped supporting Flash entirely, and browsers did the same soon after, leaving us with *millions* of *unplayable* Flash games.
 
-The online community obviously was **not** thrilled about this.
+People were *not* thrilled about this.
 <!-- VIS: https://www.reddit.com/r/webdev/comments/1qu7yqc/adobe_animate_formerly_flash_will_be_discontinued/ -->
 
-It didn't take long until people made Flash emulators that were usable enough that people could play Flash games again.
+Some clickity clackity later, Flash emulators were born, and we're able to play our childhood games once more.
 <!-- See: Ruffle and Flashpoint -->
 
 ### ReBoot
@@ -365,7 +363,7 @@ But&ndash;
 Dead formats.
 <!-- Add "Dead Formats" to the list -->
 
-The very containers we trust to keep our past, have left them, *stuck* in the past.
+The very containers we trust to keep our past, are leaving them, *stuck* in the past.
 
 ## Apple
 
