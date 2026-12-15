@@ -2,38 +2,77 @@
 
 ## Intro
 
-The Internet *Never* Forgets.
+(Stumble upon a Reddit post about old Flash games)
+<!-- VIS: https://www.reddit.com/r/gaming/comments/8o7a2m/childhood_game_boxhead_2play_friends_and_i_would/?solution=20cd75e40277b7dd20cd75e40277b7dd&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331fc909de2f4fda8746f1300ad0b972768&jsc_orig_r= -->
 
-It sounds plausible enough-.
+Oh, what?! I used to play that!
+
+Why are they delet&ndash; eh, whatever.
+<!-- the OP is deleted -->
+
+(Type "boxhead 2play on search")
+(enter)
+
+No longer supported... what?
+
+Ugh... tsk
+'kay...
+
+(type "Adobe flash player support")
+(enter)
+
+What...? Can't play it anymore?
+
+(scroll scroll)
+
+What this...
+(click)
+
+Flash is unreliable...
+
+(click on hyperlink)
+
+Wha- oh **come on**!!!
+<!-- the actual Apple article is 404'd -->
+
+---
+
+"The internet never forgets" they said.
+<!-- VIS: "The Internet Never Forgets" on a piece of paper on a table. Scribble an underline under the phrase. -->
+<!-- Cite 01-01: https://en.wiktionary.org/wiki/the_Internet_never_forgets -->
+
+"They'll remember everything" they said.
+<!-- VIS: Slide the first paper away from the table. Slam a piece of paper with "They'll remember everything you send" written on it -->
+
+I mean, it sounds plausible enough-!
+<!-- TEXT: Sounds plausible enough... -->
+<!-- VIS: Plain background -->
 
 Once you upload something to the internet, you might as well assume someone&mdash;or some*thing*&mdash;is going to save it!
+<!-- VIS:
+- Place tablet on the table, showing the Hide the Pain Harold meme.
+- Swipe to show the "something" -- Google
+- Swipe to what's saving it -- Dog stealing data meme
+-->
 
-I mean, people get cancelled *all the time* for things they said or did, **years** ago!
-<!-- VIS: James Gunn 2008-2012 Tweets, resulting in a lost job and global backlash -->
+People get cancelled *all the time* for things they said or did, **years** ago!
+<!-- VIS: Swipe to show articles about James Gunn 2008-2012 Tweets -->
+<!-- Cite 01-02: https://www.dailymail.com/news/fb-5976069/JAMES-GUNNS-DELETED-TWEETS.html -->
 
-Or, some piece of info could lay dormant **for decades**, maybe in some *internal database*, then suddenly become a *critical piece* to some long-running mystery!
-<!-- VIS/Cite: https://www.npr.org/sections/thetwo-way/2018/04/27/606624218/in-hunt-for-golden-state-killer-investigators-uploaded-his-dna-to-genealogy-site -->
-<!-- VIS/Cite: https://www.latimes.com/local/lanow/la-me-golden-state-dna-match-20180427-story.html -->
+Sometimes, something benign lies dormant for **decades**, then suddenly, it's the key to some long-running crime.
+<!-- VIS: Article about the Golden State Killer -->
+<!-- Cite 01-03: https://www.npr.org/sections/thetwo-way/2018/04/27/606624218/in-hunt-for-golden-state-killer-investigators-uploaded-his-dna-to-genealogy-site -->
 
-But at the same time... I can't help but feel like **this** couldn't be further, from the truth.
+But, when I encounter stuff like **this**<?>, I can't help but feel like *that* statement couldn't be further from the truth.
+<!-- VIS: Apple article not found -->
+<!-- Cite 01-04: https://www.apple.com/hotnews/thoughts-on-flash/ -->
 
-<!-- Slap "CONSTANTLY" sticky note on "Never" in "The Internet Never Forgets" -->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Which, begs the question: Why does the internet constantly forget?
+<!-- Tone: disappointed e.g. "why'd you do this?" -->
+<!-- VIS:
+- Cut back to the table scene, with the 1st paper back on the table
+- Place "CONSTANTLY" sticky note over "never" in "The Internet Never Forgets"
+-->
 
 ## World Wide Web
 
