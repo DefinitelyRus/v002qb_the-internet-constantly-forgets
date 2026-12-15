@@ -365,6 +365,17 @@ Dead formats.
 
 The very containers we trust to keep our past, are leaving them, *stuck* in the past.
 
+## Forum Wars
+
+<!-- STUB -->
+
+Digg
+why did users leave digg?
+
+Reddit boycott
+
+<!-- List item: User Revolt -->
+
 ## Apple
 
 <!-- TRANSITION -->
@@ -475,14 +486,9 @@ StopKillingGames
 
 <!-- list item: Licensing issues -->
 
-## Forum Saga
 
-Digg
-why did users leave digg?
 
-Reddit boycott
 
-<!-- List item: User Revolt -->
 
 ## To be deleted was the point
 ## The Beginning
