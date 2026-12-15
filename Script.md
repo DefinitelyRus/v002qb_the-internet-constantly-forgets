@@ -201,7 +201,7 @@ Surely, they checked before making an offer, right?
 
 <!-- VO: Rus -->
 
-Yeah, so... Geocities never really wanted to become profitable<?>
+Yeah, so... Geocities never really wanted to become profitable? <!-- TODO: Check if this is true; correct otherwise. -->
 They knew they had something corporations *really wanted*, so they just waited for a big enough offer, then sold out.
 
 That *something* was the *sheer volume* of users they had.
