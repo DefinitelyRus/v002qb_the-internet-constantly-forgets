@@ -369,49 +369,92 @@ The very containers we trust to keep our past, are leaving them, *stuck* in the 
 
 <!-- TRANSITION -->
 
-Apple is an insanely influential company.
+<!-- MUSIC: PROJECT ACES - Yinshi Valley -->
 
-They not only innovated and brought us the modern-day smartphone,
-they actively bring high-quality technology to the masses.
+<!-- VIS: Using my sister's iPhone -->
 
-They're not exactly the cheapest, and rarely the cutting-edge, but I'll be damned to find a bad Apple produ&ndash; oh.
+You can't deny Apple's dominance in consumer tech.
 
-So, it's natural for people to wanna keep a record of everything they made and did, over the years.
+They might not have the biggest market share, but they sure are influential.
 
-One such effort is the unofficial Apple archive by Sam Henri Gold.
+It's pretty obvious that I'm a huge fan of Apple; I even made sure the Airpods 4 I got for free, was paired to my Pixel.
 
-It contained a massive library of Apple ads, keynotes, press photos, and TV commercials, across decades.
+That fanaticism was all thanks to Apple's pioneering, when they made first normie-facing all-in-one PC with a graphical interface.
 
-But, Apple being Apple, they demanded Squarespace and Vimeo to eradicate their old DMs from their platforms.
+Similarly, the first iPhone laid the blueprint for what would eventually become the modern smartphone.
+
+Then, controversially, they also made wireless earphones the norm.
+
+Because as Apple does, so does the rest of the industry.
 
 ---
 
-that site was shut down by Squarespace, its hosting provider, and the videos taken off of Vimeo.
-as they received a wave of DMCA takedown notices demanding that their copyrighted assets be removed from those platforms.
+Given their massive presence in consumer tech, there was no shortage of people trying to, write down and publicize their every move.
+
+One such attempt was the *Unofficial* Apple Archive.
+
+It was a **trove** of Apple ads, keynotes, and TV commercials, across many decades,
+which of course includes all the great things they did, and the not-so-good.
+
+It's gone-.
+
+If I know **one** thing about Apple, it's that they have a *tight-grip* control over everything they make.
+
+They don't want some passionate fan to show their history; they'll show *everything*!
+They only want people to see the *good* things-!
+Allegedly.
+
+And what, they're gonna ask the guy to remove *only* the parts they don't want people to see?
+Ever heard of the Streissand Effect?
+
+It's far easier to just DMCA the sites that host their content anyway!
+
+---
+
+The content themselves aren't actually *gone*-gone;
+they're still perfectly accessible!, through alternate means~.
+
+I mean, if you think about it, them John Archives are probably just as good at IT as they are at guerilla warfare.
+
+Some even started scraping the Wayback Machine for, Apple Support Community threads,
+because Apple, just inadvertently locked its forums, then shut it down completely, 10 days later.
+<!-- Cite: https://www.macobserver.com/news/apple-support-community-shuts-down-after-28-years-forums-removed-entirely/ -->
+<!-- VIS:
+1. https://www.reddit.com/r/apple/s/2UN3KXZn48
+2.  
+-->
+<!-- VIS: https://web.archive.org/web/20150701162357/https://discussions.apple.com/welcome -->
+
+They're user-generated content&mdash;it's right in the name&mdash;so the Internet Archive *probably* won't get a DMCA notice in the mail.
+
+But, still, we've already lost *most* of the threads there; archiving that site could only be done so thoroughly after all.
+So why take the chance to lose what remains, right?
+
+---
+
+Apple's legally in the right here.
+
+They're exercising their right to control their platforms as they see fit!
+
+It's not like they promised that they'll keep it around&ndash; as far as I know.
+
+But just because it's legal, doesn't mean we have to like it.
+
+Legal action.
+
+Apple ain't the only one to do it, but dammit, they sure aren't nice about it.
+<!-- List item: Legal action -->
 
 
-While these archiving efforts usually just want to show the progression of their technology,
-that also means including the parts that they don't want the public to remember.
-
-So, they'd much prefer to be the ones in full control.
-
-It's especially bad that Apple does this, because, as Apple does, the rest of the industry tends to follow.
-
-In order protect their trademark, they've gotta prove that they consistently enforce their ownership of it by not allowing others to use it without explicit permission.
-<!-- is it copyright? trademark? patents? i dont remember -->
-Because once a precedent is set that others can just use it willy-nilly, it becomes far more difficult to defend once they do really need to defend it.
-
-Archivists playing guerilla warfare
 
 
-That was true *then*, and it's true *now*.
 
-Apple suing archive organizations
 
-Apple deleting 28 years of help articles
-People afraid that the internet archive will be attacked again, so they start scraping it themselves
 
-<!-- list item: Legal action -->
+
+
+
+
 
 ## Because the bigwigs said so
 
