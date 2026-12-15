@@ -82,7 +82,7 @@ Before the World Wide Web, you could only send virtual boobies to your employer 
 
 *After* the World Wide Web, you could get fired in HD **and** in color!
 
-According to Tim Berners-Lee, the inventor of HyperText Markup Language&mdash;or, HTML for short&mdash;only **70** World Wide Web servers existed *at all* **in the entire world** in May of 1993.
+According to Tim Berners-Lee, the inventor of the backend developer's arch nemesis&mdash;or, HTML for short&mdash;only **70** World Wide Web servers existed *at all* **in the entire world** in May of 1993.
 
 By the end of 1994, that number ballooned to over **10,000** servers.
 <!-- Cite: https://internethistory.org/commercialization/ -->
@@ -92,16 +92,22 @@ Governments, corporations, and individuals alike used the internet to send all k
 This was the early days of online web, so websites were largely read-only.
 
 Imagine walking around a mall to window-shop&mdash;you're not really there to interact with anything, but it's fun looking around and seeing what's new.
+<!-- VIS: Walking around a mall stock footage -->
 
 And just like window shopping, surfing the web was&mdash;itself&mdash;part of the appeal.
+<!-- VIS: Surfing "interesting" websites -->
 
 People began forming "web rings", as search engines weren't yet ubiquitous.
+<!-- VIS: On a piece of paper, draw rectangle icons in a circle pattern and write "WEB" on top -->
 
 Basically, websites linked to other websites which helped discoverability across the board.
+<!-- VIS: draw lines between the rectangle icons -->
 
 There were also hosting services like Geocities and Angelfire that allowed users to build and deploy their websites without hosting it on their own computers.
+<!-- VIS: Show Geocities and Anglefire logos -->
 
 None of the websites back then had clean corporate designs.
+<!-- VIS: Visit some corporate website -->
 
 Well, it's not like those existed back then, but that's kind of the point!
 
