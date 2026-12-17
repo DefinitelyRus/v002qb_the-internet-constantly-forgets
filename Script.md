@@ -409,92 +409,126 @@ Unsustainable Capitalism.
 
 Gone overnight. Just like that.
 
-## Media Formats
 
 <!-- TRANSITION -->
+## Media Formats
 
 ### Flash Games
 
-<!-- VIS: Boxhead 2Play gameplay (flash game) https://www.y8.com/games/box_head_2play -->
+<!-- VIS: Playing Boxhead 2Play with someone (flash game) https://www.y8.com/games/box_head_2play -->
 
-What you're seeing on screen right now is one of the many games I used to play since I was 18, the age I submitted when I was 7.
+This game is one of many I used to play since I was 18, the age I submitted when I was 7.
 
 It ran on Adobe Flash, which many of you would know, is gone-.
+<!-- VIS: Black kid fading away meme; Adobe Flash logo overlaid on his face, also fades out -->
 
 This meant I suddenly couldn't play Boxhead on the school computer!
 This was a huge problem.
 What do you expect me to do, pay attention in class?!
+<!-- VIS: Stock photo of a kid on a school computer; boxhead 2play gameplay edited in on the screen -->
 
 To be fair, there were valid reasons behind this move.
 HTML5 and JavaScript were getting capable enough that you could make *far* more complex games without having to pay for a several-hundred-dollar license for Adobe Flash...
+<!-- VIS: Scroll through https://html5games.com/All-Games -->
+<!-- TEXT: Just because they CAN make more complex games doesn't mean they choose to. :l -->
+<!-- VIS: Scroll through https://itch.io/games/html5 -->
+<!-- TEXT: Play these instead! -->
 
 Of course, many just obtained it through... *alternative means*.
+<!-- VIS: PNGs of a tricorn hat and a hand hook -->
 
 There were also *massive* security issues, and it performed so poorly that Steve Jobs himself published an article explaining why Apple doesn't allow Flash on their devices.
 <!-- Cite: https://abcnews.com/Technology/apples-steve-jobs-posts-public-letter-adobe-flash/story?id=10508997 -->
 
 So, in late 2020, Adobe stopped supporting Flash entirely, and browsers did the same soon after, leaving us with *millions* of *unplayable* Flash games.
+<!-- VIS: https://www.adobe.com/products/flashplayer/end-of-life-alternative.html#:~:text=Adobe%20Flash%20Player%20EOL%20General%20Information -->
 
 People were *not* thrilled about this.
 <!-- VIS: https://www.reddit.com/r/webdev/comments/1qu7yqc/adobe_animate_formerly_flash_will_be_discontinued/ -->
 
+Online denizens won't let that be, of course.
 Some clickity clackity later, Flash emulators were born, and we're able to play our childhood games once more.
 <!-- See: Ruffle and Flashpoint -->
 
+<!-- CLIP: Continue clip snippet(s) of us playing Boxhead 2Play for 5 more seconds -->
+
+Had Adobe been more insidious about shutting down Flash, which we've seen many-a-time before from Nintendo, emulation efforts like these wouldn't have been as easy.
+
+Fair enough to them; it's not like the games themselves are gone, but if there's no way to run it, what the hell's the difference right?
+
 ### ReBoot
 
-But can you *watch* old shows again.
-What do you reckon happened to those?
-
-Not that many people outside, the small country of *Canada*, have heard of Reboot&mdash;
+Not that many people outside the small country of *Canada*, have heard of Reboot&mdash;
 <!-- Purposely mispronounce Canada as /ca-nay-dah/ -->
 <!-- VIS: Reddit failing to draw a maple leaf in r/place -->
+<!-- VIS: Choose a logo here https://www.google.com/search?q=reboot+1994&sclient=img&udm=2 -->
 a show that pioneered long-format computer animations, in a time when those are limited to short music videos and commercials.
-<!-- VIS: https://jacobweldon.com/rebootrewind, https://www.youtube.com/@ReBootRewindDoc -->
+<!-- VIS:
+- [a show that pioneered...] A short clip from this video https://youtu.be/inKdUICLmXY
+- [in a time when...] https://www.youtube.com/watch?v=Xhk-dwICZbY
+-->
+<!-- NOTE: It is very important that the total clip length from ReBoot doesn't exceed 7 seconds. -->
 
 Having understood the importance of it, a documentary named ReBoot ReWind was launched.
 
-That became a larger undertaking, however, when they found out that the original master tapes were still with Mainframe Studios,
+They *probably* didn't expect that this whole thing would become a larger undertaking, however,<!-- next VIS starts after this line -->
+when they found out that the original master tapes were still with Mainframe Studios,
 who&mdash;might I add&mdash;granted them access with *zero* licensing cost.
+<!-- VIS: Stock image of a guy. Overlay the face with Mainframe's logo. Place the D-1 tapes on stock image shelves (it doesnt have to look natural at all) -->
+
+This meant they won't have to rely on low quality copies that they did still have.
+<!-- VIS: A 4-second screen recording of this video https://www.youtube.com/watch?v=fuEJWmxWkKw -->
 
 **But**! Those D-1 tapes?
-They're *ancient*! And it probably stinks! I mean, those things are decaying by the minute!
-If they want that original captured, they're gonna have to move fast<?>, and they're gonna have to do it right.
+<!-- CLIP: MW2 Ghost in Gulag saying "This hardware's ANCIENT!" https://youtu.be/_BkXumt-8ZI?t=350 -->
+Not only are they old, they're decaying with each minute that passes, and it probably stinks like heck.
+If they want that original captured, they're gonna have to move fast?, and they're gonna have to do it right.
+<!-- VIS: Pictures of D-1 tapes, green "smoke" coming out of it -->
 
-Mainframe recommended that, they get the same Bosch machines the tapes were written with, to maximize their success,
+Mainframe recommended that they get the same Bosch machines that the tapes were written with, to maximize their success,
 and because those machines are, themselves, decaying&mdash;not to mention, are niche, heavy, and are as large as an oven&mdash;you'd be hard-pressed to find one for cheap!
+<!-- VIS:
+- [Mainframe recommended...] The same guy stock image + logo from earlier, with text "Use these". Beside him are Bosch BTS DCR-300 and DCR-500.
+- [Decaying--not to mention...] The machines are smoking.
+- [You'd be hard-pressed...] Anything to signify that it's expensive
+-->
+<!-- SFX: Play Minecraft anvil sound on [heavy] -->
 
 But they bought 3 of them anyway from some guy in Germany, and shipped them *all the way* to Canada.
+Cus what're they gonna do, *not* get the originals?
 <!-- VIS: Bosch BTS DCR-300 & DCR-500 in Germany, flown to Vancouver, Canada. -->
 <!-- Linked video: LTT ReBoot ReWind video -->
 
-Surprise-surprise, it wasn't quite time to start capturing yet.
+Surprise-surprise, it didn't work.
 They got help from a vertically-challenged Canadian in sourcing parts and manuals, then got a specialist to repair and operate the machines.
+<!-- VIS:
+- Smoking Bosch machines from earlier
+- https://youtu.be/GlkJFOw-99U
+- PNG of an IT guy (overlay on top of the linked video)
+-->
 
 That's to say, **it wasn't cheap**!
+<!-- VIS: Empty wallet meme or smth -->
 
-This whole project, was **only** possible thanks to the contributions from Telus Storyhive, their GoFundMe, logistics help from Linus Media Group, and various donations.
+This whole endeavor, was **only** possible thanks to the contributions from Telus Storyhive, their GoFundMe, logistical help from Linus Media Group, and expressed permission from Mainframe Studios.
+<!-- VIS (logos):
+- Telus Storyhive
+- GoFundMe (webpage screenshot)
+- Linus Media Group
+- Mainframe Studios
+-->
 
 ---
 
-*These* are great success stories showing the *lengths* at which, online communities will go to, just to recover old media...
-But&ndash;
+*These* are great success stories showing the *lengths* at which, online communities will go to, just to keep or even recover deprecated media...
+<!-- VIS: Adobe Flash & ReBoot logos -->
+
+But.
 
 Dead formats.
 <!-- Add "Dead Formats" to the list -->
 
-The very containers we trust to keep our past, are leaving them, *stuck* in the past.
-
-## Forum Wars
-
-<!-- STUB -->
-
-Digg
-why did users leave digg?
-
-Reddit boycott
-
-<!-- List item: User Revolt -->
+The very containers we trust to keep our past?, are leaving them, *stuck* in the past.
 
 ## Apple
 
