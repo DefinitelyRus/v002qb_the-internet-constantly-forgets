@@ -275,8 +275,10 @@ Once we **did** realize its potential, corporations were *quick* to join the uns
 
 Remember the dot-com bubble?
 I don't; I wasn't alive yet.
+<!-- VIS -->
 
 Among the biggest dot-coms at the time was Geocities which had a freemium model.
+<!-- VIS: Geocities logo -->
 
 Sites was made with a free account were inundated with ads.
 Geocities was actually ahead of its time with this one, as it accurately represented the modern internet.
@@ -286,6 +288,7 @@ Geocities was actually ahead of its time with this one, as it accurately represe
 As it turns out, those ads and subscriptions weren't even **close** to covering the expenses of running the servers!
 
 They were only still afloat because of corporate sponsorships!
+<!-- VIS: Stock footage of corporate people making deals -->
 
 Yet, in 1999, Yahoo bought Geocities for 3.6 **billion** dollars in stocks.
 <!-- Cite: https://www.cnet.com/tech/services-and-software/yahoo-buys-geocities/ -->
@@ -298,7 +301,7 @@ Surely, they checked before making an offer, right?
 
 <!-- VO: Rus -->
 
-Yeah, so... Geocities never really wanted to become profitable? <!-- TODO: Check if this is true; correct otherwise. -->
+Yeah, so... Geocities never really wanted to become profitable...? Sort of.
 They knew they had something corporations *really wanted*, so they just waited for a big enough offer, then sold out.
 
 That *something* was the *sheer volume* of users they had.
@@ -307,25 +310,34 @@ Which, to an acquiring company, is basically synonymous to humans whose wallets 
 
 What, did you think they bought a crippling business out of the goodness of their hearts?
 You must be new here!
+<!-- VIS:
+- [What, did you think...] (ಠ_ಠ)
+- [You must be new here!] ( ¬⩊¬)
+-->
 
 By law, a publicly-traded company is required to answer to its shareholders.
-<!-- TEXT: Not legal advice. -->
-<!-- TODO: Cite -->
+<!-- TEXT: Not legal advice. I'm not a lawyer; I'm not even entirely sure if it's correct enough. -->
+<!-- Cite: https://www.dol.gov/agencies/oalj/PUBLIC/WHISTLEBLOWER/REFERENCES/STATUTES/SARBANES_OXLEY_ACT_OF_2002 -->
 
 **If** the shareholders don't believe the company is acting in *their* best interest&mdash;
 say, for example, that the CEO decided to lose money now to invest on long-term results&mdash;
 the shareholders could demand for the CEO to be replaced, because the line **must** go up.
+<!-- VIS -->
 
 They're essentially **forced** to be soulless and driven *primarily* by profit.
 Thanks, Wall Street.
+<!-- VIS -->
 
 And since Yahoo is one such company, you **bet** their investment meant squeezing every penny out of Geocities.
+<!-- VIS -->
 
 Users, felt that they've been tricked, that they've been backstabbed, and that they've been&mdash;quite possibly&mdash;bamboozled.
 So they left-.
+<!-- VIS: tricked, backstabbed, bamboozled meme -->
 
 Then, in 2009, Yahoo finally ripped the band-aid and killed Geocities altogether.
 Which meant that any webpages left unarchived... were gone for good.
+<!-- VIS/Cite: https://www.techspot.com/news/36715-yahoo-permanently-shuts-down-geocities.html -->
 
 ### Hotlinks & Embeds
 
@@ -334,12 +346,16 @@ Angelfire, its competitor at the time, may have still been alive less than a yea
 <!-- VIS: https://web.archive.org/web/19990208011339/http://www.angelfire.com/ -->
 
 Even if *they* didn't pull a Thanos on user webpages, they still expire inactive accounts~, along with the content associated with them.
+<!-- VIS -->
 
 And even for **active** accounts on **active** platforms, the content themselves aren't safe either.
+<!-- VIS -->
 
 Media sites like Photobucket and Webshots ran on similar business models: burn money now, profit later&ndash; maybe-.
+<!-- VIS -->
 
 Most of them eventually either died or pulled some level 1 Mafia moves. <!-- tried to coerce users into paying -->
+<!-- VIS: Lvl 1, Lvl 100 Mafia meme -->
 
 So now, you'll see forum threads from 13 years ago with dead links.
 <!-- VIS: https://linustechtips.com/topic/312-count-to-1000-with-pictures/ -->
@@ -347,6 +363,7 @@ So now, you'll see forum threads from 13 years ago with dead links.
 ### Modern-day Acquisition
 
 If you think this kind of thing is a relic of the decades past, you'd be dead wrong.
+<!-- VIS: ヽ(°〇°)ﾉ -->
 
 In 2018, Future PLC bought Purch, which owned many assets, including a well-trusted publication and tech forum called Anandtech.
 <!-- VIS, Cite: https://www.mediapost.com/publications/article/324817/future-plc-acquires-purchs-b2c-brands-b2b-divisi.html -->
@@ -358,20 +375,26 @@ Then, they found out that, written media is not nearly as profitable as it once 
 They promised to keep the Anandtech archive indefinitely.
 And they sure did!
 They did keep it, and did so for a *not-definite* amount of time!
+<!-- VIS: ദ്ദി( • ᴗ < ) -->
 
 Oh, you wanted to be able to *view* them?
 Too bad, that's not what we promised~!
+<!-- VIS: ¯\_(ツ)_/¯ -->
 
 Now, there's more to this exact story, but none of it really matters for our topic here.
+<!-- VIS -->
 
 Twenty-seven years of high-quality articles about technology, was just gone!
+<!-- TEXT: 27 years -->
 
 Thankfully, the archiving efforts were a lot more on it this time, so most&ndash;if not all Anandtech articles were republicized.
+<!-- VIS/Cite: https://anandtech.lostweb.net/ -->
 
 But what if nobody thought to archive it?
 It's just gone?
 Yeah!
 It's just gone.
+<!-- VIS -->
 
 ---
 
