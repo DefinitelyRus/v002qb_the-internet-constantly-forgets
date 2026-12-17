@@ -698,7 +698,7 @@ What can we do about it?
 
 ---
 
-<!-- SECTION: Scrapped sections -->
+<!-- SECTION: Cutting Room -->
 
 <!-- TOOD: Consider turning these into a YT Short -->
 
