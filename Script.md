@@ -673,6 +673,8 @@ Apple ain't the only one to do it, but dammit, they sure aren't nice about it.
 
 <!-- STUB -->
 
+(see new notes.md)
+
 These are only some of the reasons why we lose information.
 
 Why is this a problem?
@@ -680,6 +682,9 @@ Why is this a problem?
 What can we do about it?
 
 ...
+
+<!-- END SCREEN -->
+<!-- MUSIC: Frostbounce -->
 
 
 
