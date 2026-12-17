@@ -593,19 +593,23 @@ You can't deny Apple's dominance in consumer tech.
 
 They might not have the biggest market share, but they sure are influential.
 
-It's pretty obvious that I'm a huge fan of Apple; I even made sure the Airpods 4 I got for free, was paired to my Pixel.
+I'm a huge fan of Apple; I even made sure the Airpods 4 I got for free, was paired to my Pixel.
 
-That fanaticism was all thanks to Apple's pioneering, when they made first normie-facing all-in-one PC with a graphical interface.
+That fanaticism was *obviously* all thanks to Apple's pioneering, when they made first normie-facing all-in-one PC with a graphical interface.
 
 Similarly, the first iPhone laid the blueprint for what would eventually become the modern smartphone.
 
-Then, controversially, they also made wireless earphones the norm.
+And then they also made wireless earphones the norm.
+<!-- VIS:
+- show multiple devices without a headphone jack
+- eyeroll emoji
+-->
 
 Because as Apple does, so does the rest of the industry.
 
 ---
 
-Given their massive presence in consumer tech, there was no shortage of people trying to, write down and publicize their every move.
+Given their massive presence in consumer tech, there was no shortage of people trying to write down and publicize their every move.
 
 One such attempt was the *Unofficial* Apple Archive.
 
@@ -623,7 +627,7 @@ Allegedly.
 And what, they're gonna ask the guy to remove *only* the parts they don't want people to see?
 Ever heard of the Streissand Effect?
 
-It's far easier to just DMCA the sites that host their content anyway!
+It's far easier to just DMCA the sites that host their content!
 
 ---
 
@@ -632,14 +636,18 @@ they're still perfectly accessible!, through alternate means~.
 
 I mean, if you think about it, them John Archives are probably just as good at IT as they are at guerilla warfare.
 
-Some even started scraping the Wayback Machine for, Apple Support Community threads,
+Some even started scraping the Wayback Machine for Apple Support Community threads,
 because Apple, just inadvertently locked its forums, then shut it down completely, 10 days later.
 <!-- Cite: https://www.macobserver.com/news/apple-support-community-shuts-down-after-28-years-forums-removed-entirely/ -->
 <!-- VIS:
 1. https://www.reddit.com/r/apple/s/2UN3KXZn48
-2.  
+2. https://web.archive.org/web/20150701162357/https://discussions.apple.com/welcome
 -->
-<!-- VIS: https://web.archive.org/web/20150701162357/https://discussions.apple.com/welcome -->
+
+Granted, the people that went there rarely got anything useful anyway, but some diamonds in the rough **did** exist!
+
+That obscure problem with your Intel Mac that you were **only** able to fix cus of a rare helpful thread?
+Buh-bye!
 
 They're user-generated content&mdash;it's right in the name&mdash;so the Internet Archive *probably* won't get a DMCA notice in the mail.
 
@@ -648,7 +656,7 @@ So why take the chance to lose what remains, right?
 
 ---
 
-Apple's legally in the right here.
+What sucks about all this is that Apple's legally in the right here.
 
 They're exercising their right to control their platforms as they see fit!
 
