@@ -143,7 +143,7 @@ Governments, corporations, and individuals alike used the internet to send all k
 <!-- VIS: Stock images of generic government person, corporate employee, and average joe -->
 
 This was the early days of online web, so websites were largely read-only.
-<!-- VIS: web.archive.org/web/19961231235847/http://www.nasa.gov/ -->
+<!-- VIS: https://web.archive.org/web/19961231235847/http://www.nasa.gov/ -->
 
 Imagine walking around a mall to window-shop&mdash;you're not really there to interact with anything, but it's fun looking around and seeing what's new.
 <!-- VIS: Walking around a mall stock footage -->
@@ -673,156 +673,40 @@ Apple ain't the only one to do it, but dammit, they sure aren't nice about it.
 
 <!-- STUB -->
 
-(see new notes.md)
-
 These are only some of the reasons why we lose information.
 
 Why is this a problem?
 
 What can we do about it?
 
+Who gets to decide what gets saved?
+
+Just because we're all digital now doesn't mean we're safe from this. File formats and file systems can become obsolete and quickly forgotten. There will inevitably be countless dead links. And the physical storage we rely on all ultimately age.
+
+And just as a reminder of the fragility of our access to the body of information we have today, we don't know what global-scale exploits state-sponsored hackers have employed, waiting to trigger, closing the internet shut and potentially destroying some if not all data accessible within it.
+
+How will this affect us in the future?
+
+
+What's worth backing up?
+
+There's so much crap along with the stuff we actually care about, that it becomes a needle-in-a-haystack situation if we try to filter out what's worth keeping.
+
+If there was such a thing as an automatic archive that filters by popularity, who gets to decide what's popular?
+
+What defines "popular"? A translated version of an ad may be popular in that many people have seen it, but did any of them care? On the flip side, there are pieces of information that are completely irrelevant until much later.
+
+It introduces perverse incentives too. Some will try to reach the threshold just so they can say a thing they did made it to the archive, even though the grand majority of them, no one would ever really care about.
+
+Bots? How do we filter them out? There are industrial IP addresses, but a lot of bots run on residential, either through proxies like computer viruses, or just some dudes carelessly running a bot network from home.
+
+Who's hosting it? There's the Internet Archive but they're already stretching their funds as it is.
+
+Then, as mentioned earlier, the intellectual property rights. A product can exist and be pulled down overnight. If it wasn't safe to store it while it existed, and it no longer exists to be archived once it's shut down, does that mean someone just has to hold the copyright hot potato until it's safe to archive for public viewing?
+
+Do we store AI-generated content? Most are clearly slop nobody wants, some are divisive (popular AI movies), and a few are widely accepted (AI memes). Again, if so, where do we draw the line?
+
 ...
 
 <!-- END SCREEN -->
 <!-- MUSIC: Frostbounce -->
-
-
-
-
-
-
-
-
-
-
-
----
-
-<!-- SECTION: Cutting Room -->
-
-<!-- TOOD: Consider turning these into a YT Short -->
-
-## Because the bigwigs said so
-
-Netflix and other streaming services geoblocking or deleting shows
-feat. licensing agreements
-
-## To be deleted was the point
-
-<!-- List item: Ephemeral by Design -->
-
-## MySpace
-
-MySpace
-(why did MySpace die?)
-
-<!-- List item: Competition -->
-
-## Video Games
-
-<!-- VIS: Montage of game shutdown news -->
-
-<!-- STUB -->
-
-Video games shut down cus of copyrighted content
-devs cite not worth maintaining
-StopKillingGames
-
-<!-- list item: Licensing issues -->
-
-<!-- STUB -->
-
-Unus Annus
-
-Limited-time events (Fortnite, Gachas)
-
-<!-- List item: Ephemeral by design -->
-
-## The Beginning
-
-<!--TODO: Cut -->
-
-<!-- TRANSITION -->
-<!-- MUSIC: PROJECT ACES - BRIEFING I (Ace Combat Zero) -->
-
-The internet escaped Area 51 in 1972.
-<!-- TEXT: *It did not actually come from Area 51... as far as I know. -->
-<!-- This is to imply that the technology was military-only up until this point. -->
-<!-- VIS: Globe escaping Area 51 (stock image) -->
-<!-- Cite 02-01: https://internethistory.org/early-internet/ -->
-
-It's when network-connected computers became more widespread and accessible by the John Developers of the world.
-
-Before this, we were already able to communicate directly from human to human.
-For those unaware of this technology, this is called "talking".
-<!-- VIS: Stock video of people talking -->
-<!-- TEXT: Talking -->
-<!-- Cite 02-02: https://www.history.com/articles/early-humans-language -->
-<!-- This citation is supposed to be a joke, but it's valid anyway. -->
-
-But it wasn't until the release of ARPANET when the first send-and-receive email software was exposed to normies,
-pioneering what would eventually evolve into terminally online men pretending to be cute anime girls.
-<!-- VIS:
-- Various images of ARPANET and the email software
-- Discord user sends "Hewwoooo Nyaaa~ :3" with anime picture and romanized japanese name 
--->
-<!-- TEXT: <-- 29-year-old man -->
-<!-- Cite 02-01 -->
-
-This allowed humans to communicate through their computers, even if the two parties are miles apart!
-<!-- VIS: ARPANET map; draw a line between two ends; show rage comic meme :) heads on both ends -->
-
-And unlike telephones, you could just... not reply!
-<!-- VIS: turn one head to D:< -->
-
-It was revolutionary as modern standards such as IP over Avian Carriers won't have existed for a few more decades.
-<!-- VIS: Stock footage of a pigeon -->
-<!-- Cite 02-03: https://www.rfc-editor.org/info/rfc1149/ -->
-
-**Un**like IPoAC, a major downside of the ARPANET email is its use of digital storage.
-<!-- VIS:
-- Pigeon holding a letter
-- Split the screen with computer hacker bits and numbers on the right
--->
-
-While it is near-instantaneous and therefore far more convenient, the medium these messages are stored on are several magnitudes more expensive per character than traditional mail.
-<!-- Cite 02-04: https://www.retrowow.co.uk/social_history/70s/cost_1970_usa.php -->
-<!-- Cite 02-05: https://makeonepagers.com/blog/how-many-words-on-one-page -->
-<!-- Cite 02-06: https://ourworldindata.org/grapher/historical-cost-of-computer-memory-and-storage -->
-<!-- VIS: 1970 New York Times newspaper -->
-<!-- TEXT: A New York Times Newspaper costed 83 today-cents, there were multiple pages, and it had printed stuff on it! -->
-<!-- VIS: Split the screen with a picture of Magnetic Tape -->
-<!-- TEXT: 31.5 today-dollars per 1000 characters! -->
-<!-- TEXT (bottom): im obviously being fecitious here lol -->
-
-Well, for banks, this was just the cost of doing business; they did benefit quite a lot from this whole digital storage thing.
-But researchers? And, engineers? They're practically homeless compared to them.
-<!-- VIS:
-- Bank Accountant stock video
-- Stressed researcher stock image
-- Stressed engineer stock image
--->
-<!-- TEXT: /s -->
-
-So, while they had their fancy new email technology, they actually couldn't afford to store most of their messages.
-
-They had to prioritize saving "important" things like *scientific research*, and, *state secrets*&ndash;
-Ugh, who cares!
-<!-- VIS:
-- Chemisty stock video
-- Blurred documents
--->
-<!-- TEXT: [REDACTED] -->
-
-To be fair, if a conversation was important enough, they often fall back to older technology and print it on paper, making it *completely immune*... to water damage.
-<!-- VIS: Printing on paper stock video -->
-
-And if it gets lost, then, just send it again.
-<!-- Reuse rage comic arpanet bit earlier -->
-
-That's not to say it wasn't inconvenient, but it was a helluvalot better than walking across the room~!
-
-We don't know much of that chitchat is worth anything to us today, but nonetheless, that marks one of the first losses of data attributable to the internet: Limitations of Technology
-<!-- VIS: Writing "Limitations of Technology" onto the list -->
-
-<!-- !SECTION -->
