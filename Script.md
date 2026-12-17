@@ -1,5 +1,16 @@
 # The Internet Constantly Forgets
 
+<!-- NOTE for editors
+- Many parts of the video won't have full-screen visuals, like when only showing a logo.
+  Use various background images, gradients, etc. during these.
+  Background scenery, repeating patterns, even gameplay.
+  Make sure it's either blurred out or darkened (usually both) to improve contrast between the focus of the frame.
+
+- Adding to that, not all screen capture have to be fullscreen.
+  Use image/video crop and fullscreen interchangeably to vary the visuals.
+  Exclusively crop captures from the Wayback Machine.
+-->
+
 ## Intro
 
 (Stumble upon a Reddit post about old Flash games)
