@@ -409,8 +409,59 @@ Unsustainable Capitalism.
 
 Gone overnight. Just like that.
 
+## Forum Wars
 
-<!-- TRANSITION -->
+<!-- STUB -->
+
+<!-- VIS:
+A montage of articles/posts about Digg's 4.0 update (negative reactions)
+- https://medium.com/i-m-h-o/competition-not-found-the-rise-and-inevitable-fall-of-reddit-1e1fcdea99c4
+- https://miro.medium.com/v2/resize:fit:640/format:webp/0*uiIZoly2PUFMO6DC.png
+- https://www.techradar.com/news/internet/web/the-death-of-digg-is-not-exaggerated-720550
+- https://www.reddit.com/r/software/comments/ewzie/reddit_likely_to_replace_digg_as_the_no_1_social/
+- https://www.theguardian.com/technology/blog/2010/jun/03/digg-dead-falling-visitors
+- https://nowtoronto.com/news/digg-is-dead/
+- https://www.cnet.com/culture/why-i-gave-up-on-digg/
+- https://www.computerworld.com/article/1538428/elgan-why-digg-failed.html
+- https://searchengineland.com/digg-v4-how-to-successfully-kill-a-community-50450
+- 
+
+
+
+
+-->
+
+Digg
+why did users leave digg?
+
+Funnily enough, it actually does count towards unsustainable capitalism as well, but I put it here cus of what happens next.
+
+People start putting Reddit posts in Digg
+<!-- VIS:
+- https://www.huffpost.com/entry/reddit-digg-rivalry-heats_n_699225
+- https://thenextweb.com/news/reddit-games-the-new-digg-has-7-of-its-own-posts-on-the-front-page
+- https://www.reddit.com/r/digg/comments/d78na/whats_with_all_the_reddit_articles_on_the_diggcom/
+-->
+
+Reddit is still in the red
+
+Reddit boycott
+18+ all the things
+
+locking down the site
+
+deleted posts
+
+content poisoning
+
+
+
+It's not that unlikely that we'll see history repeat itself... assuming we aren't already.
+
+The problem with this is that, if 
+
+<!-- List item: User Revolt -->
+
 ## Media Formats
 
 ### Flash Games
