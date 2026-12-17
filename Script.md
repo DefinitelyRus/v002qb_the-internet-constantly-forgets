@@ -74,7 +74,7 @@ Sometimes, something benign lies dormant for **decades**, then suddenly, it's th
 <!-- VIS: Article about the Golden State Killer -->
 <!-- Cite 01-03: https://www.npr.org/sections/thetwo-way/2018/04/27/606624218/in-hunt-for-golden-state-killer-investigators-uploaded-his-dna-to-genealogy-site -->
 
-But, when I encounter stuff like **this**<?>, I can't help but feel like *that* statement couldn't be further from the truth.
+But, when I encounter stuff like **this**?, I can't help but feel like *that* statement couldn't be further from the truth.
 <!-- VIS: Apple article not found -->
 <!-- Cite 01-04: https://www.apple.com/hotnews/thoughts-on-flash/ -->
 
