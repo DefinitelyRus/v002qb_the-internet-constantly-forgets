@@ -7,7 +7,9 @@ Also explore the legal and technical aspects of the problem. Talk about how rest
 Who gets to decide what gets saved?
 
 This isn't just a problem of keeping the data, but also accessing it, and it's already been a problem. Many people still have the original copies of media, like deprecated formats and media recorded on proprietary physical storage formats, making the recovery of such media exponentially and increasingly more difficult to perform, with projects like "ReBoot Revival" serving as an example of such a struggle.
+
 Just because we're all digital now doesn't mean we're safe from this. File formats and file systems can become obsolete and quickly forgotten. There will inevitably be countless dead links. And the physical storage we rely on all ultimately age.
+
 And just as a reminder of the fragility of our access to the body of information we have today, we don't know what global-scale exploits state-sponsored hackers have employed, waiting to trigger, closing the internet shut and potentially destroying some if not all data accessible within it.
 
 The whole Reddit boycott
