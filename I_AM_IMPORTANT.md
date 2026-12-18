@@ -18,6 +18,10 @@ Example:
 However, if you're not quite sure what part to capture, or if you think it's better shown in full screen, then a full-size screenshot is perfectly fine.
 We can always crop it later.
 
+If you're unsure what tool to use to take screenshots, I'm partial to using **Flameshot** since it saves directly to a specified folder without all the extras that come with ShareX.
+Just note that you might have to bind the Print Screen button to take a screenshot using Flameshot instead of Snipping Tool.
+You can do this in the Flameshot settings.
+
 ## Files
 
 ### Naming
