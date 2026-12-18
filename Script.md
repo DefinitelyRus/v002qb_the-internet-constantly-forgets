@@ -650,8 +650,10 @@ Some clickity clackity later, Flash emulators were born, and we're able to play 
 <!-- CLIP: Continue clip snippet(s) of us playing Boxhead 2Play for 5 more seconds -->
 
 Had Adobe been more insidious about shutting down Flash, which we've seen many-a-time before from Nintendo, emulation efforts like these wouldn't have been as easy.
+<!-- VIS: Adobe, Adobe Flash, and Nintendo logos -->
 
 Fair enough to them; it's not like the games themselves are gone, but if there's no way to run it, what the hell's the difference right?
+<!-- VIS: (≖_≖ ) -->
 
 ### ReBoot
 
@@ -667,6 +669,7 @@ a show that pioneered long-format computer animations, in a time when those are 
 <!-- NOTE: It is very important that the total clip length from ReBoot doesn't exceed 7 seconds. -->
 
 Having understood the importance of it, a documentary named ReBoot ReWind was launched.
+<!-- VIS: ReBoot ReWind logo -->
 
 They *probably* didn't expect that this whole thing would become a larger undertaking, however,<!-- next VIS starts after this line -->
 when they found out that the original master tapes were still with Mainframe Studios,
