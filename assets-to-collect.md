@@ -34,11 +34,13 @@
 - [ ] Mainframe Studios
 - [ ] Telus Storyhive
 - [ ] Linus Media Group (or Linus Tech Tips)
+- [ ] GoFundMe
 
 ### Apple
 
 - [ ] Apple
 - [ ] X / Twitter
+- [ ] Y logo (parody)
 
 ## Screenshots
 
@@ -56,6 +58,7 @@
 - [ ] [IMDb (2000 Wayback Machine)](https://web.archive.org/web/20001018024101/http://www.imdb.com/)
 - [ ] [Complaint Generator](https://www.pakin.org/complaint?full=yes)
 - [ ] [Amazon (1999 Wayback Machine)](https://web.archive.org/web/19991013091817/http://amazon.com/)
+- [ ] Non-existent URL error page (`https://gnugnugnu.com/` / `https://twatter.com`)
 
 ### Acquisitions
 
@@ -78,6 +81,7 @@
 - [ ] [Elgan: Why Digg Failed - Computerworld](https://www.computerworld.com/article/1538428/elgan-why-digg-failed.html)
 - [ ] [Digg v4: How to Successfully Kill a Community - Search Engine Land](https://searchengineland.com/digg-v4-how-to-successfully-kill-a-community-50450)
 - [ ] [RIP Digg - TechCrunch](https://techcrunch.com/2011/03/19/rip-digg/)
+- [ ] Digg homepage in 2007 vs in 2010
 - [ ] [YouTube Interface Overhaul Sparks User Fury in 2025 - Android Gadget Hacks](https://android.gadgethacks.com/news/youtube-interface-overhaul-sparks-user-fury-in-2025/)
 - [ ] [Reddit-Digg Rivalry Heats Up - HuffPost](https://www.huffpost.com/entry/reddit-digg-rivalry-heats_n_699225)
 - [ ] [Reddit Games the New Digg Has 7 of Its Own Posts on the Front Page - The Next Web](https://thenextweb.com/news/reddit-games-the-new-digg-has-7-of-its-own-posts-on-the-front-page)
@@ -104,6 +108,8 @@
 - [ ] [Reddit Blackout API Protest Moderators Suspended NSFW - The Verge](https://www.theverge.com/2023/6/20/23767848/reddit-blackout-api-protest-moderators-suspended-nsfw)
 - [ ] [Reddit Changing Safe For Work Communities NSFW Not Acceptable - The Verge](https://www.theverge.com/2023/6/21/23768836/reddit-changing-safe-for-work-communities-nsfw-not-acceptable)
 - [ ] [Making Content from Discoverable Servers Easier to Discover - Discord Blog](https://discord.com/blog/making-content-from-discoverable-servers-easier-to-discover)
+- [ ] Reddit boycott example screenshot 1 (`reddit_boycott_example_1.jpg`)
+- [ ] Reddit boycott example screenshot 2 (`reddit_boycott_example_2.jpg`)
 
 ### Media Formats
 
@@ -113,11 +119,13 @@
 - [ ] [Apple's Steve Jobs Posts Public Letter on Adobe Flash - ABC News](https://abcnews.com/Technology/apples-steve-jobs-posts-public-letter-adobe-flash/story?id=10508997)
 - [ ] [Adobe Flash Player End of Life General Information](https://www.adobe.com/products/flashplayer/end-of-life-alternative.html#:~:text=Adobe%20Flash%20Player%20EOL%20General%20Information)
 - [ ] [Adobe Animate formerly Flash will be discontinued - Reddit](https://www.reddit.com/r/webdev/comments/1qu7yqc/adobe_animate_formerly_flash_will_be_discontinued/)
+- [ ] ReBoot ReWind logo / page
 
 ### Apple
 
 - [ ] [Apple Support Community Shuts Down After 28 Years, Forums Removed Entirely - Mac Observer](https://www.macobserver.com/news/apple-support-community-shuts-down-after-28-years-forums-removed-entirely/)
 - [ ] [Apple Support Discussions Welcome (2015 Wayback Machine)](https://web.archive.org/web/20150701162357/https://discussions.apple.com/welcome)
+- [ ] Reddit Apple thread screenshot (`https://www.reddit.com/r/apple/s/2UN3KXZn48`)
 
 ## Images & Videos
 
@@ -125,26 +133,27 @@
 
 - [ ] Hide the Pain Harold meme
 - [ ] Dog stealing data meme
-- [ ] Miku disgust image (`miku_disgust.jpg`)
+- [*] Miku disgust image (`miku_disgust.jpg`)
 - [ ] James Gunn's Deleted Tweets articles screenshot ([Daily Mail](https://www.dailymail.com/news/fb-5976069/JAMES-GUNNS-DELETED-TWEETS.html))
 - [ ] Golden State Killer article screenshot ([NPR](https://www.npr.org/sections/thetwo-way/2018/04/27/606624218/in-hunt-for-golden-state-killer-investigators-uploaded-his-dna-to-genealogy-site))
+- [ ] Sticky note with "CONSTANTLY" placed over "never"
 
 ### World Wide Web
 
-- [ ] ASCII art of virtual boobies (or proxy image)
+- [*] ASCII art of virtual boobies (or proxy image)
 - [ ] Stock images:
   - [ ] Generic government person
   - [ ] Corporate employee
   - [ ] Average joe
-- [ ] Web rings hand-drawn / paper diagram
 - [ ] Jackie Chan wtf meme
 - [ ] Mike Wazowski meme
-- [ ] Miku dismay image (`miku_dismay.jpg`)
-- [ ] White House image & address text (`1600 Pennsylvania Ave NW, Washington, DC 20500`)
-- [ ] Domain name / IP mapping graphic (`google.com` -> `172.217.26.238`)
-- [ ] Hot singles ad image (`hot_singles.jpg`)
+- [*] Miku dismay image (`miku_dismay.jpg`)
+- [ ] White House image
+- [*] Hot singles ad image (`hot_singles.jpg`)
 - [ ] Stock image: Tech nerd using an old computer
 - [ ] Stock footage: Walking around a mall
+- [ ] Web ring diagram drawing (rectangle icons in a circle with "WEB" on top)
+- [ ] Mall analogy image shown 3 times with "week 1", "week 2", "week 3" labels
 
 ### Acquisitions
 
@@ -152,32 +161,34 @@
 - [ ] Tricked, backstabbed, and bamboozled meme
 - [ ] Grinch GIF / corporate devious plan image
 - [ ] Lvl 1 / Lvl 100 Mafia meme
-- [ ] 27 years text graphic
+- [ ] Thesaurus inspect element screen capture ("User" = "Human whose wallet shall be harvested")
 
 ### Forum Wars
 
+- [ ] Montage of articles/posts about Digg's 4.0 update
 - [ ] YouTube mobile UI overhaul screenshot ([Android Gadget Hacks](https://android.gadgethacks.com/news/youtube-interface-overhaul-sparks-user-fury-in-2025/))
-- [ ] Table-flip meme `( ノÒ дÓ)ノ ┻━┻`
+- [ ] Screenshots of the old YouTube mobile UI in 2020
 - [ ] Kevin Rose photo
 - [ ] Crab GIF (`https://tenor.com/view/crab-gif-26300412`)
 - [ ] Reddit blackout statistics image (`https://preview.redd.it/the-statistics-of-how-much-content-on-reddit-goes-dark-v0-7dujuedgti5b1.jpg`)
 
 ### Media Formats
 
-- [ ] Black kid fading away meme (with Adobe Flash logo overlaid)
-- [ ] Stock photo: Kid on a school computer (with Boxhead 2Play gameplay edited in)
+- [ ] Black kid fading away meme
+- [ ] Stock photo: Kid on a school computer
 - [ ] Tricorn hat and hand hook PNGs
 - [ ] ReBoot documentary footage / D-1 tapes images & video clips:
   - [ ] `https://youtu.be/inKdUICLmXY`
   - [ ] `https://www.youtube.com/watch?v=Xhk-dwICZbY`
   - [ ] `https://www.youtube.com/watch?v=fuEJWmxWkKw`
+- [ ] MW2 Ghost in the Gulag clip (`https://youtu.be/_BkXumt-8ZI?t=350`)
 - [ ] D-1 tapes with green "smoke" effect
-- [ ] Bosch BTS DCR-300 and DCR-500 machine photos (with smoking effect)
+- [ ] Bosch BTS DCR-300 and DCR-500 machine photos
 - [ ] IT specialist / specialist tech guy PNG overlay (`https://youtu.be/GlkJFOw-99U`)
 - [ ] Empty wallet meme
 - [ ] Reddit failing to draw a maple leaf in r/place image
 
 ### Apple
 
-- [ ] Using my sister's iPhone footage
-- [ ] Stock images / devices without a headphone jack & eyeroll emoji image
+- [ ] iPhone Stock Footage
+- [ ] Stock images of devices without a headphone jack
