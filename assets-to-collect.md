@@ -44,6 +44,8 @@
 
 ## Screenshots
 
+Refer to [I_AM_IMPORTANT.md](/I_AM_IMPORTANT.md) for instructions on how to take screenshtos.
+
 ### Intro
 
 - [ ] [Childhood game Boxhead 2Play friends and I would...](https://www.reddit.com/r/gaming/comments/8o7a2m/childhood_game_boxhead_2play_friends_and_i_would/)
