@@ -411,9 +411,9 @@ Gone overnight. Just like that.
 
 ## Forum Wars
 
-<!-- STUB -->
+### Digg
 
-<!-- VIS:
+<!-- VIS/Cite:
 A montage of articles/posts about Digg's 4.0 update (negative reactions)
 - https://medium.com/i-m-h-o/competition-not-found-the-rise-and-inevitable-fall-of-reddit-1e1fcdea99c4
 - https://miro.medium.com/v2/resize:fit:640/format:webp/0*uiIZoly2PUFMO6DC.png
@@ -424,15 +424,79 @@ A montage of articles/posts about Digg's 4.0 update (negative reactions)
 - https://www.cnet.com/culture/why-i-gave-up-on-digg/
 - https://www.computerworld.com/article/1538428/elgan-why-digg-failed.html
 - https://searchengineland.com/digg-v4-how-to-successfully-kill-a-community-50450
-- 
-
-
-
-
+- https://techcrunch.com/2011/03/19/rip-digg/
 -->
 
-Digg
-why did users leave digg?
+Quick tangent: y'all know how YouTube changed its UI **again**(?) and is somehow even *worse* than before?
+Which, *itself* was worse than the one before it!
+<!-- VIS: Screenshots of the old YouTube mobile UI in 2020 -->
+<!-- Cite: https://android.gadgethacks.com/news/youtube-interface-overhaul-sparks-user-fury-in-2025/ -->
+
+Well, Digg did the same thing.
+But not only that; they rebuilt the entire thing from scratch with the launch of Digg version 4.
+<!-- VIS: Digg homepage in 2007 vs in 2010 -->
+
+This overhaul, and the many changes that preceded it, made it abundantly clear for its users that they were *not* the priority anymore.
+<!-- VIS: https://www.cnet.com/culture/why-i-gave-up-on-digg/#:~:text=The%20latest%20redesign%20put%20the%20power%20of%20submission%20largely%20in%20the%20hands%20of%20publishers%2E -->
+
+They went and prioritized commercial entities over individuals!
+It seemed like they wanted the place to become a hotspot for online articles,
+and therefore drive advertising and investment into their platform.
+<!-- VIS:
+- [They went and...] ヽ(°〇°)ﾉ
+- [It seemed like...] (idk)
+-->
+
+A huge chunk of their users were outraged over this.
+Some migrated to Reddit, who did&mdash;and largely still does&dash;prioritize community-made content.
+Others began manipulating the home page to show Reddit threads, as a bit of a... middle finger, I guess.
+<!-- VIS:
+- [A huge chunk...] ( ノÒ дÓ)ノ ┻━┻
+- [Some migrated to...] Reddit logo
+- [Others began manipulating...] https://www.huffpost.com/entry/reddit-digg-rivalry-heats_n_699225
+- [Others began manipulating...] https://thenextweb.com/news/reddit-games-the-new-digg-has-7-of-its-own-posts-on-the-front-page
+-->
+
+It was **so bad** that even Kevin Rose&mdash;one of the site's founders&mdash;pretty much stopped using the thing!
+<!-- VIS: Image of Kevin Rose -->
+
+The platform tried to roll back many of the changes, but by then, it was already too little, too late.
+<!-- VIS/Cite: https://www.cnet.com/culture/changes-and-fixes-coming-to-diggs-redesign/ -->
+
+Digg went from 164 million valuation and plummeted to *just* 500 thousand... or about 20 Honda Civics.
+<!-- Cite: https://www.forbes.com/sites/jeffbercovici/2012/07/12/digg-once-worth-164-million-sold-to-betaworks-for-500k/ -->
+<!-- Cite: https://automobiles.honda.com/civic-sedan -->
+
+It was since bought by BuySellAds,
+very... confidence inspring,
+and bought again, this time, by Kevin Rose himself and Reddit co-founder, Alexis Ohanian.
+*Actually* confidence inspiring.
+<!-- VIS/Cite:
+- [It was since...] https://www.fastcompany.com/40564131/digg-was-just-bought-by-an-ad-tech-company-called-buysellads
+- [and bought again...] https://techcrunch.com/2025/03/05/kevin-rose-and-alexis-ohanian-acquire-digg/
+-->
+
+That said, old threads remain inaccessible at this time.
+<!-- VIS: https://digg.com/news/story/mrbabyman_says_please_dont_let_individual_content_curation_die -->
+
+People anticipated its return in 2025, but was shut down again shortly after because...
+**AI crawlers were just bombarding their site!**
+<!-- VIS/Cite: https://9to5mac.com/2026/03/13/digg-shuts-down-two-months-after-highly-anticipated-return/ -->
+<!-- Cite: https://techcrunch.com/2026/03/13/digg-lays-off-staff-and-shuts-down-app-as-company-retools/ -->
+
+They're not the only ones to suffer from this either.
+Ever notice how more and more websites lock their content behind sign-ups or paywalls?
+<!-- VIS: https://www.rtings.com/monitor/reviews/dell/alienware-aw3226q (click on any blurred thing) -->
+
+It seems the internet is not only forgetting, but the parts it does remember are becoming increasingly segmented!
+<!-- VIS: https://discussingdisability.wordpress.com/wp-content/uploads/2013/05/walledgardens1.jpg?w=390 -->
+
+We'll talk about that another time, so get subscribed.
+<!-- VIS: Subscribe button -->
+
+Funnily enough, this whole thing actually does count towards unsustainable capitalism as well(?), but I put it here cus of what happens next.
+<!-- VIS: Show the list, highlight "Unsustainable Capitalism" -->
+
 
 Funnily enough, it actually does count towards unsustainable capitalism as well, but I put it here cus of what happens next.
 
