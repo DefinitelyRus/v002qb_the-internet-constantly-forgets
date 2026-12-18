@@ -497,34 +497,116 @@ We'll talk about that another time, so get subscribed.
 Funnily enough, this whole thing actually does count towards unsustainable capitalism as well(?), but I put it here cus of what happens next.
 <!-- VIS: Show the list, highlight "Unsustainable Capitalism" -->
 
+### Reddit
 
-Funnily enough, it actually does count towards unsustainable capitalism as well, but I put it here cus of what happens next.
+Reddit, the platform Digg users have migrated to, wasn't profitable either!
+<!-- VIS: (Digg logo) -> (Reddit logo) -->
 
-People start putting Reddit posts in Digg
+It actually wasn't until the third quarter of 2024 until the platform reported its **first** profitable period!
+<!-- VIS/Cite: https://investor.redditinc.com/news-events/news-releases/news-details/2024/Reddit-Announces-Third-Quarter-2024-Results/ -->
+
+This was in large part thanks to strong growth in advertising and AI data licensing deals.
+
+What people were mad about was the changes to API access.
+From hereon out, every 1000 API calls would cost 24 cents, up from 0 cents.
+<!-- VIS/Cite: https://www.aljazeera.com/news/2023/6/12/why-are-thousands-of-reddit-pages-going-dark-for-48-hours -->
+
+That's not a lot for an individual user, but for a third-party app like Apollo&mdash;
+one that simply offered a better UI and custom themes&mdash;
+this change would cost a claimed $20M per year to operate.
 <!-- VIS:
-- https://www.huffpost.com/entry/reddit-digg-rivalry-heats_n_699225
-- https://thenextweb.com/news/reddit-games-the-new-digg-has-7-of-its-own-posts-on-the-front-page
-- https://www.reddit.com/r/digg/comments/d78na/whats_with_all_the_reddit_articles_on_the_diggcom/
+- [That's not a...] https://tenor.com/view/crab-gif-26300412
+- [but for a...] Apollo logo
+- [one that simply...] Apollo screenshots
+- [this change would...] https://uk.pcmag.com/social-media/147136/developer-says-access-to-reddits-api-would-cost-him-20m-per-year
 -->
 
-Reddit is still in the red
+Other apps like Sync, Reddplant, and Reddit is Fun have since also shut down, citing similar reasons.
+<!-- VIS (logos):
+- Sync
+- Reddplant
+- Reddit is Fun
+-->
+<!-- Cite: 
+- https://www.reddit.com/r/Android/comments/144jwph/sync_for_reddit_will_shutdown_on_june_30_2023/
+- https://www.reddit.com/r/ReddPlanet/comments/144glbz/an_unfortunate_goodbye/
+- https://news.ycombinator.com/item?id=36246398
+-->
 
-Reddit boycott
-18+ all the things
+Despite the backlash, Reddit CEO Steve Huffman stood his ground,
+and confirmed there are no plans to revise the changes.
 
-locking down the site
+On June 12, 2023, nearly 7000 subreddits were privated, severely affecting Reddit's usability for the next 48 hours.
+<!-- VIS: https://preview.redd.it/the-statistics-of-how-much-content-on-reddit-goes-dark-v0-7dujuedgti5b1.jpg?width=1080&crop=smart&auto=webp&s=2749d5ef714da0618486fff8627f1bcb0e15d520 -->
 
-deleted posts
+They demanded that some changes, particularly regarding the API pricing,
+<!-- VIS/Cite: https://old.reddit.com/r/Save3rdPartyApps/comments/1476ioa/reddit_blackout_2023_save_3rd_party_apps/?cache-bust=1797587785542 -->
 
-content poisoning
+But all that seemed to happen is tell Huffman that they'll be back in 2 days!
+<!-- VIS: 🫵 😂 -->
+<!-- Cite: https://www.theverge.com/2023/6/13/23759559/reddit-internal-memo-api-pricing-changes-steve-huffman -->
 
+Over **5000** subreddits decided to extend their blackout indefinitely.
+<!-- VIS/Cite: https://www.theverge.com/2023/6/13/23759674/reddit-mods-blackout-protest-extended-indefinitely -->
 
+Reddit then threatened community mods to reopen their subreddits.
+Some folded to the pressure and reopened,
+others switched to 18-plus-only so Reddit can't put ads, which Reddit obviously didn't like.
+<!-- VIS/Cite:
+- https://www.theverge.com/2023/6/20/23767848/reddit-blackout-api-protest-moderators-suspended-nsfw
+- https://www.theverge.com/2023/6/21/23768836/reddit-changing-safe-for-work-communities-nsfw-not-acceptable
+-->
 
-It's not that unlikely that we'll see history repeat itself... assuming we aren't already.
+Skipping a **ton** of details, we're here now today.
+<!-- VIS -->
 
-The problem with this is that, if 
+Reddit is still alive, but just about every other thread has deleted or poisoned content!
+<!-- VIS: reddit_boycott_example_2.jpg -->
 
+Leaving us in a situation exactly like this.
+<!-- VIS: reddit_boycott_example_1.jpg -->
+
+Many communities have since moved to Discord, a platform that's *inherently* not designed to be publicly searchable, **even** with their recent changes.
+<!-- VIS:
+- Discord logo
+- [even with their...] https://discord.com/blog/making-content-from-discoverable-servers-easier-to-discover
+-->
+
+---
+
+Great!
+<!-- VIS: (≖_≖) -->
+
+We lost bastions of info from Digg, which can't seem to pull itself back up.
+<!-- VIS: Digg logo -->
+
+Then Reddit appears to just push its users into submission(.), cus they know they will~.
+<!-- VIS: Reddit logo -->
+
+And those that left(,) switched over to Discord(,) where it can't easily be accessed!
+<!-- VIS: Discord -->
+
+**What the hell!**
+<!-- VIS: ヽ(｀Д´#)ﾉ ﾑｷｰ!! -->
+
+What this tells me is that... we, as a collective, have the power to refuse through *user revolt*.
 <!-- List item: User Revolt -->
+
+We *can* fight back!
+It's just that... right now, we seem to only have bad options.
+<!-- VIS: (ง •̀_•́)ง -->
+
+But, hey, apparently Digg is back again&mdash;again, so... we might see it come back from the grave(?), maybe?
+<!-- Cite: https://www.theverge.com/tech/927230/digg-is-back-again-again -->
+<!-- VIS: https://digg.com/ -->
+
+I dunno.
+<!-- VIS: (≖_≖ ) -->
+
+Can we have some good news?
+<!-- VIS: \(”˚☐˚)/ -->
+
+Let's have some good news.
 
 ## Media Formats
 
