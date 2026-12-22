@@ -40,7 +40,7 @@
 
 - [x] Apple  
 - [x] X / Twitter  
-- [ ] Y logo (parody)
+- [ ] Y logo (poorly drawn parody)
 
 ## Screenshots
 
@@ -135,27 +135,30 @@ Refer to [I\_AM\_IMPORTANT.md](http:///I_AM_IMPORTANT.md) for instructions on ho
 
 - [x] Hide the Pain Harold meme  
 - [x] Dog stealing data meme  
-- \[\*\] Miku disgust image (`miku_disgust.jpg`)  
+- [x] Miku disgust image (`miku_disgust.jpg`)  
 - [ ] James Gunn's Deleted Tweets articles screenshot ([Daily Mail](https://www.dailymail.com/news/fb-5976069/JAMES-GUNNS-DELETED-TWEETS.html))  
 - [ ] Golden State Killer article screenshot ([NPR](https://www.npr.org/sections/thetwo-way/2018/04/27/606624218/in-hunt-for-golden-state-killer-investigators-uploaded-his-dna-to-genealogy-site))  
 - [ ] Sticky note with "CONSTANTLY" placed over "never"
+- [ ] "The Internet Never Forgets" on a piece of paper with an underlined scribble
+- [ ] Piece of paper with "They'll remember everything you send"
 
 ### World Wide Web
 
-- \[\*\] ASCII art of virtual boobies (or proxy image)  
+- [x] ASCII art of virtual boobies (or proxy image)  
 - [x] Stock images:  
   - [x] Generic government person  
   - [x] Corporate employee  
   - [x] Average joe  
 - [x] Jackie Chan wtf meme  
 - [x] Mike Wazowski meme  
-- \[\*\] Miku dismay image (`miku_dismay.jpg`)  
+- [x] Miku dismay image (`miku_dismay.jpg`)  
 - [x] White House image  
-- \[\*\] Hot singles ad image (`hot_singles.jpg`)  
+- [x] Hot singles ad image (`hot_singles.jpg`)  
 - [x] Stock image: Tech nerd using an old computer  
 - [x] Stock footage: Walking around a mall  
 - [ ] Web ring diagram drawing (rectangle icons in a circle with "WEB" on top)  
 - [ ] Mall analogy image shown 3 times with "week 1", "week 2", "week 3" labels
+- [ ] Webring image/diagram referenced in text (`webring.jpg`)
 
 ### Acquisitions
 
@@ -184,13 +187,25 @@ Refer to [I\_AM\_IMPORTANT.md](http:///I_AM_IMPORTANT.md) for instructions on ho
   - [ ] `https://www.youtube.com/watch?v=Xhk-dwICZbY`  
   - [ ] `https://www.youtube.com/watch?v=fuEJWmxWkKw`  
 - [ ] MW2 Ghost in the Gulag clip (`https://youtu.be/_BkXumt-8ZI?t=350`)  
-- [ ] D-1 tapes with green "smoke" effect  
+- [ ] D-1 tapes
+- [ ] Smoke green screen video
 - [ ] Bosch BTS DCR-300 and DCR-500 machine photos  
 - [ ] IT specialist / specialist tech guy PNG overlay (`https://youtu.be/GlkJFOw-99U`)  
-- [ ] Empty wallet meme  
+- [ ] Empty wallet meme
 - [ ] Reddit failing to draw a maple leaf in r/place image
+- [ ] Black kid fading away meme
+- [ ] Stock image of a shelf
+- [ ] Global map
 
 ### Apple
 
-- [ ] iPhone Stock Footage  
-- [ ] Stock images of devices without a headphone jack
+- [ ] iPhone Stock Footage (3-5 vids)
+- [ ] Images of devices without a headphone jack
+- [ ] Macintosh 128k transparency image (`https://commons.wikimedia.org/wiki/File:Macintosh_128k_transparency.png`)
+- [ ] Smartphone history hero image (`https://azure-na-images.contentstack.com/v3/assets/blt1ab210a573e530eb/blt6a41f375f640812a/690d22ed42faa9dd06595d0e/History_Blog_Hero_1.png`)
+- [ ] Unofficial Apple Archive screenshot (`https://cdn.iphoneincanada.ca/wp-content/uploads/2020/01/Screen-Shot-2020-01-27-at-12.29.53.png`)
+- [ ] Drake rejecting meme
+- [ ] Pirate ship sailing
+- [ ] IT military guy (`https://tse1.mm.bing.net/th/id/OIP.ridcNYlJ3GUkwnGA_nu29QAAAA?r=0&pid=Api`)
+- [ ] Old Intel-era Mac image
+- [ ] Apple support community welcome banner (2015 Wayback Machine) (`https://web.archive.org/web/20150701162357/https://discussions.apple.com/welcome`)
