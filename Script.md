@@ -136,6 +136,7 @@ According to Tim Berners-Lee, the inventor of the backend developer's arch nemes
 <!-- Cite: https://internethistory.org/commercialization/ -->
 
 By the end of 1994, that number ballooned to over **10,000** servers.
+<!-- TEXT: 70 -> 10,000 -->
 
 Governments, corporations, and individuals alike used the internet to send all kinds of media across the planet through the World Wide Web, made accessible by HTML.
 <!-- VIS: Stock images of generic government person, corporate employee, and average joe -->
