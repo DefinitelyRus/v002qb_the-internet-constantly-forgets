@@ -26,15 +26,12 @@ Why are they delet&ndash; eh, whatever.
 
 No longer supported... what?
 
-Ugh... tsk
-'kay...
+Ugh, 'kay...
 
 (type "Adobe flash player support")
 (enter)
 
-What...? Can't play it anymore?
-
-(scroll scroll)
+Can't play it anymore?
 
 What this...
 (click)
@@ -70,7 +67,8 @@ People get cancelled *all the time* for things they said or did, **years** ago!
 <!-- VIS: Swipe to show articles about James Gunn 2008-2012 Tweets -->
 <!-- Cite 01-02: https://www.dailymail.com/news/fb-5976069/JAMES-GUNNS-DELETED-TWEETS.html -->
 
-Sometimes, something benign lies dormant for **decades**, then suddenly, it's the key to some long-running crime.
+Something could lie dormant for **decades**!
+Then suddenly, it's the key to some long-running crime!
 <!-- VIS: Article about the Golden State Killer -->
 <!-- Cite 01-03: https://www.npr.org/sections/thetwo-way/2018/04/27/606624218/in-hunt-for-golden-state-killer-investigators-uploaded-his-dna-to-genealogy-site -->
 
