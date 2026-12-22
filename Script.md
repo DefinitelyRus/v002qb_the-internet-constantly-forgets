@@ -856,44 +856,82 @@ Legal action.
 
 Apple ain't the only one to do it, but dammit, they sure aren't nice about it.
 
-## Outro
+## Why worry?
 
-<!-- STUB -->
+Now, why is this even a problem, right?
+There are so many, more important things to worry about; why this?
 
-These are only some of the reasons why we lose information.
+Well, let me flip that on its head!
+With the amount of problems we have to deal with every day,
+won't it be nice to be able to get on your computer and experience things how they once were?
 
-Why is this a problem?
+As much as people like to dismiss it, the things that give us nostalgia let us relive our past,
+when things felt... simpler.
 
-What can we do about it?
+You like to preserve family photos, don't you?
+It's more or less the same thing(~).
 
-Who gets to decide what gets saved?
+I, personally, didn't have that fast of a computer when I was a toddler,
+so all I had were Flash games and whatever malware my sister copied over from the Internet Cafe.
 
-Just because we're all digital now doesn't mean we're safe from this. File formats and file systems can become obsolete and quickly forgotten. There will inevitably be countless dead links. And the physical storage we rely on all ultimately age.
+A decade or so later, if I wanted to play those games again, and had those emulators not existed,
+those experiences would just be long gone, like someone whose voice you don't even remember anymore.
 
-And just as a reminder of the fragility of our access to the body of information we have today, we don't know what global-scale exploits state-sponsored hackers have employed, waiting to trigger, closing the internet shut and potentially destroying some if not all data accessible within it.
+Even putting personal attachment aside, someone's old Macbook could still function as a home server.
+But with the forum shut down, that one helpful thread&mdash;as rare as it was&mdash;would've kept the laptop away from the landfill.
 
-How will this affect us in the future?
+Then, going back to the intro, these guys would not have faced consequences had their info just been erased off the face of the earth.
 
+And let's not forget that companies and governments alike **constantly** try to(,) sweep things under the rug(,) whenever it's convenient!
 
-What's worth backing up?
+Then again, keeping years of seemingly mundane info from the grand majority of users is indeed a tad silly, don't you think?
 
-There's so much crap along with the stuff we actually care about, that it becomes a needle-in-a-haystack situation if we try to filter out what's worth keeping.
+As someone who literally builds my own home server,
+and knowing just how much these things can cost to build *and* maintain, especially at scale,
+it's all the more important that we only store what's worth keeping.
 
-If there was such a thing as an automatic archive that filters by popularity, who gets to decide what's popular?
+... But who gets to decide that, right?
 
-What defines "popular"? A translated version of an ad may be popular in that many people have seen it, but did any of them care? On the flip side, there are pieces of information that are completely irrelevant until much later.
+Do we keep AI-generated content?
+Most are clearly slop nobody wants, some are divisive, and some get a pass cus it's funny or useful.
+And if you think about it more, humans generate a lot of slop themselves.
 
-It introduces perverse incentives too. Some will try to reach the threshold just so they can say a thing they did made it to the archive, even though the grand majority of them, no one would ever really care about.
+So... do we draw the line at popularity?
+How do we define *popular*?
+How do we count popularity?
+Who's gonna host these servers?
 
-Bots? How do we filter them out? There are industrial IP addresses, but a lot of bots run on residential, either through proxies like computer viruses, or just some dudes carelessly running a bot network from home.
+There are so many things to consider that it starts to sound more and more like an impossible problem to actually solve.
 
-Who's hosting it? There's the Internet Archive but they're already stretching their funds as it is.
+And to top it all off, we don't know what exploits hacker groups around the world have on the ready!
+We **literally** could just lose most if not all this info overnight!
 
-Then, as mentioned earlier, the intellectual property rights. A product can exist and be pulled down overnight. If it wasn't safe to store it while it existed, and it no longer exists to be archived once it's shut down, does that mean someone just has to hold the copyright hot potato until it's safe to archive for public viewing?
+## Control
 
-Do we store AI-generated content? Most are clearly slop nobody wants, some are divisive (popular AI movies), and a few are widely accepted (AI memes). Again, if so, where do we draw the line?
+There is a solution... and the solution is you.
 
-...
+As I alluded to earlier, we don't actually have to keep *everything*;
+we can just keep the things that matter to *us*, personally.
+
+I turned my old computer to a home server(,) to keep my important data safe and within my control,
+all while spending no more than fifty bucks on it&mdash;and only because I wanted more storage.
+
+You don't even have to go that far!
+These NAS boxes are ready to go, and they're getting cheaper.
+<!-- TEXT: I don't care which one you get; I'm not paid to say this lmao. -->
+
+If you've got some spare cash, why not donate to archive groups and open-source projects?
+
+Got nothing to spare?
+You can still keep the giants in check(!), because alternatives often exist, and you might even like it better.
+
+Look, this doesn't even fully solve **half** the problems I mentioned, **but it's something!**
+
+It's all about taking back control!
+
+If they don't have it, they know we'll just leave if they so much as try to encrappify.
+Because if **we** control our data, and you look far out and wide, the internet might just start to resemble its older self.
+Just a bunch of people's computers(,) talking to each other.
 
 <!-- END SCREEN -->
 <!-- MUSIC: Frostbounce -->
