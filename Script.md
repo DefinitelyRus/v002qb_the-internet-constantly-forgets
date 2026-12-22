@@ -734,17 +734,25 @@ The very containers we trust to keep our past?, are leaving them, *stuck* in the
 
 <!-- MUSIC: PROJECT ACES - Yinshi Valley -->
 
-<!-- VIS: Using my sister's iPhone -->
+<!-- CAM: iPhone Stock Footage -->
 
 You can't deny Apple's dominance in consumer tech.
 
 They might not have the biggest market share, but they sure are influential.
+<!-- VIS: https://gs.statcounter.com/os-market-share/mobile/worldwide -->
 
 I'm a huge fan of Apple; I even made sure the Airpods 4 I got for free, was paired to my Pixel.
+<!-- CAM: Place the Airpods and Pixel on the table, in sequence. -->
 
 That fanaticism was *obviously* all thanks to Apple's pioneering, when they made first normie-facing all-in-one PC with a graphical interface.
+<!-- VIS:
+- [That fanaticism was...] (∩˃o˂∩)♡ 🍎
+- [when they made...] https://commons.wikimedia.org/wiki/File:Macintosh_128k_transparency.png
+-->
 
 Similarly, the first iPhone laid the blueprint for what would eventually become the modern smartphone.
+<!-- VIS: https://azure-na-images.contentstack.com/v3/assets/blt1ab210a573e530eb/blt6a41f375f640812a/690d22ed42faa9dd06595d0e/History_Blog_Hero_1.png -->
+<!-- Image source: https://www.cellularsales.com/blog/a-mostly-quick-history-of-smartphones -->
 
 And then they also made wireless earphones the norm.
 <!-- VIS:
@@ -757,8 +765,11 @@ Because as Apple does, so does the rest of the industry.
 ---
 
 Given their massive presence in consumer tech, there was no shortage of people trying to write down and publicize their every move.
+<!-- VIS: 𓂃✍︎ -->
 
 One such attempt was the *Unofficial* Apple Archive.
+<!-- VIS: https://cdn.iphoneincanada.ca/wp-content/uploads/2020/01/Screen-Shot-2020-01-27-at-12.29.53.png -->
+<!-- Image source/Cite: https://www.iphoneincanada.ca/2020/01/27/apple-archive/ -->
 
 It was a **trove** of Apple ads, keynotes, and TV commercials, across many decades,
 which of course includes all the great things they did, and the not-so-good.
@@ -770,18 +781,31 @@ If I know **one** thing about Apple, it's that they have a *tight-grip* control 
 They don't want some passionate fan to show their history; they'll show *everything*!
 They only want people to see the *good* things-!
 Allegedly.
+<!-- VIS:
+- [They don't want...] Drake rejecting meme. Replace face with Apple logo.
+- TEXT: "Allegedly."
+-->
 
 And what, they're gonna ask the guy to remove *only* the parts they don't want people to see?
+<!-- VIS: (ㅅ •᷄ ₃•᷅ ) -->
+
 Ever heard of the Streissand Effect?
+<!-- VIS/Cite: https://www.britannica.com/topic/Streisand-effect -->
 
 It's far easier to just DMCA the sites that host their content!
+<!-- VIS: https://www.iphoneincanada.ca/2020/01/27/apple-archive/ -->
 
 ---
 
 The content themselves aren't actually *gone*-gone;
 they're still perfectly accessible!, through alternate means~.
+<!-- VIS:
+- [The content themselves...] Kid vanishing meme
+- [through alternate means~] Pirate ship sailing
+-->
 
 I mean, if you think about it, them John Archives are probably just as good at IT as they are at guerilla warfare.
+<!-- VIS: https://tse1.mm.bing.net/th/id/OIP.ridcNYlJ3GUkwnGA_nu29QAAAA?r=0&pid=Api (yes keep the watermark) -->
 
 Some even started scraping the Wayback Machine for Apple Support Community threads,
 because Apple, just inadvertently locked its forums, then shut it down completely, 10 days later.
@@ -792,29 +816,45 @@ because Apple, just inadvertently locked its forums, then shut it down completel
 -->
 
 Granted, the people that went there rarely got anything useful anyway, but some diamonds in the rough **did** exist!
+<!-- VIS:
+- [Granted, the people...] https://www.reddit.com/r/apple/s/3vBdsXPir8
+- [but some diamonds...] https://www.reddit.com/r/apple/s/rU5YcNcLn7
+-->
 
 That obscure problem with your Intel Mac that you were **only** able to fix cus of a rare helpful thread?
 Buh-bye!
+<!-- VIS: 
+- [That obscure problem...] Old Intel-era Mac (a mac that has an Intel CPU)
+- [Buh-bye] EDIT: Throw the image to the side
+-->
 
 They're user-generated content&mdash;it's right in the name&mdash;so the Internet Archive *probably* won't get a DMCA notice in the mail.
+<!-- VIS:
+- [They're user-generated...] https://support.apple.com/en-kw/community-plus
+- [It's right in...] EDIT: Circle on the "Community"
+-->
 
 But, still, we've already lost *most* of the threads there; archiving that site could only be done so thoroughly after all.
 So why take the chance to lose what remains, right?
+<!-- VIS: <( ㅍ _ㅍ)> -->
 
 ---
 
 What sucks about all this is that Apple's legally in the right here.
+<!-- VIS: ٩(ˋᗣˊ*)و -->
 
 They're exercising their right to control their platforms as they see fit!
+<!-- VIS: Apple logo -->
 
 It's not like they promised that they'll keep it around&ndash; as far as I know.
 
 But just because it's legal, doesn't mean we have to like it.
+<!-- VIS: (¬_¬) -->
 
 Legal action.
+<!-- List item: Legal action -->
 
 Apple ain't the only one to do it, but dammit, they sure aren't nice about it.
-<!-- List item: Legal action -->
 
 ## Outro
 
