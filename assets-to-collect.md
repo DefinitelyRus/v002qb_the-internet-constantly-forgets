@@ -44,7 +44,7 @@
 
 ## Screenshots
 
-Refer to [this guide](https://github.com/DefinitelyRus/video-resources/blob/main/Documentation/Asset%20Collection%20Guide.md#screen-capture) for instructions on how to take screenshots.
+Refer to [this guide](https://github.com/DefinitelyRus/video-resources/blob/main/Documentation/Asset%20Collection%20Guide.md#screen-capture) for instructions on how to take screenshots and screen recordings.
 
 ### Intro
 
@@ -128,7 +128,7 @@ Refer to [this guide](https://github.com/DefinitelyRus/video-resources/blob/main
 - [ ] [Apple Support Discussions Welcome (2015 Wayback Machine)](https://web.archive.org/web/20150701162357/https://discussions.apple.com/welcome)
 - [ ] Reddit Apple thread screenshot (`https://www.reddit.com/r/apple/s/2UN3KXZn48`)
 
-## Images & Videos
+## Downloading Images & Videos
 
 ### Intro
 
@@ -137,9 +137,6 @@ Refer to [this guide](https://github.com/DefinitelyRus/video-resources/blob/main
 - [x] Miku disgust image (`miku_disgust.jpg`)
 - [ ] James Gunn's Deleted Tweets articles screenshot ([Daily Mail](https://www.dailymail.com/news/fb-5976069/JAMES-GUNNS-DELETED-TWEETS.html))
 - [ ] Golden State Killer article screenshot ([NPR](https://www.npr.org/sections/thetwo-way/2018/04/27/606624218/in-hunt-for-golden-state-killer-investigators-uploaded-his-dna-to-genealogy-site))
-- [r] Sticky note with "CONSTANTLY" placed over "never"
-- [r] "The Internet Never Forgets" on a piece of paper with an underlined scribble
-- [r] Piece of paper with "They'll remember everything you send"
 
 ### World Wide Web
 
