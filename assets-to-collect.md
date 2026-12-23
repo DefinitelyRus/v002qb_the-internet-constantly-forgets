@@ -42,9 +42,11 @@
 - [x] X / Twitter
 - [ ] Y logo (poorly drawn parody)
 
-## Screenshots
+## Screen Captures
 
 Refer to [this guide](https://github.com/DefinitelyRus/video-resources/blob/main/Documentation/Asset%20Collection%20Guide.md#screen-capture) for instructions on how to take screenshots and screen recordings.
+
+For articles, you may use your browser's built-in screen capture tool. You should disable all visually-modifying extensions (such as adblock), or just use a different browser.
 
 ### Intro
 
@@ -130,6 +132,8 @@ Refer to [this guide](https://github.com/DefinitelyRus/video-resources/blob/main
 
 ## Downloading Images & Videos
 
+When choosing stock footage, it's good to prioritize choosing whichever one is the funniest, or likely to catch someone's attention.
+
 ### Intro
 
 - [x] Hide the Pain Harold meme
@@ -152,8 +156,7 @@ Refer to [this guide](https://github.com/DefinitelyRus/video-resources/blob/main
 - [x] Hot singles ad image (`hot_singles.jpg`)
 - [x] Stock image: Tech nerd using an old computer
 - [x] Stock footage: Walking around a mall
-- [ ] Web ring diagram drawing (rectangle icons in a circle with "WEB" on top)
-- [ ] Mall analogy image shown 3 times with "week 1", "week 2", "week 3" labels
+- [ ] A storefront inside a mall
 - [ ] Webring image/diagram referenced in text (`webring.jpg`)
 
 ### Acquisitions
@@ -162,7 +165,7 @@ Refer to [this guide](https://github.com/DefinitelyRus/video-resources/blob/main
 - [ ] Tricked, backstabbed, and bamboozled meme
 - [ ] Grinch GIF / corporate devious plan image
 - [ ] Lvl 1 / Lvl 100 Mafia meme
-- [ ] Thesaurus inspect element screen capture ("User" \= "Human whose wallet shall be harvested")
+- [ ] "User" in Thesaurus.com inspect-element edited to change the first synonym to "Human whose wallet shall be harvested"
 
 ### Forum Wars
 
@@ -170,8 +173,8 @@ Refer to [this guide](https://github.com/DefinitelyRus/video-resources/blob/main
 - [ ] YouTube mobile UI overhaul screenshot ([Android Gadget Hacks](https://android.gadgethacks.com/news/youtube-interface-overhaul-sparks-user-fury-in-2025/))
 - [ ] Screenshots of the old YouTube mobile UI in 2020
 - [ ] Kevin Rose photo
-- [ ] Crab GIF (`https://tenor.com/view/crab-gif-26300412`)
-- [ ] Reddit blackout statistics image (`https://preview.redd.it/the-statistics-of-how-much-content-on-reddit-goes-dark-v0-7dujuedgti5b1.jpg`)
+- [ ] [Crab GIF](https://tenor.com/view/crab-gif-26300412)
+- [ ] [Reddit blackout statistics image](https://preview.redd.it/the-statistics-of-how-much-content-on-reddit-goes-dark-v0-7dujuedgti5b1.jpg)
 
 ### Media Formats
 
@@ -179,14 +182,14 @@ Refer to [this guide](https://github.com/DefinitelyRus/video-resources/blob/main
 - [ ] Stock photo: Kid on a school computer
 - [ ] Tricorn hat and hand hook PNGs
 - [ ] ReBoot documentary footage / D-1 tapes images & video clips:
-  - [ ] `https://youtu.be/inKdUICLmXY`
-  - [ ] `https://www.youtube.com/watch?v=Xhk-dwICZbY`
-  - [ ] `https://www.youtube.com/watch?v=fuEJWmxWkKw`
-- [ ] MW2 Ghost in the Gulag clip (`https://youtu.be/_BkXumt-8ZI?t=350`)
+  - [ ] [ReBoot documentary clip 1](https://youtu.be/inKdUICLmXY)
+  - [ ] [ReBoot documentary clip 2](https://www.youtube.com/watch?v=Xhk-dwICZbY)
+  - [ ] [ReBoot documentary clip 3](https://www.youtube.com/watch?v=fuEJWmxWkKw)
+- [ ] [MW2 Ghost in the Gulag clip](https://youtu.be/_BkXumt-8ZI?t=350)
 - [ ] D-1 tapes
 - [ ] Smoke green screen video
 - [ ] Bosch BTS DCR-300 and DCR-500 machine photos
-- [ ] IT specialist / specialist tech guy PNG overlay (`https://youtu.be/GlkJFOw-99U`)
+- [ ] [IT specialist / specialist tech guy PNG overlay](https://youtu.be/GlkJFOw-99U)
 - [ ] Empty wallet meme (any)
 - [ ] Reddit failing to draw a maple leaf in r/place image
 - [ ] Black kid fading away meme
@@ -197,11 +200,36 @@ Refer to [this guide](https://github.com/DefinitelyRus/video-resources/blob/main
 
 - [ ] iPhone Stock Footage (3-5 vids)
 - [ ] Images of devices without a headphone jack
-- [ ] Macintosh 128k transparency image (`https://commons.wikimedia.org/wiki/File:Macintosh_128k_transparency.png`)
-- [ ] Smartphone history hero image (`https://azure-na-images.contentstack.com/v3/assets/blt1ab210a573e530eb/blt6a41f375f640812a/690d22ed42faa9dd06595d0e/History_Blog_Hero_1.png`)
-- [ ] Unofficial Apple Archive screenshot (`https://cdn.iphoneincanada.ca/wp-content/uploads/2020/01/Screen-Shot-2020-01-27-at-12.29.53.png`)
+- [ ] [Macintosh 128k transparency image](https://commons.wikimedia.org/wiki/File:Macintosh_128k_transparency.png)
+- [ ] [Smartphone history hero image](https://azure-na-images.contentstack.com/v3/assets/blt1ab210a573e530eb/blt6a41f375f640812a/690d22ed42faa9dd06595d0e/History_Blog_Hero_1.png)
+- [ ] [Unofficial Apple Archive screenshot](https://cdn.iphoneincanada.ca/wp-content/uploads/2020/01/Screen-Shot-2020-01-27-at-12.29.53.png)
 - [ ] Drake rejecting meme
 - [ ] Pirate ship sailing
-- [ ] IT military guy (`https://tse1.mm.bing.net/th/id/OIP.ridcNYlJ3GUkwnGA_nu29QAAAA?r=0&pid=Api`)
+- [ ] [IT military guy](https://tse1.mm.bing.net/th/id/OIP.ridcNYlJ3GUkwnGA_nu29QAAAA?r=0&pid=Api)
 - [ ] Old Intel-era Mac image
-- [ ] Apple support community welcome banner (2015 Wayback Machine) (`https://web.archive.org/web/20150701162357/https://discussions.apple.com/welcome`)
+- [ ] [Apple support community welcome banner (2015 Wayback Machine)](https://web.archive.org/web/20150701162357/https://discussions.apple.com/welcome)
+
+### Why Worry & Control
+
+- [ ] Stock video of someone calmly using their computer
+- [ ] A popular ad from the 2000s
+- [ ] Screenshot of the classic Facebook login screen
+- [ ] Stock image of a family photo
+- [ ] Toddler using a computer
+- [ ] Various screenshots of malware
+- [ ] Stock image of a 2012–2016 Macbook
+- [ ] Images of Joseph James DeAngelo and James Gunn
+- [ ] Stock video of sweeping things under the rug
+- [x] Petabyte drive image (`petabyte_drive.jpg`)
+- [ ] [Server Storage Image](https://www.profileits.com/wp-content/uploads/2022/08/server-storage.png)
+- [ ] A pile of organs
+- [ ] [Shrimp Jesus AI Slop Example](https://en.wikipedia.org/wiki/AI_slop#/media/File:Shrimp_Jesus_example.jpg)
+- [ ] [Divisive AI TikTok video](https://www.tiktok.com/@martins.ai.tales/video/7677882228508036374)
+- [ ] [Full image of Tung Tung Tung Sahur](https://en.wikipedia.org/wiki/File:Full_image_of_Tung_Tung_Tung_Sahur.png)
+- [ ] Stock image of a generic hacker
+- [ ] Stone age meme
+- [ ] Images of Teto (skip this; i already have enough)
+- [ ] Someone touching a picture frame (with visible framed picture)
+- [ ] [Amazon search results for NAS server](https://www.amazon.com/s?k=nas+server&currency=USD&refresh=1&xpid=dBBubAtPEp0pQ&low-price=44&high-price=250)
+- [ ] Crying raging comic meme
+- [ ] [GameDate discussion page](https://gamedate.org/discuss)
