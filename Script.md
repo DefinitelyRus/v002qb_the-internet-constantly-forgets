@@ -861,78 +861,144 @@ Apple ain't the only one to do it, but dammit, they sure aren't nice about it.
 
 Now, why is this even a problem, right?
 There are so many, more important things to worry about; why this?
+<!-- TEXT: ¯\_(ツ)_/¯ -->
 
 Well, let me flip that on its head!
+<!-- TEXT: 🤸🏼‍♀️ -->
+
 With the amount of problems we have to deal with every day,
 won't it be nice to be able to get on your computer and experience things how they once were?
+<!-- VIS: Stock video of someone calmly using their computer -->
 
 As much as people like to dismiss it, the things that give us nostalgia let us relive our past,
 when things felt... simpler.
+<!-- VIS:
+- [As much as...] A popular ad from the 2000s
+- [when things felt...] A screenshot of the classic Facebook login screen
+-->
 
 You like to preserve family photos, don't you?
 It's more or less the same thing(~).
+<!-- VIS: Stock image of a family photo -->
 
 I, personally, didn't have that fast of a computer when I was a toddler,
 so all I had were Flash games and whatever malware my sister copied over from the Internet Cafe.
+<!-- VIS:
+- [I, personally, didn't...] Toddler using a computer
+- [So all I had...] Various screenshots of malware
+-->
 
 A decade or so later, if I wanted to play those games again, and had those emulators not existed,
 those experiences would just be long gone, like someone whose voice you don't even remember anymore.
 
 Even putting personal attachment aside, someone's old Macbook could still function as a home server.
 But with the forum shut down, that one helpful thread&mdash;as rare as it was&mdash;would've kept the laptop away from the landfill.
+<!-- VIS: Stock image of an 2012-2016 Macbook -->
 
 Then, going back to the intro, these guys would not have faced consequences had their info just been erased off the face of the earth.
+<!-- VIS:
+- Images of Joseph James DeAngelo and James Gunn.
+- TEXT: "Arrested after a DNA match", "Fired from Disney"
+-->
+<!-- Cite: https://www.newsweek.com/what-happened-james-gunn-tweets-got-him-fired-originally-1365213 -->
 
 And let's not forget that companies and governments alike **constantly** try to(,) sweep things under the rug(,) whenever it's convenient!
+<!-- VIS:
+- Stock video of sweeping things under the rug.
+-->
 
 Then again, keeping years of seemingly mundane info from the grand majority of users is indeed a tad silly, don't you think?
+<!-- VIS: petabyte_drive.jpg -->
 
-As someone who literally builds my own home server,
-and knowing just how much these things can cost to build *and* maintain, especially at scale,
-it's all the more important that we only store what's worth keeping.
+Storage servers cost a hundred organs just to build(!), another hundred organs a year to maintain, and even more at scale.
+So it's all the more important that we only store what's worth keeping!
+<!-- VIS:
+- [Storage servers cost...] https://www.profileits.com/wp-content/uploads/2022/08/server-storage.png
+- [Storage servers cost...] Organs
+-->
+<!-- Image source: https://www.profileits.com/server-and-storage/ -->
 
 ... But who gets to decide that, right?
+<!-- TEXT: (╭ರ_•́) -->
 
 Do we keep AI-generated content?
+<!-- TEXT: AI? -->
+
 Most are clearly slop nobody wants, some are divisive, and some get a pass cus it's funny or useful.
 And if you think about it more, humans generate a lot of slop themselves.
+<!-- VIS:
+- [Most are clearly...] https://en.wikipedia.org/wiki/AI_slop#/media/File:Shrimp_Jesus_example.jpg\
+- [some are divisive] https://www.tiktok.com/@martins.ai.tales/video/7677882228508036374
+- [and some get...] https://en.wikipedia.org/wiki/File:Full_image_of_Tung_Tung_Tung_Sahur.png
+-->
 
 So... do we draw the line at popularity?
 How do we define *popular*?
 How do we count popularity?
 Who's gonna host these servers?
+<!-- TEXT: (just list the questions above) -->
 
 There are so many things to consider that it starts to sound more and more like an impossible problem to actually solve.
+<!-- TEXT: (⚆_⚆) -->
 
 And to top it all off, we don't know what exploits hacker groups around the world have on the ready!
 We **literally** could just lose most if not all this info overnight!
+<!-- VIS:
+- [And to top...] Stock image of a generic hacker
+- [We literally could...] Stone age meme
+-->
 
 ## 8 - Control
 
 There is a solution... and the solution is you.
+<!-- TEXT: ❔, 🫵 -->
 
 As I alluded to earlier, we don't actually have to keep *everything*;
 we can just keep the things that matter to *us*, personally.
+<!-- VIS:
+- [we can just...] Images of Teto
+- [we can just...] Someone touching a picture frame (the framed picture should be visible)
+- EDIT: Edit the images to look like they're the image inside a picture frame
+-->
 
 I turned my old computer to a home server(,) to keep my important data safe and within my control,
 all while spending no more than fifty bucks on it&mdash;and only because I wanted more storage.
+<!-- VIS:
+- CAM: Slap that server
+- TEXT: The thing's made of parts I already owned or got for free.
+-->
 
 You don't even have to go that far!
 These NAS boxes are ready to go, and they're getting cheaper.
+<!-- VIS: Scroll through amazon for "nas server" https://www.amazon.com/s?k=nas+server&currency=USD&refresh=1&xpid=dBBubAtPEp0pQ&low-price=44&high-price=250 -->
 <!-- TEXT: I don't care which one you get; I'm not paid to say this lmao. -->
 
 If you've got some spare cash, why not donate to archive groups and open-source projects?
 
 Got nothing to spare?
 You can still keep the giants in check(!), because alternatives often exist, and you might even like it better.
+<!-- VIS (logos):
+- Discord vs. Matrix, Stoat, Steam Chat
+- Reddit vs. 4chan, Hacker News, GameDate
+- Google Drive vs. Proton Drive, MEGA
+-->
+<!-- TEXT: Yes, there will be compromises... -->
 
 Look, this doesn't even fully solve **half** the problems I mentioned, **but it's something!**
+<!-- TEXT: ദ്ദി ༎ຶ‿༎ຶ ) -->
 
 It's all about taking back control!
+<!-- CAM: Removing my CTRL keycap -->
 
 If they don't have it, they know we'll just leave if they so much as try to encrappify.
 Because if **we** control our data, and you look far out and wide, the internet might just start to resemble its older self.
 Just a bunch of people's computers(,) talking to each other.
+<!-- VIS:
+- [If they don't...] Crying raging comic meme
+- [If they don't...] TEXT: "You can't just leave! That's MY data!"
+- [Because if we...] CAM: Strangling a hard drive
+- [the internet might...] https://gamedate.org/discuss
+-->
 
 <!-- END SCREEN -->
 <!-- MUSIC: Frostbounce -->
