@@ -11,7 +11,7 @@
   Exclusively crop captures from the Wayback Machine.
 -->
 
-## Intro
+## 1 - Intro
 
 (Stumble upon a Reddit post about old Flash games)
 <!-- VIS: https://www.reddit.com/r/gaming/comments/8o7a2m/childhood_game_boxhead_2play_friends_and_i_would/?solution=20cd75e40277b7dd20cd75e40277b7dd&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331fc909de2f4fda8746f1300ad0b972768&jsc_orig_r= -->
@@ -83,7 +83,7 @@ Which, begs the question: Why does the internet constantly forget?
 - Place "CONSTANTLY" sticky note over "never" in "The Internet Never Forgets"
 -->
 
-## World Wide Web
+## 2 - World Wide Web
 
 <!-- TRANSITION -->
 
@@ -268,7 +268,7 @@ We were **literally** in the forefront of the *age of information*, and we haven
 Once we **did** realize its potential, corporations were *quick* to join the unseen gold rush.
 <!-- VIS: Grinch GIF or smth. Something to show that a corporation has a devious plan. -->
 
-## Acquisitions
+## 3 - Acquisitions
 
 <!-- TRANSITION -->
 
@@ -338,7 +338,7 @@ Then, in 2009, Yahoo finally ripped the band-aid and killed Geocities altogether
 Which meant that any webpages left unarchived... were gone for good.
 <!-- VIS/Cite: https://www.techspot.com/news/36715-yahoo-permanently-shuts-down-geocities.html -->
 
-### Hotlinks & Embeds
+### 3.1 - Hotlinks & Embeds
 
 Angelfire, its competitor at the time, may have still been alive less than a year ago, but even then, it was nothing more than a husk of its former self.
 <!-- VIS: https://www.webdesignmuseum.org/gallery/angelfire-in-2026 -->
@@ -359,7 +359,7 @@ Most of them eventually either died or pulled some level 1 Mafia moves. <!-- tri
 So now, you'll see forum threads from 13 years ago with dead links.
 <!-- VIS: https://linustechtips.com/topic/312-count-to-1000-with-pictures/ -->
 
-### Modern-day Acquisition
+### 3.2 - Modern-day Acquisition
 
 If you think this kind of thing is a relic of the decades past, you'd be dead wrong.
 <!-- VIS: ヽ(°〇°)ﾉ -->
@@ -408,9 +408,9 @@ Unsustainable Capitalism.
 
 Gone overnight. Just like that.
 
-## Forum Wars
+## 4 - Forum Wars
 
-### Digg
+### 4.1 - Digg
 
 <!-- VIS/Cite:
 A montage of articles/posts about Digg's 4.0 update (negative reactions)
@@ -496,7 +496,7 @@ We'll talk about that another time, so get subscribed.
 Funnily enough, this whole thing actually does count towards unsustainable capitalism as well(?), but I put it here cus of what happens next.
 <!-- VIS: Show the list, highlight "Unsustainable Capitalism" -->
 
-### Reddit
+### 4.2 - Reddit
 
 Reddit, the platform Digg users have migrated to, wasn't profitable either!
 <!-- VIS: (Digg logo) -> (Reddit logo) -->
@@ -607,9 +607,9 @@ Can we have some good news?
 
 Let's have some good news.
 
-## Media Formats
+## 5 - Media Formats
 
-### Flash Games
+### 5.1 - Flash Games
 
 <!-- VIS: Playing Boxhead 2Play with someone (flash game) https://www.y8.com/games/box_head_2play -->
 
@@ -654,7 +654,7 @@ Had Adobe been more insidious about shutting down Flash, which we've seen many-a
 Fair enough to them; it's not like the games themselves are gone, but if there's no way to run it, what the hell's the difference right?
 <!-- VIS: (≖_≖ ) -->
 
-### ReBoot
+### 5.2 - ReBoot
 
 Not that many people outside the small country of *Canada*, have heard of Reboot&mdash;
 <!-- Purposely mispronounce Canada as /ca-nay-dah/ -->
@@ -729,7 +729,7 @@ Dead formats.
 
 The very containers we trust to keep our past?, are leaving them, *stuck* in the past.
 
-## Apple
+## 6 - Apple
 
 <!-- TRANSITION -->
 
@@ -857,7 +857,7 @@ Legal action.
 
 Apple ain't the only one to do it, but dammit, they sure aren't nice about it.
 
-## Why worry?
+## 7 - Why worry?
 
 Now, why is this even a problem, right?
 There are so many, more important things to worry about; why this?
@@ -907,7 +907,7 @@ There are so many things to consider that it starts to sound more and more like 
 And to top it all off, we don't know what exploits hacker groups around the world have on the ready!
 We **literally** could just lose most if not all this info overnight!
 
-## Control
+## 8 - Control
 
 There is a solution... and the solution is you.
 
