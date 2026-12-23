@@ -209,7 +209,7 @@ When choosing stock footage, it's good to prioritize choosing whichever one is t
 - [ ] Old Intel-era Mac image
 - [ ] [Apple support community welcome banner (2015 Wayback Machine)](https://web.archive.org/web/20150701162357/https://discussions.apple.com/welcome)
 
-### Why Worry & Control
+### Why Worry
 
 - [ ] Stock video of someone calmly using their computer
 - [ ] A popular ad from the 2000s
@@ -228,6 +228,9 @@ When choosing stock footage, it's good to prioritize choosing whichever one is t
 - [ ] [Full image of Tung Tung Tung Sahur](https://en.wikipedia.org/wiki/File:Full_image_of_Tung_Tung_Tung_Sahur.png)
 - [ ] Stock image of a generic hacker
 - [ ] Stone age meme
+
+### Control
+
 - [ ] Images of Teto (skip this; i already have enough)
 - [ ] Someone touching a picture frame (with visible framed picture)
 - [ ] [Amazon search results for NAS server](https://www.amazon.com/s?k=nas+server&currency=USD&refresh=1&xpid=dBBubAtPEp0pQ&low-price=44&high-price=250)
