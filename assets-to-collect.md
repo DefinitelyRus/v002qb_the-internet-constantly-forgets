@@ -2,6 +2,10 @@
 
 ## Logos
 
+### Intro
+
+- [x] Google (`google.png`)
+
 ### World Wide Web
 
 - [x] The Internet Archive (`internet_archive.png`)  
@@ -34,13 +38,26 @@
 - [x] Mainframe Studios (`mainframe_studios.png`)  
 - [x] Telus Storyhive (`telus_storyhive.png`)  
 - [x] Linus Media Group (or Linus Tech Tips) (`linus_media_group.png`)  
-- [x] GoFundMe (`gofundme.png`)
+- [x] GoFundMe (`gofundme.png`)  
+- [x] ReBoot (1994 series logo) (`reboot_1994_logo.png`)
 
 ### Apple
 
 - [x] Apple (`apple.png`)  
 - [x] X / Twitter (`x.png`)  
 - [x] Y logo (poorly drawn parody) (`y_logo_parody.png`)
+
+### Control
+
+- [x] Matrix (`matrix.png`)  
+- [x] Stoat (`stoat.png`)  
+- [x] Steam Chat (`steam_chat.png`)  
+- [x] 4chan (`4chan.png`)  
+- [x] Hacker News (`hacker_news.png`)  
+- [x] GameDate (`gamedate_logo.png`)  
+- [x] Google Drive (`google_drive.png`)  
+- [x] Proton Drive (`proton_drive.png`)  
+- [x] MEGA (`mega.png`)
 
 ## Screen Captures
 
@@ -53,7 +70,8 @@ For articles, you may use your browser's built-in screen capture tool. You shoul
 - [x] [Childhood game Boxhead 2Play friends and I would...](https://www.reddit.com/r/gaming/comments/8o7a2m/childhood_game_boxhead_2play_friends_and_i_would/) (`reddit_boxhead_2play.png`, `reddit_boxhead_2play_cropped.png`)  
 - [x] [Thoughts on Flash \- Apple](https://www.apple.com/hotnews/thoughts-on-flash/) (`apple_thoughts_on_flash_404.png`, `apple_thoughts_on_flash_404_cropped.png`)  
 - [x] [James Gunn's Deleted Tweets \- Daily Mail](https://www.dailymail.com/news/fb-5976069/JAMES-GUNNS-DELETED-TWEETS.html) (`james_gunn_deleted_tweets_dailymail.png`, `james_gunn_deleted_tweets_dailymail_cropped.png`)  
-- [x] [In Hunt for Golden State Killer, Investigators Uploaded His DNA to Genealogy Site \- NPR](https://www.npr.org/sections/thetwo-way/2018/04/27/606624218/in-hunt-for-golden-state-killer-investigators-uploaded-his-dna-to-genealogy-site) (`golden_state_killer_npr.png`, `golden_state_killer_npr_cropped.png`)
+- [x] [In Hunt for Golden State Killer, Investigators Uploaded His DNA to Genealogy Site \- NPR](https://www.npr.org/sections/thetwo-way/2018/04/27/606624218/in-hunt-for-golden-state-killer-investigators-uploaded-his-dna-to-genealogy-site) (`golden_state_killer_npr.png`, `golden_state_killer_npr_cropped.png`)  
+- [ ] Screen recording: Stumbling upon the Boxhead 2Play Reddit post, searching for Flash Player support, and hitting Apple's 404 page
 
 ### World Wide Web
 
@@ -62,7 +80,8 @@ For articles, you may use your browser's built-in screen capture tool. You shoul
 - [x] [IMDb (2000 Wayback Machine)](https://web.archive.org/web/20001018024101/http://www.imdb.com/) (`imdb_2000_cropped.png`, `imdb_2000.png`)  
 - [ ] [Complaint Generator](https://www.pakin.org/complaint?full=yes)  
 - [x] [Amazon (1999 Wayback Machine)](https://web.archive.org/web/19991013091817/http://amazon.com/) (`amazon_1999_cropped.png`, `amazon_1999.png`)  
-- [x] Non-existent URL error page (`https://gnugnugnu.com/`) (`gnugnugnu_error.png`, `gnugnugnu_error_cropped.png`, `twatter_error.png`, `twatter_error_cropped.png`)
+- [x] Non-existent URL error page (`https://gnugnugnu.com/`) (`gnugnugnu_error.png`, `gnugnugnu_error_cropped.png`, `twatter_error.png`, `twatter_error_cropped.png`)  
+- [ ] Screen recording: Surfing "interesting" early websites and corporate websites on the Wayback Machine
 
 ### Acquisitions
 
@@ -74,12 +93,13 @@ For articles, you may use your browser's built-in screen capture tool. You shoul
 - [ ] [Future PLC Acquires Purch's B2C Brands \- MediaPost](https://www.mediapost.com/publications/article/324817/future-plc-acquires-purchs-b2c-brands-b2b-divisi.html)  
 - [x] [Future to Gain US Market Leadership with Proposed Acquisition of Purch's Consumer Division \- Future PLC](https://futureplc.com/news/future-to-gain-us-market-leadership-with-proposed-acquisition-of-purchs-consumer-division/) (`future_acquires_purch_press_release.png`, `future_acquires_purch_press_release_cropped.png`)  
 - [ ] [AnandTech, Mainstay of Computer Hardware Reviews, Closes After 27 Years \- Ars Technica](https://arstechnica.com/gadgets/2024/08/anandtech-mainstay-of-computer-hardware-reviews-closes-after-27-years/)  
-- [x] [AnandTech Archive \- Lostweb](https://anandtech.lostweb.net/) (`anandtech_archive_lostweb.png`, `anandtech_archive_lostweb_cropped.png`)
+- [x] [AnandTech Archive \- Lostweb](https://anandtech.lostweb.net/) (`anandtech_archive_lostweb.png`, `anandtech_archive_lostweb_cropped.png`)  
+- [ ] Geocities user site littered with ads
 
 ### Forum Wars
 
 - [x] [Reddit Likely to Replace Digg as the No. 1 Social... \- Reddit](https://www.reddit.com/r/software/comments/ewzie/reddit_likely_to_replace_digg_as_the_no_1_social/) (`reddit_replace_digg.png`, `reddit_replace_digg_cropped.png`)  
-- [ ] [Digg Dead, Falling Visitors \- The Guardian](https://www.theguardian.com/technology/blog/2010/jun/03/digg-dead-falling-visitors) (`digg_dead_falling_visitors_guardian.png`, `digg_dead_falling_visitors_guardian_cropped.png`) (REPLACE)&nbsp;  
+- [x] [Digg Dead, Falling Visitors \- The Guardian](https://www.theguardian.com/technology/blog/2010/jun/03/digg-dead-falling-visitors) (`digg_dead_falling_visitors_guardian.png`, `digg_dead_falling_visitors_guardian_cropped.png`)  
 - [x] [Digg Is Dead \- Now Toronto](https://nowtoronto.com/news/digg-is-dead/) (`digg_is_dead_nowtoronto.png`, `digg_is_dead_nowtoronto_cropped.png`)  
 - [x] [Why I Gave Up on Digg \- CNET](https://www.cnet.com/culture/why-i-gave-up-on-digg/) (`why_i_gave_up_on_digg_cnet.png`, `why_i_gave_up_on_digg_cnet_cropped.png`)  
 - [x] [Elgan: Why Digg Failed \- Computerworld](https://www.computerworld.com/article/1538428/elgan-why-digg-failed.html) (`elgan_why_digg_failed_computerworld.png`, `elgan_why_digg_failed_computerworld_cropped.png`)  
@@ -113,7 +133,8 @@ For articles, you may use your browser's built-in screen capture tool. You shoul
 - [ ] [Reddit Changing Safe For Work Communities NSFW Not Acceptable \- The Verge](https://www.theverge.com/2023/6/21/23768836/reddit-changing-safe-for-work-communities-nsfw-not-acceptable) (`reddit_nsfw_not_acceptable_theverge.png`, `reddit_nsfw_not_acceptable_theverge_cropped.png`) (REPLACE)&nbsp;  
 - [ ] [Making Content from Discoverable Servers Easier to Discover \- Discord Blog](https://discord.com/blog/making-content-from-discoverable-servers-easier-to-discover)  
 - [x] Reddit boycott example screenshot 1 (`reddit_boycott_example_1.png`)  
-- [x] Reddit boycott example screenshot 2 (`reddit_boycott_example_2.png`)
+- [x] Reddit boycott example screenshot 2 (`reddit_boycott_example_2.png`)  
+- [x] [Apollo for Reddit \- App Store UI screenshots](https://apps.apple.com/us/app/apollo-for-reddit/id979274575) (`apollo_ui_screenshot.png`, `apollo_ui_screenshot_cropped.png`)
 
 ### Media Formats
 
@@ -123,13 +144,20 @@ For articles, you may use your browser's built-in screen capture tool. You shoul
 - [x] [Adobe Flash Player End of Life General Information](https://www.adobe.com/products/flashplayer/end-of-life-alternative.html#:~:text=Adobe%20Flash%20Player%20EOL%20General%20Information) (`adobe_flash_eol.png`, `adobe_flash_eol_cropped.png`, `adobe_flash_broken.png`)  
 - [x] [Adobe Animate formerly Flash will be discontinued \- Reddit](https://www.reddit.com/r/webdev/comments/1qu7yqc/adobe_animate_formerly_flash_will_be_discontinued/) (`adobe_animate_discontinued_reddit.png`, `adobe_animate_discontinued_reddit_cropped.png`)  
 - [x] ReBoot ReWind logo (`reboot_rewind_logo.png`)  
-- [ ] ReBoot ReWind page (`reboot_rewind_page.png`, `reboot_rewind_page_cropped.png`) (REPLACE)
+- [x] ReBoot ReWind page (`reboot_rewind_page.png`, `reboot_rewind_page_cropped.png`)  
+- [ ] Screen recording: Playing Boxhead 2Play gameplay clips (`https://www.y8.com/games/box_head_2play`)
 
 ### Apple
 
 - [ ] [Apple Support Community Shuts Down After 28 Years, Forums Removed Entirely \- Mac Observer](https://www.macobserver.com/news/apple-support-community-shuts-down-after-28-years-forums-removed-entirely/)  
 - [x] [Apple Support Discussions Welcome (2015 Wayback Machine)](https://web.archive.org/web/20150701162357/https://discussions.apple.com/welcome) (`apple_support_discussions_2015_cropped.png`, `apple_support_discussions_2015.png`)  
-- [x] Reddit Apple thread screenshot (`https://www.reddit.com/r/apple/s/2UN3KXZn48`) (`reddit_apple_thread.png`, `reddit_apple_thread_cropped.png`)
+- [x] Reddit Apple thread screenshot (`https://www.reddit.com/r/apple/s/2UN3KXZn48`) (`reddit_apple_thread.png`, `reddit_apple_thread_cropped.png`)  
+- [x] [Mobile Operating System Market Share Worldwide \- StatCounter](https://gs.statcounter.com/os-market-share/mobile/worldwide) (`statcounter_mobile_os_share.png`, `statcounter_mobile_os_share_cropped.png`)  
+- [x] [Streisand effect \- Britannica](https://www.britannica.com/topic/Streisand-effect) (`streisand_effect_britannica.png`, `streisand_effect_britannica_cropped.png`)  
+- [ ] [Unofficial Apple Archive Launched \- iPhone in Canada](https://www.iphoneincanada.ca/2020/01/27/apple-archive/)  
+- [x] [Reddit Apple comment \- rarely useful](https://www.reddit.com/r/apple/s/3vBdsXPir8) (`reddit_apple_comment_useless.png`, `reddit_apple_comment_useless_cropped.png`)  
+- [x] [Reddit Apple comment \- diamonds in the rough](https://www.reddit.com/r/apple/s/rU5YcNcLn7) (`reddit_apple_comment_diamonds.png`, `reddit_apple_comment_diamonds_cropped.png`)  
+- [x] [Apple Support Community+](https://support.apple.com/en-kw/community-plus) (`apple_support_community_plus.png`, `apple_support_community_plus_cropped.png`)
 
 ## Downloading Images & Videos
 
@@ -172,7 +200,7 @@ When choosing stock footage, it's good to prioritize choosing whichever one is t
 
 - [x] Montage of articles/posts about Digg's 4.0 update (`digg_rise_fall_reddit_medium.png`, `digg_rise_fall_reddit_medium_cropped.png`, `digg_v4_traffic_chart.jpg`, `death_of_digg_techradar.png`, `death_of_digg_techradar_cropped.png`, `reddit_replace_digg.png`, `reddit_replace_digg_cropped.png`, `digg_dead_falling_visitors_guardian.png`, `digg_dead_falling_visitors_guardian_cropped.png`, `digg_is_dead_nowtoronto.png`, `digg_is_dead_nowtoronto_cropped.png`, `why_i_gave_up_on_digg_cnet.png`, `why_i_gave_up_on_digg_cnet_cropped.png`, `elgan_why_digg_failed_computerworld.png`, `elgan_why_digg_failed_computerworld_cropped.png`, `rip_digg_techcrunch.png`, `rip_digg_techcrunch_cropped.png`)  
 - [x] YouTube mobile UI overhaul screenshot ([Android Gadget Hacks](https://android.gadgethacks.com/news/youtube-interface-overhaul-sparks-user-fury-in-2025/)) (`youtube_ui_overhaul_2025_gadgethacks.png`, `youtube_ui_overhaul_2025_gadgethacks_cropped.png`)  
-- [ ] Screenshots of the old YouTube mobile UI in 2020  
+- [x] Screenshots of the old YouTube mobile UI in 2020 (`youtube_mobile_ui_2020.jpg`)  
 - [x] Kevin Rose photo (`kevin_rose.jpg`)  
 - [x] [Crab GIF](https://tenor.com/view/crab-gif-26300412) (`crab.gif`)  
 - [x] [Reddit blackout statistics image](https://preview.redd.it/the-statistics-of-how-much-content-on-reddit-goes-dark-v0-7dujuedgti5b1.jpg) (`reddit_blackout_statistics.jpg`)
@@ -225,7 +253,7 @@ When choosing stock footage, it's good to prioritize choosing whichever one is t
 - [x] [Server Storage Image](https://www.profileits.com/wp-content/uploads/2022/08/server-storage.png) (`server_storage.png`)  
 - [x] A pile of organs (`human_organs_illustration.png`)  
 - [x] [Shrimp Jesus AI Slop Example](https://en.wikipedia.org/wiki/AI_slop#/media/File:Shrimp_Jesus_example.jpg) (`shrimp_jesus_ai_slop.jpg`)  
-- [ ] [Divisive AI TikTok video](https://www.tiktok.com/@martins.ai.tales/video/7677882228508036374)  
+- [ ] [Divisive AI TikTok video](https://www.tiktok.com/@martins.ai.tales/video/7677882228508036374) (`divisive_ai_tiktok.png`, `divisive_ai_tiktok_cropped.png`)  
 - [x] [Full image of Tung Tung Tung Sahur](https://en.wikipedia.org/wiki/File:Full_image_of_Tung_Tung_Tung_Sahur.png) (`tung_tung_tung_sahur.png`)  
 - [x] Stock image of a generic hacker (`generic_hacker.jpg`)  
 - [x] Stone age meme (`stone_age_meme.jpg`)
@@ -235,5 +263,28 @@ When choosing stock footage, it's good to prioritize choosing whichever one is t
 - [ ] Images of Teto (skip this; i already have enough)  
 - [x] Someone touching a picture frame (with visible framed picture) (`touching_picture_frame.jpg`)  
 - [x] [Amazon search results for NAS server](https://www.amazon.com/s?k=nas+server&currency=USD&refresh=1&xpid=dBBubAtPEp0pQ&low-price=44&high-price=250) (`amazon_nas_server_search.png`, `amazon_nas_server_search_cropped.png`)  
-- [ ] Crying raging comic meme (`crying_raging_comic_meme.png`)  
+- [x] Crying raging comic meme (`crying_raging_comic_meme.jpg`)  
 - [x] [GameDate discussion page](https://gamedate.org/discuss) (`gamedate_discuss.png`, `gamedate_discuss_cropped.png`)
+
+## Camera Footage
+
+### Intro
+
+- [ ] Write "The Internet Never Forgets" on a piece of paper on a table and scribble an underline under the phrase  
+- [ ] Slide the first paper away and slam a piece of paper with "They'll remember everything you send" written on it  
+- [ ] Place a tablet on the table showing the Hide the Pain Harold meme (`harold.jpg`), swipe to Google (`google.png`), then swipe to the Dog stealing data meme (`thief.jpg`)  
+- [ ] Cut back to the first paper on the table and place a "CONSTANTLY" sticky note over "Never" in "The Internet Never Forgets"
+
+### World Wide Web
+
+- [ ] On a piece of paper, draw rectangle icons in a circle pattern, write "WEB" on top, and draw lines connecting the icons
+
+### Apple
+
+- [ ] Place the AirPods 4 and Pixel on the table, in sequence
+
+### Control
+
+- [ ] Slap your home server  
+- [ ] Remove the CTRL keycap from your keyboard  
+- [ ] Strangle a hard drive
