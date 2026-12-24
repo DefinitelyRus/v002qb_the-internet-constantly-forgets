@@ -59,7 +59,7 @@ I mean, it sounds plausible enough-!
 Once you upload something to the internet, you might as well assume someone&mdash;or some*thing*&mdash;is going to save it!
 <!-- VIS:
 - harold.jpg - Place tablet on the table, showing the Hide the Pain Harold meme.
-- Swipe to show the "something" -- Google
+- google.png - Swipe to show the "something" -- Google
 - thief.jpg - Swipe to what's saving it -- Dog stealing data meme
 -->
 
@@ -428,7 +428,7 @@ A montage of articles/posts about Digg's 4.0 update (negative reactions)
 
 Quick tangent: y'all know how YouTube changed its UI **again**(?) and is somehow even *worse* than before?
 Which, *itself* was worse than the one before it!
-<!-- VIS: Screenshots of the old YouTube mobile UI in 2020 -->
+<!-- VIS: youtube_mobile_ui_2020.jpg - Screenshots of the old YouTube mobile UI in 2020 -->
 <!-- Cite: youtube_ui_overhaul_2025_gadgethacks.png, youtube_ui_overhaul_2025_gadgethacks_cropped.png - https://android.gadgethacks.com/news/youtube-interface-overhaul-sparks-user-fury-in-2025/ -->
 
 Well, Digg did the same thing.
@@ -516,7 +516,7 @@ this change would cost a claimed $20M per year to operate.
 <!-- VIS:
 - [That's not a...] crab.gif - https://tenor.com/view/crab-gif-26300412
 - [but for a...] apollo.png - Apollo logo
-- [one that simply...] Apollo screenshots
+- [one that simply...] apollo_ui_screenshot.png, apollo_ui_screenshot_cropped.png - Apollo screenshots
 - [this change would...] reddit_api_20m_pcmag.png, reddit_api_20m_pcmag_cropped.png - https://uk.pcmag.com/social-media/147136/developer-says-access-to-reddits-api-would-cost-him-20m-per-year
 -->
 
@@ -659,7 +659,7 @@ Fair enough to them; it's not like the games themselves are gone, but if there's
 Not that many people outside the small country of *Canada*, have heard of Reboot&mdash;
 <!-- Purposely mispronounce Canada as /ca-nay-dah/ -->
 <!-- VIS: r_place_canada_maple_leaf.png - Reddit failing to draw a maple leaf in r/place -->
-<!-- VIS: Choose a logo here https://www.google.com/search?q=reboot+1994&sclient=img&udm=2 -->
+<!-- VIS: reboot_1994_logo.png - Choose a logo here https://www.google.com/search?q=reboot+1994&sclient=img&udm=2 -->
 a show that pioneered long-format computer animations, in a time when those are limited to short music videos and commercials.
 <!-- VIS:
 - [a show that pioneered...] reboot_clip_1_hd.mkv - A short clip from this video https://youtu.be/inKdUICLmXY
@@ -740,7 +740,7 @@ The very containers we trust to keep our past?, are leaving them, *stuck* in the
 You can't deny Apple's dominance in consumer tech.
 
 They might not have the biggest market share, but they sure are influential.
-<!-- VIS: https://gs.statcounter.com/os-market-share/mobile/worldwide -->
+<!-- VIS: statcounter_mobile_os_share.png, statcounter_mobile_os_share_cropped.png - https://gs.statcounter.com/os-market-share/mobile/worldwide -->
 
 I'm a huge fan of Apple; I even made sure the Airpods 4 I got for free, was paired to my Pixel.
 <!-- CAM: Place the Airpods and Pixel on the table, in sequence. -->
@@ -791,7 +791,7 @@ And what, they're gonna ask the guy to remove *only* the parts they don't want p
 <!-- VIS: (ㅅ •᷄ ₃•᷅ ) -->
 
 Ever heard of the Streissand Effect?
-<!-- VIS/Cite: https://www.britannica.com/topic/Streisand-effect -->
+<!-- VIS/Cite: streisand_effect_britannica.png, streisand_effect_britannica_cropped.png - https://www.britannica.com/topic/Streisand-effect -->
 
 It's far easier to just DMCA the sites that host their content!
 <!-- VIS: https://www.iphoneincanada.ca/2020/01/27/apple-archive/ -->
@@ -818,8 +818,8 @@ because Apple, just inadvertently locked its forums, then shut it down completel
 
 Granted, the people that went there rarely got anything useful anyway, but some diamonds in the rough **did** exist!
 <!-- VIS:
-- [Granted, the people...] https://www.reddit.com/r/apple/s/3vBdsXPir8
-- [but some diamonds...] https://www.reddit.com/r/apple/s/rU5YcNcLn7
+- [Granted, the people...] reddit_apple_comment_useless.png, reddit_apple_comment_useless_cropped.png - https://www.reddit.com/r/apple/s/3vBdsXPir8
+- [but some diamonds...] reddit_apple_comment_diamonds.png, reddit_apple_comment_diamonds_cropped.png - https://www.reddit.com/r/apple/s/rU5YcNcLn7
 -->
 
 That obscure problem with your Intel Mac that you were **only** able to fix cus of a rare helpful thread?
@@ -831,7 +831,7 @@ Buh-bye!
 
 They're user-generated content&mdash;it's right in the name&mdash;so the Internet Archive *probably* won't get a DMCA notice in the mail.
 <!-- VIS:
-- [They're user-generated...] https://support.apple.com/en-kw/community-plus
+- [They're user-generated...] apple_support_community_plus.png, apple_support_community_plus_cropped.png - https://support.apple.com/en-kw/community-plus
 - [It's right in...] EDIT: Circle on the "Community"
 -->
 
@@ -928,7 +928,7 @@ Most are clearly slop nobody wants, some are divisive, and some get a pass cus i
 And if you think about it more, humans generate a lot of slop themselves.
 <!-- VIS:
 - [Most are clearly...] shrimp_jesus_ai_slop.jpg - https://en.wikipedia.org/wiki/AI_slop#/media/File:Shrimp_Jesus_example.jpg\
-- [some are divisive] https://www.tiktok.com/@martins.ai.tales/video/7677882228508036374
+- [some are divisive] divisive_ai_tiktok.png, divisive_ai_tiktok_cropped.png - https://www.tiktok.com/@martins.ai.tales/video/7677882228508036374
 - [and some get...] tung_tung_tung_sahur.png - https://en.wikipedia.org/wiki/File:Full_image_of_Tung_Tung_Tung_Sahur.png
 -->
 
@@ -978,9 +978,9 @@ If you've got some spare cash, why not donate to archive groups and open-source 
 Got nothing to spare?
 You can still keep the giants in check(!), because alternatives often exist, and you might even like it better.
 <!-- VIS (logos):
-- discord.png - Discord vs. Matrix, Stoat, Steam Chat
-- Reddit-Logo.png - Reddit vs. 4chan, Hacker News, GameDate
-- Google Drive vs. Proton Drive, MEGA
+- discord.png, matrix.png, stoat.png, steam_chat.png - Discord vs. Matrix, Stoat, Steam Chat
+- Reddit-Logo.png, 4chan.png, hacker_news.png, gamedate_logo.png - Reddit vs. 4chan, Hacker News, GameDate
+- google_drive.png, proton_drive.png, mega.png - Google Drive vs. Proton Drive, MEGA
 -->
 <!-- TEXT: Yes, there will be compromises... -->
 
@@ -994,7 +994,7 @@ If they don't have it, they know we'll just leave if they so much as try to encr
 Because if **we** control our data, and you look far out and wide, the internet might just start to resemble its older self.
 Just a bunch of people's computers(,) talking to each other.
 <!-- VIS:
-- [If they don't...] crying_raging_comic_meme.png - Crying raging comic meme
+- [If they don't...] crying_raging_comic_meme.jpg - Crying raging comic meme
 - [If they don't...] TEXT: "You can't just leave! That's MY data!"
 - [Because if we...] CAM: Strangling a hard drive
 - [the internet might...] gamedate_discuss.png, gamedate_discuss_cropped.png - https://gamedate.org/discuss
