@@ -14,7 +14,7 @@
 ## 1 - Intro
 
 (Stumble upon a Reddit post about old Flash games)
-<!-- VIS: https://www.reddit.com/r/gaming/comments/8o7a2m/childhood_game_boxhead_2play_friends_and_i_would/?solution=20cd75e40277b7dd20cd75e40277b7dd&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331fc909de2f4fda8746f1300ad0b972768&jsc_orig_r= -->
+<!-- VIS: reddit_boxhead_2play.png, reddit_boxhead_2play_cropped.png - https://www.reddit.com/r/gaming/comments/8o7a2m/childhood_game_boxhead_2play_friends_and_i_would/?solution=20cd75e40277b7dd20cd75e40277b7dd&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331fc909de2f4fda8746f1300ad0b972768&jsc_orig_r= -->
 
 Oh, what?! I used to play that!
 
@@ -58,22 +58,22 @@ I mean, it sounds plausible enough-!
 
 Once you upload something to the internet, you might as well assume someone&mdash;or some*thing*&mdash;is going to save it!
 <!-- VIS:
-- Place tablet on the table, showing the Hide the Pain Harold meme.
+- harold.jpg - Place tablet on the table, showing the Hide the Pain Harold meme.
 - Swipe to show the "something" -- Google
-- Swipe to what's saving it -- Dog stealing data meme
+- thief.jpg - Swipe to what's saving it -- Dog stealing data meme
 -->
 
 People get cancelled *all the time* for things they said or did, **years** ago!
-<!-- VIS: Swipe to show articles about James Gunn 2008-2012 Tweets -->
+<!-- VIS: james_gunn_deleted_tweets_dailymail.png, james_gunn_deleted_tweets_dailymail_cropped.png - Swipe to show articles about James Gunn 2008-2012 Tweets -->
 <!-- Cite 01-02: https://www.dailymail.com/news/fb-5976069/JAMES-GUNNS-DELETED-TWEETS.html -->
 
 Something could lie dormant for **decades**!
 Then suddenly, it's the key to some long-running crime!
-<!-- VIS: Article about the Golden State Killer -->
+<!-- VIS: golden_state_killer_npr.png, golden_state_killer_npr_cropped.png - Article about the Golden State Killer -->
 <!-- Cite 01-03: https://www.npr.org/sections/thetwo-way/2018/04/27/606624218/in-hunt-for-golden-state-killer-investigators-uploaded-his-dna-to-genealogy-site -->
 
 But, when I encounter stuff like **this**?, I can't help but feel like *that* statement couldn't be further from the truth.
-<!-- VIS: Apple article not found -->
+<!-- VIS: apple_thoughts_on_flash_404.png, apple_thoughts_on_flash_404_cropped.png - Apple article not found -->
 <!-- Cite 01-04: https://www.apple.com/hotnews/thoughts-on-flash/ -->
 
 Which, begs the question: Why does the internet constantly forget?
@@ -139,13 +139,13 @@ By the end of 1994, that number ballooned to over **10,000** servers.
 <!-- TEXT: 70 -> 10,000 -->
 
 Governments, corporations, and individuals alike used the internet to send all kinds of media across the planet through the World Wide Web, made accessible by HTML.
-<!-- VIS: Stock images of generic government person, corporate employee, and average joe -->
+<!-- VIS: government_person.jpg, corporate_employee.jpg, average_joe.jpg - Stock images of generic government person, corporate employee, and average joe -->
 
 This was the early days of online web, so websites were largely read-only.
-<!-- VIS: https://web.archive.org/web/19961231235847/http://www.nasa.gov/ -->
+<!-- VIS: nasa_1996_cropped.png, nasa_1996.png - https://web.archive.org/web/19961231235847/http://www.nasa.gov/ -->
 
 Imagine walking around a mall to window-shop&mdash;you're not really there to interact with anything, but it's fun looking around and seeing what's new.
-<!-- VIS: Walking around a mall stock footage -->
+<!-- VIS: walking_around_mall.mp4 - Walking around a mall stock footage -->
 
 And just like window shopping, surfing the web was&mdash;itself&mdash;part of the appeal.
 <!-- VIS: Surfing "interesting" websites -->
@@ -157,7 +157,7 @@ Basically, websites linked to other websites which helped discoverability across
 <!-- VIS: draw lines between the rectangle icons -->
 
 There were also hosting services like Geocities and Angelfire that allowed users to build and deploy their websites without hosting it on their own computers.
-<!-- VIS: Show Geocities and Anglefire logos -->
+<!-- VIS: geocities.png, angelfire.png - Show Geocities and Anglefire logos -->
 
 None of the websites back then had clean corporate designs.
 Well, it's not like those existed back then, but that's kind of the point!
@@ -166,8 +166,8 @@ Each and every one of them had an identity, even corporate ones!
 
 As the technology evolved, along with more people learning to use them, the websites **themselves** evolved.
 <!-- VIS:
-- https://web.archive.org/web/19961119065302/http://imdb.com/
-- https://web.archive.org/web/20001018024101/http://www.imdb.com/
+- imdb_1996_cropped.png, imdb_1996.png - https://web.archive.org/web/19961119065302/http://imdb.com/
+- imdb_2000_cropped.png, imdb_2000.png - https://web.archive.org/web/20001018024101/http://www.imdb.com/
 -->
 
 Some stopped being view-only and became a little more interactible, adding stuff like online purchases and sign-up forms.
@@ -175,29 +175,29 @@ Some stopped being view-only and became a little more interactible, adding stuff
 
 Some even launched online retail stores.
 Sound familiar?
-<!-- VIS: 1999 Amazon: https://web.archive.org/web/19991013091817/http://amazon.com/ -->
+<!-- VIS: amazon_1999_cropped.png, amazon_1999.png - 1999 Amazon: https://web.archive.org/web/19991013091817/http://amazon.com/ -->
 
 But the catch was, this evolution was **itself** a problem.
-<!-- VIS: Jackie chan wtf meme -->
+<!-- VIS: jackie_chan_wtf.png - Jackie chan wtf meme -->
 
 <!-- CUT MUSIC -->
 
 Wait... whuh? Wuhduyumean?
-<!-- VIS/TEXT: Mike Wazowski meme -->
+<!-- VIS/TEXT: mike_meme.jpg - Mike Wazowski meme -->
 
 <!-- PLAY MUSIC -->
 
 Everyone was so busy building their presence online that most didn't really ask if they should just be overwriting the old with the new.
 It didn't really cross many people's minds cus, to them, it was nothing more than a cool new thing to tinker with.
-<!-- VIS: Tech nerd using old computer -->
+<!-- VIS: nerd_using_old_comp.jpg - Tech nerd using old computer -->
 
 Thankfully, the few that *did* think of it, managed to preserve quite a lot.
 <!-- VIS (Logos):
-- The Internet Archive
-- The Royal Library of Sweden
-- The Library of Congress & PADI
-- National Library of Australia (PANDORA)
-- International Internet Preservation Consortium (IIPC)
+- internet_archive.png - The Internet Archive
+- royal_library_of_sweden.png - The Royal Library of Sweden
+- library_of_congress.png - The Library of Congress & PADI
+- nla.png, pandora.png - National Library of Australia (PANDORA)
+- iipc.png - International Internet Preservation Consortium (IIPC)
 -->
 
 That said, I'd wager most of them weren't archived, and were simply lost to history.
@@ -206,12 +206,12 @@ That said, I'd wager most of them weren't archived, and were simply lost to hist
 ---
 
 Other than those that were deleted, some *did* still exist but can't be accessed.
-<!-- VIS: Visiting https://gnugnugnu.com/ (non-existent URL) -->
+<!-- VIS: gnugnugnu_error.png, gnugnugnu_error_cropped.png - Visiting https://gnugnugnu.com/ (non-existent URL) -->
 
 Just like real addresses, you can assign a nickname to IP addresses.
 This is called a *domain name*.
 <!-- VIS:
-- [Just like real addresses] Image of the white house
+- [Just like real addresses] white_house.jpg - Image of the white house
 - [Just like real addresses] TEXT: "1600 Pennsylvania Ave NW, Washington, DC 20500, United States"
 - [You can assign...] TEXT: "google.com" -> "172.217.26.238*" | Footnote: "*Exact IP varies"
 - [This is called...] TEXT: "Domain Name"
@@ -222,13 +222,13 @@ I dunno, *Y* or something.
 <!-- VIS:
 - [If a site like...] TEXT: "twatter.com"
 - [lost its domain...] Fade out "twatter.com"
-- [*Y* or something] The X logo but instead it's Y.
+- [*Y* or something] x.png, y_logo_parody.png - The X logo but instead it's Y.
 - (whole time) TEXT (Footnote): twatter.com does exist btw... for some reason.
 -->
 
 Anyone who goes to twatter.com will be met with a browser error
 because it's no longer the domain name that their site uses.
-<!-- VIS: Visiting https://gnugnugnu.com/ (non-existent URL) but inspect element to change the text to https://twatter.com -->
+<!-- VIS: twatter_error.png, twatter_error_cropped.png - Visiting https://gnugnugnu.com/ (non-existent URL) but inspect element to change the text to https://twatter.com -->
 
 Which means, all other websites that linked to twatter.com, won't work anymore,
 even if the site does still exist under a different name.
@@ -266,7 +266,7 @@ We were **literally** in the forefront of the *age of information*, and we haven
 <!-- VIS: Stock footage of someone using an old-looking PC -->
 
 Once we **did** realize its potential, corporations were *quick* to join the unseen gold rush.
-<!-- VIS: Grinch GIF or smth. Something to show that a corporation has a devious plan. -->
+<!-- VIS: grinch_devious_smile.gif - Grinch GIF or smth. Something to show that a corporation has a devious plan. -->
 
 ## 3 - Acquisitions
 
@@ -277,7 +277,7 @@ I don't; I wasn't alive yet.
 <!-- VIS -->
 
 Among the biggest dot-coms at the time was Geocities which had a freemium model.
-<!-- VIS: Geocities logo -->
+<!-- VIS: geocities.png - Geocities logo -->
 
 Sites was made with a free account were inundated with ads.
 Geocities was actually ahead of its time with this one, as it accurately represented the modern internet.
@@ -287,10 +287,10 @@ Geocities was actually ahead of its time with this one, as it accurately represe
 As it turns out, those ads and subscriptions weren't even **close** to covering the expenses of running the servers!
 
 They were only still afloat because of corporate sponsorships!
-<!-- VIS: Stock footage of corporate people making deals -->
+<!-- VIS: corporate_making_deal.mp4 - Stock footage of corporate people making deals -->
 
 Yet, in 1999, Yahoo bought Geocities for 3.6 **billion** dollars in stocks.
-<!-- Cite: https://www.cnet.com/tech/services-and-software/yahoo-buys-geocities/ -->
+<!-- Cite: yahoo_buys_geocities_cnet.png, yahoo_buys_geocities_cnet_cropped.png - https://www.cnet.com/tech/services-and-software/yahoo-buys-geocities/ -->
 
 <!-- VO: X -->
 
@@ -305,7 +305,7 @@ They knew they had something corporations *really wanted*, so they just waited f
 
 That *something* was the *sheer volume* of users they had.
 Which, to an acquiring company, is basically synonymous to humans whose wallets shall be harvested.
-<!-- VIS: Inspect Element on Thesaurus.com: "User" = "Human whose wallet shall be harvested" -->
+<!-- VIS: thesaurus_user_edited.png, thesaurus_user_edited_cropped.png - Inspect Element on Thesaurus.com: "User" = "Human whose wallet shall be harvested" -->
 
 What, did you think they bought a crippling business out of the goodness of their hearts?
 You must be new here!
@@ -332,17 +332,17 @@ And since Yahoo is one such company, you **bet** their investment meant squeezin
 
 Users, felt that they've been tricked, that they've been backstabbed, and that they've been&mdash;quite possibly&mdash;bamboozled.
 So they left-.
-<!-- VIS: tricked, backstabbed, bamboozled meme -->
+<!-- VIS: tricked_backstabbed_bamboozled.jpg - tricked, backstabbed, bamboozled meme -->
 
 Then, in 2009, Yahoo finally ripped the band-aid and killed Geocities altogether.
 Which meant that any webpages left unarchived... were gone for good.
-<!-- VIS/Cite: https://www.techspot.com/news/36715-yahoo-permanently-shuts-down-geocities.html -->
+<!-- VIS/Cite: yahoo_shuts_down_geocities_techspot.png, yahoo_shuts_down_geocities_techspot_cropped.png - https://www.techspot.com/news/36715-yahoo-permanently-shuts-down-geocities.html -->
 
 ### 3.1 - Hotlinks & Embeds
 
 Angelfire, its competitor at the time, may have still been alive less than a year ago, but even then, it was nothing more than a husk of its former self.
 <!-- VIS: https://www.webdesignmuseum.org/gallery/angelfire-in-2026 -->
-<!-- VIS: https://web.archive.org/web/19990208011339/http://www.angelfire.com/ -->
+<!-- VIS: angelfire_1999_cropped.png, angelfire_1999.png - https://web.archive.org/web/19990208011339/http://www.angelfire.com/ -->
 
 Even if *they* didn't pull a Thanos on user webpages, they still expire inactive accounts~, along with the content associated with them.
 <!-- VIS -->
@@ -354,7 +354,7 @@ Media sites like Photobucket and Webshots ran on similar business models: burn m
 <!-- VIS -->
 
 Most of them eventually either died or pulled some level 1 Mafia moves. <!-- tried to coerce users into paying -->
-<!-- VIS: Lvl 1, Lvl 100 Mafia meme -->
+<!-- VIS: mafia_city_lvl1_lvl100.jpg - Lvl 1, Lvl 100 Mafia meme -->
 
 So now, you'll see forum threads from 13 years ago with dead links.
 <!-- VIS: https://linustechtips.com/topic/312-count-to-1000-with-pictures/ -->
@@ -366,7 +366,7 @@ If you think this kind of thing is a relic of the decades past, you'd be dead wr
 
 In 2018, Future PLC bought Purch, which owned many assets, including a well-trusted publication and tech forum called Anandtech.
 <!-- VIS, Cite: https://www.mediapost.com/publications/article/324817/future-plc-acquires-purchs-b2c-brands-b2b-divisi.html -->
-<!-- Cite: https://futureplc.com/news/future-to-gain-us-market-leadership-with-proposed-acquisition-of-purchs-consumer-division/ -->
+<!-- Cite: future_acquires_purch_press_release.png, future_acquires_purch_press_release_cropped.png - https://futureplc.com/news/future-to-gain-us-market-leadership-with-proposed-acquisition-of-purchs-consumer-division/ -->
 
 Then, they found out that, written media is not nearly as profitable as it once was, so they began cutting stuff.
 <!-- Cite: https://arstechnica.com/gadgets/2024/08/anandtech-mainstay-of-computer-hardware-reviews-closes-after-27-years/ -->
@@ -387,7 +387,7 @@ Twenty-seven years of high-quality articles about technology, was just gone!
 <!-- TEXT: 27 years -->
 
 Thankfully, the archiving efforts were a lot more on it this time, so most&ndash;if not all Anandtech articles were republicized.
-<!-- VIS/Cite: https://anandtech.lostweb.net/ -->
+<!-- VIS/Cite: anandtech_archive_lostweb.png, anandtech_archive_lostweb_cropped.png - https://anandtech.lostweb.net/ -->
 
 But what if nobody thought to archive it?
 It's just gone?
@@ -414,29 +414,29 @@ Gone overnight. Just like that.
 
 <!-- VIS/Cite:
 A montage of articles/posts about Digg's 4.0 update (negative reactions)
-- https://medium.com/i-m-h-o/competition-not-found-the-rise-and-inevitable-fall-of-reddit-1e1fcdea99c4
-- https://miro.medium.com/v2/resize:fit:640/format:webp/0*uiIZoly2PUFMO6DC.png
-- https://www.techradar.com/news/internet/web/the-death-of-digg-is-not-exaggerated-720550
-- https://www.reddit.com/r/software/comments/ewzie/reddit_likely_to_replace_digg_as_the_no_1_social/
-- https://www.theguardian.com/technology/blog/2010/jun/03/digg-dead-falling-visitors
-- https://nowtoronto.com/news/digg-is-dead/
-- https://www.cnet.com/culture/why-i-gave-up-on-digg/
-- https://www.computerworld.com/article/1538428/elgan-why-digg-failed.html
+- digg_rise_fall_reddit_medium.png, digg_rise_fall_reddit_medium_cropped.png - https://medium.com/i-m-h-o/competition-not-found-the-rise-and-inevitable-fall-of-reddit-1e1fcdea99c4
+- digg_v4_traffic_chart.jpg - https://miro.medium.com/v2/resize:fit:640/format:webp/0*uiIZoly2PUFMO6DC.png
+- death_of_digg_techradar.png, death_of_digg_techradar_cropped.png - https://www.techradar.com/news/internet/web/the-death-of-digg-is-not-exaggerated-720550
+- reddit_replace_digg.png, reddit_replace_digg_cropped.png - https://www.reddit.com/r/software/comments/ewzie/reddit_likely_to_replace_digg_as_the_no_1_social/
+- digg_dead_falling_visitors_guardian.png, digg_dead_falling_visitors_guardian_cropped.png - https://www.theguardian.com/technology/blog/2010/jun/03/digg-dead-falling-visitors
+- digg_is_dead_nowtoronto.png, digg_is_dead_nowtoronto_cropped.png - https://nowtoronto.com/news/digg-is-dead/
+- why_i_gave_up_on_digg_cnet.png, why_i_gave_up_on_digg_cnet_cropped.png - https://www.cnet.com/culture/why-i-gave-up-on-digg/
+- elgan_why_digg_failed_computerworld.png, elgan_why_digg_failed_computerworld_cropped.png - https://www.computerworld.com/article/1538428/elgan-why-digg-failed.html
 - https://searchengineland.com/digg-v4-how-to-successfully-kill-a-community-50450
-- https://techcrunch.com/2011/03/19/rip-digg/
+- rip_digg_techcrunch.png, rip_digg_techcrunch_cropped.png - https://techcrunch.com/2011/03/19/rip-digg/
 -->
 
 Quick tangent: y'all know how YouTube changed its UI **again**(?) and is somehow even *worse* than before?
 Which, *itself* was worse than the one before it!
 <!-- VIS: Screenshots of the old YouTube mobile UI in 2020 -->
-<!-- Cite: https://android.gadgethacks.com/news/youtube-interface-overhaul-sparks-user-fury-in-2025/ -->
+<!-- Cite: youtube_ui_overhaul_2025_gadgethacks.png, youtube_ui_overhaul_2025_gadgethacks_cropped.png - https://android.gadgethacks.com/news/youtube-interface-overhaul-sparks-user-fury-in-2025/ -->
 
 Well, Digg did the same thing.
 But not only that; they rebuilt the entire thing from scratch with the launch of Digg version 4.
-<!-- VIS: Digg homepage in 2007 vs in 2010 -->
+<!-- VIS: digg_homepage_2007_cropped.png, digg_homepage_2007.png, digg_homepage_2010_v4_cropped.png, digg_homepage_2010_v4.png - Digg homepage in 2007 vs in 2010 -->
 
 This overhaul, and the many changes that preceded it, made it abundantly clear for its users that they were *not* the priority anymore.
-<!-- VIS: https://www.cnet.com/culture/why-i-gave-up-on-digg/#:~:text=The%20latest%20redesign%20put%20the%20power%20of%20submission%20largely%20in%20the%20hands%20of%20publishers%2E -->
+<!-- VIS: why_i_gave_up_on_digg_cnet_cropped.png, why_i_gave_up_on_digg_cnet.png - https://www.cnet.com/culture/why-i-gave-up-on-digg/#:~:text=The%20latest%20redesign%20put%20the%20power%20of%20submission%20largely%20in%20the%20hands%20of%20publishers%2E -->
 
 They went and prioritized commercial entities over individuals!
 It seemed like they wanted the place to become a hotspot for online articles,
@@ -451,16 +451,16 @@ Some migrated to Reddit, who did&mdash;and largely still does&dash;prioritize co
 Others began manipulating the home page to show Reddit threads, as a bit of a... middle finger, I guess.
 <!-- VIS:
 - [A huge chunk...] ( ノÒ дÓ)ノ ┻━┻
-- [Some migrated to...] Reddit logo
-- [Others began manipulating...] https://www.huffpost.com/entry/reddit-digg-rivalry-heats_n_699225
-- [Others began manipulating...] https://thenextweb.com/news/reddit-games-the-new-digg-has-7-of-its-own-posts-on-the-front-page
+- [Some migrated to...] Reddit-Logo.png - Reddit logo
+- [Others began manipulating...] reddit_digg_rivalry_huffpost.png, reddit_digg_rivalry_huffpost_cropped.png - https://www.huffpost.com/entry/reddit-digg-rivalry-heats_n_699225
+- [Others began manipulating...] reddit_games_new_digg_tnw.png, reddit_games_new_digg_tnw_cropped.png - https://thenextweb.com/news/reddit-games-the-new-digg-has-7-of-its-own-posts-on-the-front-page
 -->
 
 It was **so bad** that even Kevin Rose&mdash;one of the site's founders&mdash;pretty much stopped using the thing!
-<!-- VIS: Image of Kevin Rose -->
+<!-- VIS: kevin_rose.jpg - Image of Kevin Rose -->
 
 The platform tried to roll back many of the changes, but by then, it was already too little, too late.
-<!-- VIS/Cite: https://www.cnet.com/culture/changes-and-fixes-coming-to-diggs-redesign/ -->
+<!-- VIS/Cite: digg_redesign_fixes_cnet.png, digg_redesign_fixes_cnet_cropped.png - https://www.cnet.com/culture/changes-and-fixes-coming-to-diggs-redesign/ -->
 
 Digg went from 164 million valuation and plummeted to *just* 500 thousand... or about 20 Honda Civics.
 <!-- Cite: https://www.forbes.com/sites/jeffbercovici/2012/07/12/digg-once-worth-164-million-sold-to-betaworks-for-500k/ -->
@@ -472,20 +472,20 @@ and bought again, this time, by Kevin Rose himself and Reddit co-founder, Alexis
 *Actually* confidence inspiring.
 <!-- VIS/Cite:
 - [It was since...] https://www.fastcompany.com/40564131/digg-was-just-bought-by-an-ad-tech-company-called-buysellads
-- [and bought again...] https://techcrunch.com/2025/03/05/kevin-rose-and-alexis-ohanian-acquire-digg/
+- [and bought again...] rose_ohanian_acquire_digg_techcrunch.png, rose_ohanian_acquire_digg_techcrunch_cropped.png - https://techcrunch.com/2025/03/05/kevin-rose-and-alexis-ohanian-acquire-digg/
 -->
 
 That said, old threads remain inaccessible at this time.
-<!-- VIS: https://digg.com/news/story/mrbabyman_says_please_dont_let_individual_content_curation_die -->
+<!-- VIS: digg_mrbabyman_inaccessible.png, digg_mrbabyman_inaccessible_cropped.png - https://digg.com/news/story/mrbabyman_says_please_dont_let_individual_content_curation_die -->
 
 People anticipated its return in 2025, but was shut down again shortly after because...
 **AI crawlers were just bombarding their site!**
-<!-- VIS/Cite: https://9to5mac.com/2026/03/13/digg-shuts-down-two-months-after-highly-anticipated-return/ -->
-<!-- Cite: https://techcrunch.com/2026/03/13/digg-lays-off-staff-and-shuts-down-app-as-company-retools/ -->
+<!-- VIS/Cite: digg_shuts_down_2026_9to5mac.png, digg_shuts_down_2026_9to5mac_cropped.png - https://9to5mac.com/2026/03/13/digg-shuts-down-two-months-after-highly-anticipated-return/ -->
+<!-- Cite: digg_lays_off_staff_2026_techcrunch.png, digg_lays_off_staff_2026_techcrunch_cropped.png - https://techcrunch.com/2026/03/13/digg-lays-off-staff-and-shuts-down-app-as-company-retools/ -->
 
 They're not the only ones to suffer from this either.
 Ever notice how more and more websites lock their content behind sign-ups or paywalls?
-<!-- VIS: https://www.rtings.com/monitor/reviews/dell/alienware-aw3226q (click on any blurred thing) -->
+<!-- VIS: rtings_alienware_aw3226q_paywall.png, rtings_alienware_aw3226q_paywall_cropped.png, rtings_alienware_aw3226q.png, rtings_alienware_aw3226q_cropped.png - https://www.rtings.com/monitor/reviews/dell/alienware-aw3226q (click on any blurred thing) -->
 
 It seems the internet is not only forgetting, but the parts it does remember are becoming increasingly segmented!
 <!-- VIS: https://discussingdisability.wordpress.com/wp-content/uploads/2013/05/walledgardens1.jpg?w=390 -->
@@ -499,75 +499,75 @@ Funnily enough, this whole thing actually does count towards unsustainable capit
 ### 4.2 - Reddit
 
 Reddit, the platform Digg users have migrated to, wasn't profitable either!
-<!-- VIS: (Digg logo) -> (Reddit logo) -->
+<!-- VIS: digg.png, Reddit-Logo.png - (Digg logo) -> (Reddit logo) -->
 
 It actually wasn't until the third quarter of 2024 until the platform reported its **first** profitable period!
-<!-- VIS/Cite: https://investor.redditinc.com/news-events/news-releases/news-details/2024/Reddit-Announces-Third-Quarter-2024-Results/ -->
+<!-- VIS/Cite: reddit_q3_2024_results.png, reddit_q3_2024_results_cropped.png - https://investor.redditinc.com/news-events/news-releases/news-details/2024/Reddit-Announces-Third-Quarter-2024-Results/ -->
 
 This was in large part thanks to strong growth in advertising and AI data licensing deals.
 
 What people were mad about was the changes to API access.
 From hereon out, every 1000 API calls would cost 24 cents, up from 0 cents.
-<!-- VIS/Cite: https://www.aljazeera.com/news/2023/6/12/why-are-thousands-of-reddit-pages-going-dark-for-48-hours -->
+<!-- VIS/Cite: reddit_going_dark_aljazeera.png, reddit_going_dark_aljazeera_cropped.png - https://www.aljazeera.com/news/2023/6/12/why-are-thousands-of-reddit-pages-going-dark-for-48-hours -->
 
 That's not a lot for an individual user, but for a third-party app like Apollo&mdash;
 one that simply offered a better UI and custom themes&mdash;
 this change would cost a claimed $20M per year to operate.
 <!-- VIS:
-- [That's not a...] https://tenor.com/view/crab-gif-26300412
-- [but for a...] Apollo logo
+- [That's not a...] crab.gif - https://tenor.com/view/crab-gif-26300412
+- [but for a...] apollo.png - Apollo logo
 - [one that simply...] Apollo screenshots
-- [this change would...] https://uk.pcmag.com/social-media/147136/developer-says-access-to-reddits-api-would-cost-him-20m-per-year
+- [this change would...] reddit_api_20m_pcmag.png, reddit_api_20m_pcmag_cropped.png - https://uk.pcmag.com/social-media/147136/developer-says-access-to-reddits-api-would-cost-him-20m-per-year
 -->
 
 Other apps like Sync, Reddplant, and Reddit is Fun have since also shut down, citing similar reasons.
 <!-- VIS (logos):
-- Sync
-- Reddplant
-- Reddit is Fun
+- sync_for_reddit.png - Sync
+- reddplanet.png - Reddplant
+- redditisfun.jpg - Reddit is Fun
 -->
 <!-- Cite: 
-- https://www.reddit.com/r/Android/comments/144jwph/sync_for_reddit_will_shutdown_on_june_30_2023/
-- https://www.reddit.com/r/ReddPlanet/comments/144glbz/an_unfortunate_goodbye/
-- https://news.ycombinator.com/item?id=36246398
+- sync_for_reddit_shutdown.png, sync_for_reddit_shutdown_cropped.png - https://www.reddit.com/r/Android/comments/144jwph/sync_for_reddit_will_shutdown_on_june_30_2023/
+- reddplanet_goodbye.png, reddplanet_goodbye_cropped.png - https://www.reddit.com/r/ReddPlanet/comments/144glbz/an_unfortunate_goodbye/
+- rif_shutdown_hackernews.png, rif_shutdown_hackernews_cropped.png - https://news.ycombinator.com/item?id=36246398
 -->
 
 Despite the backlash, Reddit CEO Steve Huffman stood his ground,
 and confirmed there are no plans to revise the changes.
 
 On June 12, 2023, nearly 7000 subreddits were privated, severely affecting Reddit's usability for the next 48 hours.
-<!-- VIS: https://preview.redd.it/the-statistics-of-how-much-content-on-reddit-goes-dark-v0-7dujuedgti5b1.jpg?width=1080&crop=smart&auto=webp&s=2749d5ef714da0618486fff8627f1bcb0e15d520 -->
+<!-- VIS: reddit_blackout_statistics.jpg - https://preview.redd.it/the-statistics-of-how-much-content-on-reddit-goes-dark-v0-7dujuedgti5b1.jpg?width=1080&crop=smart&auto=webp&s=2749d5ef714da0618486fff8627f1bcb0e15d520 -->
 
 They demanded that some changes, particularly regarding the API pricing,
-<!-- VIS/Cite: https://old.reddit.com/r/Save3rdPartyApps/comments/1476ioa/reddit_blackout_2023_save_3rd_party_apps/?cache-bust=1797587785542 -->
+<!-- VIS/Cite: reddit_blackout_save3rdpartyapps.png, reddit_blackout_save3rdpartyapps_cropped.png - https://old.reddit.com/r/Save3rdPartyApps/comments/1476ioa/reddit_blackout_2023_save_3rd_party_apps/?cache-bust=1797587785542 -->
 
 But all that seemed to happen is tell Huffman that they'll be back in 2 days!
 <!-- VIS: 🫵 😂 -->
-<!-- Cite: https://www.theverge.com/2023/6/13/23759559/reddit-internal-memo-api-pricing-changes-steve-huffman -->
+<!-- Cite: reddit_internal_memo_theverge.png, reddit_internal_memo_theverge_cropped.png - https://www.theverge.com/2023/6/13/23759559/reddit-internal-memo-api-pricing-changes-steve-huffman -->
 
 Over **5000** subreddits decided to extend their blackout indefinitely.
-<!-- VIS/Cite: https://www.theverge.com/2023/6/13/23759674/reddit-mods-blackout-protest-extended-indefinitely -->
+<!-- VIS/Cite: reddit_blackout_extended_theverge.png, reddit_blackout_extended_theverge_cropped.png - https://www.theverge.com/2023/6/13/23759674/reddit-mods-blackout-protest-extended-indefinitely -->
 
 Reddit then threatened community mods to reopen their subreddits.
 Some folded to the pressure and reopened,
 others switched to 18-plus-only so Reddit can't put ads, which Reddit obviously didn't like.
 <!-- VIS/Cite:
-- https://www.theverge.com/2023/6/20/23767848/reddit-blackout-api-protest-moderators-suspended-nsfw
-- https://www.theverge.com/2023/6/21/23768836/reddit-changing-safe-for-work-communities-nsfw-not-acceptable
+- reddit_mods_suspended_nsfw_theverge.png, reddit_mods_suspended_nsfw_theverge_cropped.png - https://www.theverge.com/2023/6/20/23767848/reddit-blackout-api-protest-moderators-suspended-nsfw
+- reddit_nsfw_not_acceptable_theverge.png, reddit_nsfw_not_acceptable_theverge_cropped.png - https://www.theverge.com/2023/6/21/23768836/reddit-changing-safe-for-work-communities-nsfw-not-acceptable
 -->
 
 Skipping a **ton** of details, we're here now today.
 <!-- VIS -->
 
 Reddit is still alive, but just about every other thread has deleted or poisoned content!
-<!-- VIS: reddit_boycott_example_2.jpg -->
+<!-- VIS: reddit_boycott_example_2.png -->
 
 Leaving us in a situation exactly like this.
-<!-- VIS: reddit_boycott_example_1.jpg -->
+<!-- VIS: reddit_boycott_example_1.png -->
 
 Many communities have since moved to Discord, a platform that's *inherently* not designed to be publicly searchable, **even** with their recent changes.
 <!-- VIS:
-- Discord logo
+- discord.png - Discord logo
 - [even with their...] https://discord.com/blog/making-content-from-discoverable-servers-easier-to-discover
 -->
 
@@ -577,13 +577,13 @@ Great!
 <!-- VIS: (≖_≖) -->
 
 We lost bastions of info from Digg, which can't seem to pull itself back up.
-<!-- VIS: Digg logo -->
+<!-- VIS: digg.png - Digg logo -->
 
 Then Reddit appears to just push its users into submission(.), cus they know they will~.
-<!-- VIS: Reddit logo -->
+<!-- VIS: Reddit-Logo.png - Reddit logo -->
 
 And those that left(,) switched over to Discord(,) where it can't easily be accessed!
-<!-- VIS: Discord -->
+<!-- VIS: discord.png - Discord -->
 
 **What the hell!**
 <!-- VIS: ヽ(｀Д´#)ﾉ ﾑｷｰ!! -->
@@ -597,7 +597,7 @@ It's just that... right now, we seem to only have bad options.
 
 But, hey, apparently Digg is back again&mdash;again, so... we might see it come back from the grave(?), maybe?
 <!-- Cite: https://www.theverge.com/tech/927230/digg-is-back-again-again -->
-<!-- VIS: https://digg.com/ -->
+<!-- VIS: digg_homepage_current.png, digg_homepage_current_cropped.png - https://digg.com/ -->
 
 I dunno.
 <!-- VIS: (≖_≖ ) -->
@@ -616,7 +616,7 @@ Let's have some good news.
 This game is one of many I used to play since I was 18, the age I submitted when I was 7.
 
 It ran on Adobe Flash, which many of you would know, is gone-.
-<!-- VIS: Black kid fading away meme; Adobe Flash logo overlaid on his face, also fades out -->
+<!-- VIS: kid_fading_away_meme.gif, macromedia_flash.png, flash_player.png - Black kid fading away meme; Adobe Flash logo overlaid on his face, also fades out -->
 
 This meant I suddenly couldn't play Boxhead on the school computer!
 This was a huge problem.
@@ -625,22 +625,22 @@ What do you expect me to do, pay attention in class?!
 
 To be fair, there were valid reasons behind this move.
 HTML5 and JavaScript were getting capable enough that you could make *far* more complex games without having to pay for a several-hundred-dollar license for Adobe Flash...
-<!-- VIS: Scroll through https://html5games.com/All-Games -->
+<!-- VIS: html5games_all_games.png, html5games_all_games_cropped.png - Scroll through https://html5games.com/All-Games -->
 <!-- TEXT: Just because they CAN make more complex games doesn't mean they choose to. :l -->
-<!-- VIS: Scroll through https://itch.io/games/html5 -->
+<!-- VIS: itchio_html5_games.png, itchio_html5_games_cropped.png - Scroll through https://itch.io/games/html5 -->
 <!-- TEXT: Play these instead! -->
 
 Of course, many just obtained it through... *alternative means*.
-<!-- VIS: PNGs of a tricorn hat and a hand hook -->
+<!-- VIS: tricorn_hat.png, pirate_hook.png - PNGs of a tricorn hat and a hand hook -->
 
 There were also *massive* security issues, and it performed so poorly that Steve Jobs himself published an article explaining why Apple doesn't allow Flash on their devices.
-<!-- Cite: https://abcnews.com/Technology/apples-steve-jobs-posts-public-letter-adobe-flash/story?id=10508997 -->
+<!-- Cite: steve_jobs_letter_flash_abcnews.png, steve_jobs_letter_flash_abcnews_cropped.png - https://abcnews.com/Technology/apples-steve-jobs-posts-public-letter-adobe-flash/story?id=10508997 -->
 
 So, in late 2020, Adobe stopped supporting Flash entirely, and browsers did the same soon after, leaving us with *millions* of *unplayable* Flash games.
-<!-- VIS: https://www.adobe.com/products/flashplayer/end-of-life-alternative.html#:~:text=Adobe%20Flash%20Player%20EOL%20General%20Information -->
+<!-- VIS: adobe_flash_eol.png, adobe_flash_eol_cropped.png, adobe_flash_broken.png - https://www.adobe.com/products/flashplayer/end-of-life-alternative.html#:~:text=Adobe%20Flash%20Player%20EOL%20General%20Information -->
 
 People were *not* thrilled about this.
-<!-- VIS: https://www.reddit.com/r/webdev/comments/1qu7yqc/adobe_animate_formerly_flash_will_be_discontinued/ -->
+<!-- VIS: adobe_animate_discontinued_reddit.png, adobe_animate_discontinued_reddit_cropped.png - https://www.reddit.com/r/webdev/comments/1qu7yqc/adobe_animate_formerly_flash_will_be_discontinued/ -->
 
 Online denizens won't let that be, of course.
 Some clickity clackity later, Flash emulators were born, and we're able to play our childhood games once more.
@@ -649,7 +649,7 @@ Some clickity clackity later, Flash emulators were born, and we're able to play 
 <!-- CLIP: Continue clip snippet(s) of us playing Boxhead 2Play for 5 more seconds -->
 
 Had Adobe been more insidious about shutting down Flash, which we've seen many-a-time before from Nintendo, emulation efforts like these wouldn't have been as easy.
-<!-- VIS: Adobe, Adobe Flash, and Nintendo logos -->
+<!-- VIS: adobe.png, macromedia_flash.png, flash_player.png, nintendo.png - Adobe, Adobe Flash, and Nintendo logos -->
 
 Fair enough to them; it's not like the games themselves are gone, but if there's no way to run it, what the hell's the difference right?
 <!-- VIS: (≖_≖ ) -->
@@ -658,52 +658,52 @@ Fair enough to them; it's not like the games themselves are gone, but if there's
 
 Not that many people outside the small country of *Canada*, have heard of Reboot&mdash;
 <!-- Purposely mispronounce Canada as /ca-nay-dah/ -->
-<!-- VIS: Reddit failing to draw a maple leaf in r/place -->
+<!-- VIS: r_place_canada_maple_leaf.png - Reddit failing to draw a maple leaf in r/place -->
 <!-- VIS: Choose a logo here https://www.google.com/search?q=reboot+1994&sclient=img&udm=2 -->
 a show that pioneered long-format computer animations, in a time when those are limited to short music videos and commercials.
 <!-- VIS:
-- [a show that pioneered...] A short clip from this video https://youtu.be/inKdUICLmXY
-- [in a time when...] https://www.youtube.com/watch?v=Xhk-dwICZbY
+- [a show that pioneered...] reboot_clip_1_hd.mkv - A short clip from this video https://youtu.be/inKdUICLmXY
+- [in a time when...] reboot_clip_2_commercial.mkv - https://www.youtube.com/watch?v=Xhk-dwICZbY
 -->
 <!-- NOTE: It is very important that the total clip length from ReBoot doesn't exceed 7 seconds. -->
 
 Having understood the importance of it, a documentary named ReBoot ReWind was launched.
-<!-- VIS: ReBoot ReWind logo -->
+<!-- VIS: reboot_rewind_logo.png - ReBoot ReWind logo -->
 
 They *probably* didn't expect that this whole thing would become a larger undertaking, however,<!-- next VIS starts after this line -->
 when they found out that the original master tapes were still with Mainframe Studios,
 who&mdash;might I add&mdash;granted them access with *zero* licensing cost.
-<!-- VIS: Stock image of a guy. Overlay the face with Mainframe's logo. Place the D-1 tapes on stock image shelves (it doesnt have to look natural at all) -->
+<!-- VIS: mainframe_studios.png, d1_tapes.jpg - Stock image of a guy. Overlay the face with Mainframe's logo. Place the D-1 tapes on stock image shelves (it doesnt have to look natural at all) -->
 
 This meant they won't have to rely on low quality copies that they did still have.
-<!-- VIS: A 4-second screen recording of this video https://www.youtube.com/watch?v=fuEJWmxWkKw -->
+<!-- VIS: reboot_clip_3_low_quality.mkv - A 4-second screen recording of this video https://www.youtube.com/watch?v=fuEJWmxWkKw -->
 
 **But**! Those D-1 tapes?
-<!-- CLIP: MW2 Ghost in Gulag saying "This hardware's ANCIENT!" https://youtu.be/_BkXumt-8ZI?t=350 -->
+<!-- CLIP: mw2_ghost_gulag_clip.mkv - MW2 Ghost in Gulag saying "This hardware's ANCIENT!" https://youtu.be/_BkXumt-8ZI?t=350 -->
 Not only are they old, they're decaying with each minute that passes, and it probably stinks like heck.
 If they want that original captured, they're gonna have to move fast?, and they're gonna have to do it right.
-<!-- VIS: Pictures of D-1 tapes, green "smoke" coming out of it -->
+<!-- VIS: d1_tapes.jpg, smoke_green_screen.mp4 - Pictures of D-1 tapes, green "smoke" coming out of it -->
 
 Mainframe recommended that they get the same Bosch machines that the tapes were written with, to maximize their success,
 and because those machines are, themselves, decaying&mdash;not to mention, are niche, heavy, and are as large as an oven&mdash;you'd be hard-pressed to find one for cheap!
 <!-- VIS:
-- [Mainframe recommended...] The same guy stock image + logo from earlier, with text "Use these". Beside him are Bosch BTS DCR-300 and DCR-500.
-- [Decaying--not to mention...] The machines are smoking.
+- [Mainframe recommended...] mainframe_studios.png, bosch_bts_dcr300.jpg, bosch_bts_dcr500.jpg, sony_d1_vtr.jpg - The same guy stock image + logo from earlier, with text "Use these". Beside him are Bosch BTS DCR-300 and DCR-500.
+- [Decaying--not to mention...] smoke_green_screen.mp4 - The machines are smoking.
 - [You'd be hard-pressed...] Anything to signify that it's expensive
 -->
 <!-- SFX: Play Minecraft anvil sound on [heavy] -->
 
 But they bought 3 of them anyway from some guy in Germany, and shipped them *all the way* to Canada.
 Cus what're they gonna do, *not* get the originals?
-<!-- VIS: Bosch BTS DCR-300 & DCR-500 in Germany, flown to Vancouver, Canada. -->
+<!-- VIS: bosch_bts_dcr300.jpg, bosch_bts_dcr500.jpg, global_map.png - Bosch BTS DCR-300 & DCR-500 in Germany, flown to Vancouver, Canada. -->
 <!-- Linked video: LTT ReBoot ReWind video -->
 
 Surprise-surprise, it didn't work.
 They got help from a vertically-challenged Canadian in sourcing parts and manuals, then got a specialist to repair and operate the machines.
 <!-- VIS:
-- Smoking Bosch machines from earlier
-- https://youtu.be/GlkJFOw-99U
-- PNG of an IT guy (overlay on top of the linked video)
+- smoke_green_screen.mp4 - Smoking Bosch machines from earlier
+- reboot_specialist_repair_clip.mkv - https://youtu.be/GlkJFOw-99U
+- it_specialist_overlay.png - PNG of an IT guy (overlay on top of the linked video)
 -->
 
 That's to say, **it wasn't cheap**!
@@ -711,16 +711,16 @@ That's to say, **it wasn't cheap**!
 
 This whole endeavor, was **only** possible thanks to the contributions from Telus Storyhive, their GoFundMe, logistical help from Linus Media Group, and expressed permission from Mainframe Studios.
 <!-- VIS (logos):
-- Telus Storyhive
-- GoFundMe (webpage screenshot)
-- Linus Media Group
-- Mainframe Studios
+- telus_storyhive.png - Telus Storyhive
+- gofundme.png, reboot_rewind_page.png, reboot_rewind_page_cropped.png - GoFundMe (webpage screenshot)
+- linus_media_group.png - Linus Media Group
+- mainframe_studios.png - Mainframe Studios
 -->
 
 ---
 
 *These* are great success stories showing the *lengths* at which, online communities will go to, just to keep or even recover deprecated media...
-<!-- VIS: Adobe Flash & ReBoot logos -->
+<!-- VIS: macromedia_flash.png, flash_player.png, reboot_rewind_logo.png - Adobe Flash & ReBoot logos -->
 
 But.
 
@@ -748,16 +748,16 @@ I'm a huge fan of Apple; I even made sure the Airpods 4 I got for free, was pair
 That fanaticism was *obviously* all thanks to Apple's pioneering, when they made first normie-facing all-in-one PC with a graphical interface.
 <!-- VIS:
 - [That fanaticism was...] (∩˃o˂∩)♡ 🍎
-- [when they made...] https://commons.wikimedia.org/wiki/File:Macintosh_128k_transparency.png
+- [when they made...] macintosh_128k_transparency.png - https://commons.wikimedia.org/wiki/File:Macintosh_128k_transparency.png
 -->
 
 Similarly, the first iPhone laid the blueprint for what would eventually become the modern smartphone.
-<!-- VIS: https://azure-na-images.contentstack.com/v3/assets/blt1ab210a573e530eb/blt6a41f375f640812a/690d22ed42faa9dd06595d0e/History_Blog_Hero_1.png -->
+<!-- VIS: smartphone_history_hero.png - https://azure-na-images.contentstack.com/v3/assets/blt1ab210a573e530eb/blt6a41f375f640812a/690d22ed42faa9dd06595d0e/History_Blog_Hero_1.png -->
 <!-- Image source: https://www.cellularsales.com/blog/a-mostly-quick-history-of-smartphones -->
 
 And then they also made wireless earphones the norm.
 <!-- VIS:
-- show multiple devices without a headphone jack
+- device_no_headphone_jack_1.jpg, device_no_headphone_jack_2.jpg - show multiple devices without a headphone jack
 - eyeroll emoji
 -->
 
@@ -769,7 +769,7 @@ Given their massive presence in consumer tech, there was no shortage of people t
 <!-- VIS: 𓂃✍︎ -->
 
 One such attempt was the *Unofficial* Apple Archive.
-<!-- VIS: https://cdn.iphoneincanada.ca/wp-content/uploads/2020/01/Screen-Shot-2020-01-27-at-12.29.53.png -->
+<!-- VIS: unofficial_apple_archive.png - https://cdn.iphoneincanada.ca/wp-content/uploads/2020/01/Screen-Shot-2020-01-27-at-12.29.53.png -->
 <!-- Image source/Cite: https://www.iphoneincanada.ca/2020/01/27/apple-archive/ -->
 
 It was a **trove** of Apple ads, keynotes, and TV commercials, across many decades,
@@ -783,7 +783,7 @@ They don't want some passionate fan to show their history; they'll show *everyth
 They only want people to see the *good* things-!
 Allegedly.
 <!-- VIS:
-- [They don't want...] Drake rejecting meme. Replace face with Apple logo.
+- [They don't want...] drake_rejecting_meme.jpg, apple.png - Drake rejecting meme. Replace face with Apple logo.
 - TEXT: "Allegedly."
 -->
 
@@ -801,19 +801,19 @@ It's far easier to just DMCA the sites that host their content!
 The content themselves aren't actually *gone*-gone;
 they're still perfectly accessible!, through alternate means~.
 <!-- VIS:
-- [The content themselves...] Kid vanishing meme
-- [through alternate means~] Pirate ship sailing
+- [The content themselves...] kid_fading_away_meme.gif - Kid vanishing meme
+- [through alternate means~] pirate_ship_sailing.jpg - Pirate ship sailing
 -->
 
 I mean, if you think about it, them John Archives are probably just as good at IT as they are at guerilla warfare.
-<!-- VIS: https://tse1.mm.bing.net/th/id/OIP.ridcNYlJ3GUkwnGA_nu29QAAAA?r=0&pid=Api (yes keep the watermark) -->
+<!-- VIS: it_military_guy.jpg - https://tse1.mm.bing.net/th/id/OIP.ridcNYlJ3GUkwnGA_nu29QAAAA?r=0&pid=Api (yes keep the watermark) -->
 
 Some even started scraping the Wayback Machine for Apple Support Community threads,
 because Apple, just inadvertently locked its forums, then shut it down completely, 10 days later.
 <!-- Cite: https://www.macobserver.com/news/apple-support-community-shuts-down-after-28-years-forums-removed-entirely/ -->
 <!-- VIS:
-1. https://www.reddit.com/r/apple/s/2UN3KXZn48
-2. https://web.archive.org/web/20150701162357/https://discussions.apple.com/welcome
+1. reddit_apple_thread.png, reddit_apple_thread_cropped.png - https://www.reddit.com/r/apple/s/2UN3KXZn48
+2. apple_support_discussions_2015_cropped.png, apple_support_discussions_2015_banner.png, apple_support_discussions_2015.png - https://web.archive.org/web/20150701162357/https://discussions.apple.com/welcome
 -->
 
 Granted, the people that went there rarely got anything useful anyway, but some diamonds in the rough **did** exist!
@@ -825,7 +825,7 @@ Granted, the people that went there rarely got anything useful anyway, but some 
 That obscure problem with your Intel Mac that you were **only** able to fix cus of a rare helpful thread?
 Buh-bye!
 <!-- VIS: 
-- [That obscure problem...] Old Intel-era Mac (a mac that has an Intel CPU)
+- [That obscure problem...] intel_mac.jpg - Old Intel-era Mac (a mac that has an Intel CPU)
 - [Buh-bye] EDIT: Throw the image to the side
 -->
 
@@ -845,7 +845,7 @@ What sucks about all this is that Apple's legally in the right here.
 <!-- VIS: ٩(ˋᗣˊ*)و -->
 
 They're exercising their right to control their platforms as they see fit!
-<!-- VIS: Apple logo -->
+<!-- VIS: apple.png - Apple logo -->
 
 It's not like they promised that they'll keep it around&ndash; as far as I know.
 
@@ -874,7 +874,7 @@ As much as people like to dismiss it, the things that give us nostalgia let us r
 when things felt... simpler.
 <!-- VIS:
 - [As much as...] A popular ad from the 2000s
-- [when things felt...] A screenshot of the classic Facebook login screen
+- [when things felt...] classic_facebook_login_cropped.png, classic_facebook_login.png - A screenshot of the classic Facebook login screen
 -->
 
 You like to preserve family photos, don't you?
@@ -885,7 +885,7 @@ I, personally, didn't have that fast of a computer when I was a toddler,
 so all I had were Flash games and whatever malware my sister copied over from the Internet Cafe.
 <!-- VIS:
 - [I, personally, didn't...] Toddler using a computer
-- [So all I had...] Various screenshots of malware
+- [So all I had...] malware_screenshot_1.png, malware_screenshot_1_cropped.png, malware_screenshot_2.png, malware_screenshot_3.png - Various screenshots of malware
 -->
 
 A decade or so later, if I wanted to play those games again, and had those emulators not existed,
@@ -893,11 +893,11 @@ those experiences would just be long gone, like someone whose voice you don't ev
 
 Even putting personal attachment aside, someone's old Macbook could still function as a home server.
 But with the forum shut down, that one helpful thread&mdash;as rare as it was&mdash;would've kept the laptop away from the landfill.
-<!-- VIS: Stock image of an 2012-2016 Macbook -->
+<!-- VIS: macbook_2012_2016.jpg - Stock image of an 2012-2016 Macbook -->
 
 Then, going back to the intro, these guys would not have faced consequences had their info just been erased off the face of the earth.
 <!-- VIS:
-- Images of Joseph James DeAngelo and James Gunn.
+- joseph_james_deangelo.jpg, james_gunn.jpg - Images of Joseph James DeAngelo and James Gunn.
 - TEXT: "Arrested after a DNA match", "Fired from Disney"
 -->
 <!-- Cite: https://www.newsweek.com/what-happened-james-gunn-tweets-got-him-fired-originally-1365213 -->
@@ -913,8 +913,8 @@ Then again, keeping years of seemingly mundane info from the grand majority of u
 Storage servers cost a hundred organs just to build(!), another hundred organs a year to maintain, and even more at scale.
 So it's all the more important that we only store what's worth keeping!
 <!-- VIS:
-- [Storage servers cost...] https://www.profileits.com/wp-content/uploads/2022/08/server-storage.png
-- [Storage servers cost...] Organs
+- [Storage servers cost...] server_storage.png - https://www.profileits.com/wp-content/uploads/2022/08/server-storage.png
+- [Storage servers cost...] human_organs_illustration.png - Organs
 -->
 <!-- Image source: https://www.profileits.com/server-and-storage/ -->
 
@@ -927,9 +927,9 @@ Do we keep AI-generated content?
 Most are clearly slop nobody wants, some are divisive, and some get a pass cus it's funny or useful.
 And if you think about it more, humans generate a lot of slop themselves.
 <!-- VIS:
-- [Most are clearly...] https://en.wikipedia.org/wiki/AI_slop#/media/File:Shrimp_Jesus_example.jpg\
+- [Most are clearly...] shrimp_jesus_ai_slop.jpg - https://en.wikipedia.org/wiki/AI_slop#/media/File:Shrimp_Jesus_example.jpg\
 - [some are divisive] https://www.tiktok.com/@martins.ai.tales/video/7677882228508036374
-- [and some get...] https://en.wikipedia.org/wiki/File:Full_image_of_Tung_Tung_Tung_Sahur.png
+- [and some get...] tung_tung_tung_sahur.png - https://en.wikipedia.org/wiki/File:Full_image_of_Tung_Tung_Tung_Sahur.png
 -->
 
 So... do we draw the line at popularity?
@@ -944,8 +944,8 @@ There are so many things to consider that it starts to sound more and more like 
 And to top it all off, we don't know what exploits hacker groups around the world have on the ready!
 We **literally** could just lose most if not all this info overnight!
 <!-- VIS:
-- [And to top...] Stock image of a generic hacker
-- [We literally could...] Stone age meme
+- [And to top...] generic_hacker.jpg - Stock image of a generic hacker
+- [We literally could...] stone_age_meme.jpg - Stone age meme
 -->
 
 ## 8 - Control
@@ -957,7 +957,7 @@ As I alluded to earlier, we don't actually have to keep *everything*;
 we can just keep the things that matter to *us*, personally.
 <!-- VIS:
 - [we can just...] Images of Teto
-- [we can just...] Someone touching a picture frame (the framed picture should be visible)
+- [we can just...] touching_picture_frame.jpg - Someone touching a picture frame (the framed picture should be visible)
 - EDIT: Edit the images to look like they're the image inside a picture frame
 -->
 
@@ -970,7 +970,7 @@ all while spending no more than fifty bucks on it&mdash;and only because I wante
 
 You don't even have to go that far!
 These NAS boxes are ready to go, and they're getting cheaper.
-<!-- VIS: Scroll through amazon for "nas server" https://www.amazon.com/s?k=nas+server&currency=USD&refresh=1&xpid=dBBubAtPEp0pQ&low-price=44&high-price=250 -->
+<!-- VIS: amazon_nas_server_search.png, amazon_nas_server_search_cropped.png - Scroll through amazon for "nas server" https://www.amazon.com/s?k=nas+server&currency=USD&refresh=1&xpid=dBBubAtPEp0pQ&low-price=44&high-price=250 -->
 <!-- TEXT: I don't care which one you get; I'm not paid to say this lmao. -->
 
 If you've got some spare cash, why not donate to archive groups and open-source projects?
@@ -978,8 +978,8 @@ If you've got some spare cash, why not donate to archive groups and open-source 
 Got nothing to spare?
 You can still keep the giants in check(!), because alternatives often exist, and you might even like it better.
 <!-- VIS (logos):
-- Discord vs. Matrix, Stoat, Steam Chat
-- Reddit vs. 4chan, Hacker News, GameDate
+- discord.png - Discord vs. Matrix, Stoat, Steam Chat
+- Reddit-Logo.png - Reddit vs. 4chan, Hacker News, GameDate
 - Google Drive vs. Proton Drive, MEGA
 -->
 <!-- TEXT: Yes, there will be compromises... -->
@@ -994,10 +994,10 @@ If they don't have it, they know we'll just leave if they so much as try to encr
 Because if **we** control our data, and you look far out and wide, the internet might just start to resemble its older self.
 Just a bunch of people's computers(,) talking to each other.
 <!-- VIS:
-- [If they don't...] Crying raging comic meme
+- [If they don't...] crying_raging_comic_meme.png - Crying raging comic meme
 - [If they don't...] TEXT: "You can't just leave! That's MY data!"
 - [Because if we...] CAM: Strangling a hard drive
-- [the internet might...] https://gamedate.org/discuss
+- [the internet might...] gamedate_discuss.png, gamedate_discuss_cropped.png - https://gamedate.org/discuss
 -->
 
 <!-- END SCREEN -->
