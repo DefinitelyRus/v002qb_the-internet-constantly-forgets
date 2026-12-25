@@ -126,12 +126,6 @@ URL: <https://www.flaticon.com/free-icons/it-support>
 
 ---
 
-Source: D-1 digital video cassette tapes\
-Provider: thegreatbear.co.uk\
-URL: <https://cdn.thegreatbear.co.uk/wp-content/uploads/2014/07/d1-blogpost_400.jpg>
-
----
-
 Source: North-up world map\
 Provider: simplemaps.com\
 URL: <https://simplemaps.com/static/svg/world/world.svg>
@@ -170,19 +164,19 @@ URL: <https://en.wikipedia.org/wiki/IPhone_X>
 
 Source: Wikipedia: Joseph_James_DeAngelo\
 Provider: Wikimedia / Wikipedia\
-URL: <https://upload.wikimedia.org/wikipedia/commons/2/2e/Joseph_DeAngelo_mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled>
+URL: <https://upload.wikimedia.org/wikipedia/commons/2/2e/Joseph_DeAngelo_mugshot.jpg>
 
 ---
 
 Source: Wikipedia: James_Gunn\
 Provider: Wikimedia / Wikipedia\
-URL: <https://upload.wikimedia.org/wikipedia/commons/9/9e/James_Gunn_by_Gage_Skidmore_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled>
+URL: <https://upload.wikimedia.org/wikipedia/commons/9/9e/James_Gunn_by_Gage_Skidmore_3.jpg>
 
 ---
 
 Source: D-1 (Sony) tape\
 Provider: Wikimedia Commons\
-URL: <https://upload.wikimedia.org/wikipedia/commons/9/94/Sony_D1_VTR.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+URL: <https://upload.wikimedia.org/wikipedia/commons/9/94/Sony_D1_VTR.jpg>
 
 ---
 
@@ -194,13 +188,13 @@ URL: <https://cdn.thegreatbear.co.uk/wp-content/uploads/2013/06/bts-dcr-300-d1-d
 
 Source: Wikipedia: Ransomware\
 Provider: Wikimedia / Wikipedia\
-URL: <https://upload.wikimedia.org/wikipedia/commons/1/12/Ransomware-pic.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+URL: <https://upload.wikimedia.org/wikipedia/commons/1/12/Ransomware-pic.jpg>
 
 ---
 
 Source: Wikipedia: Ransomware\
 Provider: Wikimedia / Wikipedia\
-URL: <https://upload.wikimedia.org/wikipedia/en/c/ca/Metropolitan_Police_ransomware_scam.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original>
+URL: <https://upload.wikimedia.org/wikipedia/en/c/ca/Metropolitan_Police_ransomware_scam.jpg>
 
 ---
 
@@ -660,3 +654,314 @@ URL: <https://www.amazon.com/s?k=nas+server&currency=USD&refresh=1&xpid=dBBubAtP
 
 ---
 
+Source: Scott Pakin's automatic complaint-letter generator\
+Provider: Scott Pakin\
+URL: <https://www.pakin.org/complaint?full=yes>
+
+---
+
+Source: Angelfire in 2026 - Web Design Museum\
+Provider: Web Design Museum\
+URL: <https://www.webdesignmuseum.org/gallery/angelfire-in-2026>
+
+---
+
+Source: Yahoo! GeoCities in 2003 - Web Design Museum\
+Provider: Web Design Museum\
+URL: <https://www.webdesignmuseum.org/gallery/yahoo-geocities-in-2003>
+
+---
+
+Source: Facebook cartoon (walled gardens)\
+Provider: Dave Walker\
+URL: <https://davewalker.com/facebook-cartoon/>
+
+---
+
+Source: Making Content from Discoverable Servers Easier to Discover\
+Provider: Discord\
+URL: <https://discord.com/blog/making-content-from-discoverable-servers-easier-to-discover>
+
+---
+
+Source: Videotape Identifier — DC Video\
+Provider: DC Video\
+URL: <https://www.dcvideo.com/videotape-identifier>
+
+---
+
+Source: empty wallet - Imgflip\
+Provider: Imgflip\
+URL: <https://imgflip.com/meme/61933749/empty-wallet>
+
+---
+
+Source: Leaf Canada GIF - Leaf Canada Place - Tenor\
+Provider: Tenor\
+URL: <https://tenor.com/view/leaf-canada-place-pixel-flag-gif-25363741>
+
+---
+
+Source: File:You Wouldn't Steal a Car.png - Wikimedia Commons\
+Provider: Wikimedia Commons\
+URL: <https://commons.wikimedia.org/wiki/File:You_Wouldn%27t_Steal_a_Car.png>
+
+---
+
+Source: Space Jam (1996 Official Website)\
+Provider: Warner Bros.\
+URL: <https://www.spacejam.com/1996/>
+
+---
+
+Source: Cameron's World\
+Provider: Cameron Askin\
+URL: <https://www.cameronsworld.net/>
+
+---
+
+Source: Nintendo Power Source (1996) - Wayback Machine\
+Provider: Nintendo / Internet Archive\
+URL: <https://web.archive.org/web/19961220154510/http://www.nintendo.com/>
+
+---
+
+Source: Apple Computer (1997) - Wayback Machine\
+Provider: Apple Inc. / Internet Archive\
+URL: <https://web.archive.org/web/19970404064444/http://www.apple.com/>
+
+---
+
+Source: Thoughts on Flash - Wikipedia\
+Provider: Wikipedia\
+URL: <https://en.wikipedia.org/wiki/Thoughts_on_Flash>
+
+---
+
+Source: Barack Obama delivers an official speech before the American flag in Washington\
+Provider: janeb13 (Pixabay)\
+URL: <https://pixabay.com/photos/barack-obama-official-portrait-1174489/>
+
+---
+
+Source: Businessman in suit talking on mobile phone by office window with city building behind\
+Provider: DT (Pixabay)\
+URL: <https://pixabay.com/photos/business-office-boss-170645/>
+
+---
+
+Source: Exploring the Bustling Ankara Mall Interior\
+Provider: Talha Uğuz (Pexels)\
+URL: <https://www.pexels.com/video/exploring-the-bustling-ankara-mall-interior-34892172/>
+
+---
+
+Source: Modern clothing store interior with neatly displayed shirts and jackets\
+Provider: jarmoluk (Pixabay)\
+URL: <https://pixabay.com/photos/store-clothes-shopping-mall-906722/>
+
+---
+
+Source: Person in White Crew Neck T Shirt Using a Computer\
+Provider: cottonbro studio (Pexels)\
+URL: <https://www.pexels.com/photo/person-in-white-crew-neck-t-shirt-using-a-computer-5185179/>
+
+---
+
+Source: Minimalist wooden bookshelf with glassware in a bright, neutral interior\
+Provider: amadeco (Pixabay)\
+URL: <https://pixabay.com/photos/library-book-crafts-interior-9852945/>
+
+---
+
+Source: Browsing messages on a smartphone video\
+Provider: Dx21 (Pixabay)\
+URL: <https://pixabay.com/videos/smartphone-mobile-phone-touchscreen-131161/>
+
+---
+
+Source: Hand using a touchscreen smartphone Video\
+Provider: Coverr-Free-Footage (Pixabay)\
+URL: <https://pixabay.com/videos/smartphone-touchscreen-finger-hand-103/>
+
+---
+
+Source: Woman using a smartphone at a cafe terrace Video\
+Provider: Frank_Rietsch (Pixabay)\
+URL: <https://pixabay.com/videos/woman-smartphone-mobile-phone-cafe-260354/>
+
+---
+
+Source: Photographing a miniature race car with a smartphone Video\
+Provider: jemafg (Pixabay)\
+URL: <https://pixabay.com/videos/smartphone-hand-photography-camera-19503/>
+
+---
+
+Source: Working on a laptop Video\
+Provider: jamescheney82 (Pixabay)\
+URL: <https://pixabay.com/videos/laptop-typing-computer-work-92480/>
+
+---
+
+Source: Old family photos on a wooden desk with camera, coffee and tablet\
+Provider: Bellahu123 (Pixabay)\
+URL: <https://pixabay.com/photos/memories-review-photos-photo-4427555/>
+
+---
+
+Source: Curious baby using a laptop at home and exploring technology\
+Provider: LuidmilaKot (Pixabay)\
+URL: <https://pixabay.com/photos/kid-notebook-computer-learns-1520705/>
+
+---
+
+Source: Close-up of sweeping a wooden floor in a rustic room with a handmade rug\
+Provider: cottonbro studio (Pexels)\
+URL: <https://www.pexels.com/video/person-sweeping-the-floor-5591026/>
+
+---
+
+<!-- TODO: Update these placeholder attributions to match the format above. -->
+
+Video by Chandresh Uike: https://www.pexels.com/video/animated-abstract-blue-glowing-line-particles-wave-dark-background-abstract-pattern-futuristic-hi-tech-particles-background-28561463/
+
+
+
+Video by Mike M: https://www.pexels.com/video/red-dust-in-orange-background-8152766/
+
+
+
+Video by Chandresh Uike: https://www.pexels.com/video/animated-abstract-background-of-colorful-waves-water-waves-water-ripples-marble-moving-colourful-waves-background-28551702/
+
+
+
+Video by Pachon in Motion: https://www.pexels.com/video/3d-animation-of-a-futuristic-dynamic-pattern-15439670/
+
+
+
+Video by Engin Akyurt: https://www.pexels.com/video/footage-of-a-blue-and-pink-smoke-background-7077358/
+
+
+
+Video by Engin Akyurt: https://www.pexels.com/video/footage-of-a-blue-and-pink-smoke-background-7077358/
+
+
+
+Video by Colors Motion Graphics: https://www.pexels.com/video/vivid-abstract-neon-light-tunnel-animation-34189004/
+
+
+
+Video by Owais Kiani: https://www.pexels.com/video/lines-moving-on-colorful-background-11933047/
+
+
+
+Video by Engin Akyurt: https://www.pexels.com/video/burning-coals-in-barbecue-28553484/
+
+
+
+Video by Chandresh Uike: https://www.pexels.com/video/futuristic-abstract-digital-flow-background-32399073/
+
+
+
+Video by Chandresh Uike: https://www.pexels.com/video/abstract-bokeh-light-video-background-29077646/
+
+
+
+Video by SHVETS production: https://www.pexels.com/video/pineapples-in-yelow-background-7198812/
+
+
+
+Video by Owais Kiani: https://www.pexels.com/video/motion-of-circles-and-lines-11950054/
+
+
+
+Video by totalgaming2 geamer: https://www.pexels.com/video/vibrant-abstract-purple-wave-motion-art-29040258/
+
+https://millennia.paradoxwikis.com/File:Age_of_Information.png
+
+<a href="https://www.flaticon.com/free-icons/www" title="www icons">Www icons created by Good Ware - Flaticon</a>
+
+<a href="https://www.flaticon.com/free-icons/html" title="html icons">Html icons created by Magnific - Flaticon</a>
+
+Video by <a href="https://pixabay.com/users/billialan9216-24764816/?utm_source=link-attribution&utm_medium=referral&utm_campaign=video&utm_content=101664">billialan9216</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=video&utm_content=101664">Pixabay</a>
+
+Image by <a href="https://pixabay.com/users/pexels-2286921/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=1850804">Pexels</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=1850804">Pixabay</a>
+
+Image by <a href="https://pixabay.com/users/kirill_makes_pics-5203613/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=2261021">kirill_makes_pics</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=2261021">Pixabay</a>
+
+Sound Effect by <a href="https://pixabay.com/users/freesound_community-46691455/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=104518">freesound_community</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=104518">Pixabay</a>
+
+https://www.britannica.com/biography/Tim-Berners-Lee#/media/1/62493/97685
+
+Sound Effect by <a href="https://pixabay.com/users/freesound_community-46691455/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=41836">freesound_community</a> from <a href="https://pixabay.com/sound-effects//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=41836">Pixabay</a>
+
+Sound Effect by <a href="https://pixabay.com/users/matthewvakaliuk73627-48347364/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=290204">Matthew Vakalyuk</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=290204">Pixabay</a>
+
+Sound Effect by <a href="https://pixabay.com/users/dragon-studio-38165424/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=393910">DRAGON-STUDIO</a> from <a href="https://pixabay.com/sound-effects//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=393910">Pixabay</a>
+
+Source: Business presentation in a modern meeting room\
+Provider: Pixabay\
+URL: <https://pixabay.com/photos/image-10134495/>
+
+---
+
+Source: Businessman writing a success plan on a whiteboard with idea concept\
+Provider: Pixabay\
+URL: <https://pixabay.com/photos/business-plan-success-successful-3683769/>
+
+---
+
+Source: Robot businessman technology\
+Provider: Pixabay\
+URL: <https://pixabay.com/photos/robot-businessman-technology-3609533/>
+
+---
+
+Source: Lemon Fruit Squeeze Hand Citrus\
+Provider: Pixabay\
+URL: <https://pixabay.com/photos/lemon-fruit-squeeze-hand-citrus-6346052/>
+
+---
+
+Source: Tossing Papers\
+Provider: Pixabay\
+URL: <https://pixabay.com/images/search/tossing%20papers/>
+
+---
+
+Source: Child Play Game Technology\
+Provider: Pixabay\
+URL: <https://pixabay.com/photos/child-play-game-technology-3264751/>
+
+---
+
+Source: Man standing on sandy plain\
+Provider: Pixabay\
+URL: <https://pixabay.com/photos/man-standing-silent-person-male-2026291/>
+
+---
+
+Source: Wall of vintage audio cassettes\
+Provider: Pixabay\
+URL: <https://pixabay.com/photos/cassettes-music-music-cassettes-2504535/>
+
+---
+
+Source: Raised clenched fist close-up\
+Provider: Pixabay\
+URL: <https://pixabay.com/photos/fist-power-protest-strength-anger-5616129/>
+
+---
+
+Source: Politician with microphone on stage photo\
+Provider: Pixabay\
+URL: <https://www.pixabay.com/photos/politics-gop-point-flag-usa-2679002/>
+
+---
+
+Source: Majestic Tall Ship Sailing on the Open Sea\
+Provider: Pexels\
+URL: <https://www.pexels.com/photo/majestic-tall-ship-sailing-on-the-open-sea-33183533/>
+
+---
