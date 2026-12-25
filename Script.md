@@ -14,7 +14,7 @@
 ## 1 - Intro
 
 (Stumble upon a Reddit post about old Flash games)
-<!-- VIS: reddit_boxhead_2play.png, reddit_boxhead_2play_cropped.png - https://www.reddit.com/r/gaming/comments/8o7a2m/childhood_game_boxhead_2play_friends_and_i_would/?solution=20cd75e40277b7dd20cd75e40277b7dd&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331fc909de2f4fda8746f1300ad0b972768&jsc_orig_r= -->
+<!-- VIS: intro_boxhead_flash_404_recording.mkv, reddit_boxhead_2play.png, reddit_boxhead_2play_cropped.png - https://www.reddit.com/r/gaming/comments/8o7a2m/childhood_game_boxhead_2play_friends_and_i_would/ -->
 
 Oh, what?! I used to play that!
 
@@ -134,6 +134,13 @@ Before the World Wide Web, you could only send virtual boobies to your employer 
 
 According to Tim Berners-Lee, the inventor of the backend developer's arch nemesis&mdash;or, HTML for short&mdash;only **70** World Wide Web servers existed *at all* **in the entire world** in May of 1993.
 <!-- Cite: https://internethistory.org/commercialization/ -->
+<!-- TODO: Get visual -->
+<!-- VIS:
+[According to Tim...] DL-IMG: Tim Berners-Lee
+[The inventor of...] STK-IMG: Someone frustratedly using their computer.
+[or HTML for...] LOGO: HTML
+[only 70 World...] TEXT: 70
+-->
 
 By the end of 1994, that number ballooned to over **10,000** servers.
 <!-- TEXT: 70 -> 10,000 -->
@@ -148,7 +155,7 @@ Imagine walking around a mall to window-shop&mdash;you're not really there to in
 <!-- VIS: walking_around_mall.mp4 - Walking around a mall stock footage -->
 
 And just like window shopping, surfing the web was&mdash;itself&mdash;part of the appeal.
-<!-- VIS: Surfing "interesting" websites -->
+<!-- VIS: surfing_early_and_corporate_websites.mkv - Surfing "interesting" websites -->
 
 People began forming "web rings", as search engines weren't yet ubiquitous.
 <!-- VIS: On a piece of paper, draw rectangle icons in a circle pattern and write "WEB" on top -->
@@ -162,7 +169,7 @@ There were also hosting services like Geocities and Angelfire that allowed users
 None of the websites back then had clean corporate designs.
 Well, it's not like those existed back then, but that's kind of the point!
 Each and every one of them had an identity, even corporate ones!
-<!-- VIS: Visit some corporate websites on the Wayback Machine -->
+<!-- VIS: surfing_early_and_corporate_websites.mkv - Visit some corporate websites on the Wayback Machine -->
 
 As the technology evolved, along with more people learning to use them, the websites **themselves** evolved.
 <!-- VIS:
@@ -171,7 +178,7 @@ As the technology evolved, along with more people learning to use them, the webs
 -->
 
 Some stopped being view-only and became a little more interactible, adding stuff like online purchases and sign-up forms.
-<!-- VIS: https://www.pakin.org/complaint?full=yes -->
+<!-- VIS: complaint_generator.png, complaint_generator_cropped.png - https://www.pakin.org/complaint?full=yes -->
 
 Some even launched online retail stores.
 Sound familiar?
@@ -258,7 +265,7 @@ these all ultimately chalked up to the same culprit: Human Oversight.
 No one was really at fault~!
 
 Going back to the mall analogy, it's not like you expect there to be photos of every store every few weeks to see how it evolves&mdash;it's just not reasonable!
-<!-- VIS: The same picture shown 3 times, with "week 1", "week 2", "week 3" labels written on them. -->
+<!-- VIS: mall_storefront.jpg - The same picture shown 3 times, with "week 1", "week 2", "week 3" labels written on them. -->
 
 But unlike malls, **this** was a new frontier!
 
@@ -274,17 +281,24 @@ Once we **did** realize its potential, corporations were *quick* to join the uns
 
 Remember the dot-com bubble?
 I don't; I wasn't alive yet.
-<!-- VIS -->
+<!-- *VIS:
+- [Remember the dot-com...] DL-IMG: 01_dl-img_dotcom_bubble_chart.jpg | NASDAQ Composite index chart showing the 1995-2002 dot-com bubble spike and crash
+- [I don't; I wasn't...] TEXT: ¯\_(ツ)_/¯
+-->
 
 Among the biggest dot-coms at the time was Geocities which had a freemium model.
 <!-- VIS: geocities.png - Geocities logo -->
 
 Sites was made with a free account were inundated with ads.
 Geocities was actually ahead of its time with this one, as it accurately represented the modern internet.
-<!-- VIS: Geocities site littered with ads -->
+<!-- VIS: geocities_user_site_ads.png, geocities_user_site_ads_cropped.png - Geocities site littered with ads -->
 <!-- TEXT: /s -->
 
 As it turns out, those ads and subscriptions weren't even **close** to covering the expenses of running the servers!
+<!-- *VIS:
+- [those ads and...] ICON: 02_icon_burning_money.png | Burning cash / financial loss icon
+- [expenses of running...] STK-IMG: 03_stk-img_server_room.jpg | Rows of server racks in a data center
+-->
 
 They were only still afloat because of corporate sponsorships!
 <!-- VIS: corporate_making_deal.mp4 - Stock footage of corporate people making deals -->
@@ -297,11 +311,17 @@ Yet, in 1999, Yahoo bought Geocities for 3.6 **billion** dollars in stocks.
 Wait, they're not even profitable!
 Why would anyone want to buy it?
 Surely, they checked before making an offer, right?
+<!-- *VIS: MEME: 04_meme_confused_nick_young.jpg | Confused Nick Young ("???") reaction meme -->
 
 <!-- VO: Rus -->
 
 Yeah, so... Geocities never really wanted to become profitable...? Sort of.
 They knew they had something corporations *really wanted*, so they just waited for a big enough offer, then sold out.
+<!-- *VIS:
+- [Geocities never really...] LOGO: geocities.png | GeoCities logo with a shrug kaomoji ¯\_(ツ)_/¯
+- [waited for a big enough offer, then sold out] LOGO: 05_logo_yahoo.png | Yahoo! (1999) logo
+- [waited for a big enough offer, then sold out] STK-IMG: 06_stk-img_money_bag.jpg | Sack of money / briefcase full of cash handed over
+-->
 
 That *something* was the *sheer volume* of users they had.
 Which, to an acquiring company, is basically synonymous to humans whose wallets shall be harvested.
@@ -315,20 +335,32 @@ You must be new here!
 -->
 
 By law, a publicly-traded company is required to answer to its shareholders.
+<!-- *VIS: SCR-IMG: 07_scr-img_sarbanes_oxley_act.jpg | https://www.dol.gov/agencies/oalj/PUBLIC/WHISTLEBLOWER/REFERENCES/STATUTES/SARBANES_OXLEY_ACT_OF_2002 | crop: document title and opening statutory header -->
 <!-- TEXT: Not legal advice. I'm not a lawyer; I'm not even entirely sure if it's correct enough. -->
 <!-- Cite: https://www.dol.gov/agencies/oalj/PUBLIC/WHISTLEBLOWER/REFERENCES/STATUTES/SARBANES_OXLEY_ACT_OF_2002 -->
 
 **If** the shareholders don't believe the company is acting in *their* best interest&mdash;
 say, for example, that the CEO decided to lose money now to invest on long-term results&mdash;
 the shareholders could demand for the CEO to be replaced, because the line **must** go up.
-<!-- VIS -->
+<!-- *VIS:
+- [If the shareholders...] STK-IMG: 08_stk-img_angry_boardroom.jpg | Shareholders / executives in a boardroom looking displeased
+- [say, for example, that the CEO...] STK-IMG: 09_stk-img_ceo_presenting.jpg | CEO in a suit pointing at a whiteboard or presentation
+- [demand for the CEO to be replaced...] EDIT: Boot / kick the CEO image off-screen
+- [because the line must go up] MEME: 10_meme_stonks.jpg | Stonks meme ("line must go up")
+-->
 
 They're essentially **forced** to be soulless and driven *primarily* by profit.
 Thanks, Wall Street.
-<!-- VIS -->
+<!-- *VIS:
+- [forced to be soulless...] STK-IMG: 11_stk-img_corporate_robot_suit.jpg | Faceless businessman in a suit holding money
+- [Thanks, Wall Street.] DL-IMG: 12_dl-img_wall_street_sign.jpg | Wall Street street sign outside the New York Stock Exchange
+-->
 
 And since Yahoo is one such company, you **bet** their investment meant squeezing every penny out of Geocities.
-<!-- VIS -->
+<!-- *VIS:
+- [And since Yahoo...] LOGO: 05_logo_yahoo.png | Yahoo! logo
+- [squeezing every penny...] STK-IMG: 13_stk-img_squeezing_lemon.jpg | Hand squeezing a lemon (overlay geocities.png on the lemon, coins/pennies dropping out)
+-->
 
 Users, felt that they've been tricked, that they've been backstabbed, and that they've been&mdash;quite possibly&mdash;bamboozled.
 So they left-.
@@ -341,23 +373,29 @@ Which meant that any webpages left unarchived... were gone for good.
 ### 3.1 - Hotlinks & Embeds
 
 Angelfire, its competitor at the time, may have still been alive less than a year ago, but even then, it was nothing more than a husk of its former self.
-<!-- VIS: https://www.webdesignmuseum.org/gallery/angelfire-in-2026 -->
+<!-- VIS: angelfire_2026_webdesignmuseum.png, angelfire_2026_webdesignmuseum_cropped.png - https://www.webdesignmuseum.org/gallery/angelfire-in-2026 -->
 <!-- VIS: angelfire_1999_cropped.png, angelfire_1999.png - https://web.archive.org/web/19990208011339/http://www.angelfire.com/ -->
 
 Even if *they* didn't pull a Thanos on user webpages, they still expire inactive accounts~, along with the content associated with them.
-<!-- VIS -->
+<!-- *VIS:
+- [pull a Thanos...] MEME: 14_meme_thanos_snap.gif | Thanos snapping his fingers GIF
+- [expire inactive accounts...] ICON: 15_icon_expired_account.png | User profile icon with a clock / delete cross symbol, fading into dust
+-->
 
 And even for **active** accounts on **active** platforms, the content themselves aren't safe either.
-<!-- VIS -->
+<!-- *VIS: ICON: 16_icon_broken_image.png | Classic broken image / missing file placeholder icon -->
 
 Media sites like Photobucket and Webshots ran on similar business models: burn money now, profit later&ndash; maybe-.
-<!-- VIS -->
+<!-- *VIS:
+- [Media sites like Photobucket and Webshots...] LOGO: 17_logo_photobucket.png, 18_logo_webshots.png | Photobucket and Webshots logos
+- [burn money now, profit later– maybe-] TEXT: "Burn money now -> ??? -> Profit?"
+-->
 
 Most of them eventually either died or pulled some level 1 Mafia moves. <!-- tried to coerce users into paying -->
 <!-- VIS: mafia_city_lvl1_lvl100.jpg - Lvl 1, Lvl 100 Mafia meme -->
 
 So now, you'll see forum threads from 13 years ago with dead links.
-<!-- VIS: https://linustechtips.com/topic/312-count-to-1000-with-pictures/ -->
+<!-- *VIS: SCR-IMG: 19_scr-img_ltt_dead_image_links.jpg | https://linustechtips.com/topic/312-count-to-1000-with-pictures/ | crop: old forum posts showing broken Photobucket/hotlinked image embeds -->
 
 ### 3.2 - Modern-day Acquisition
 
@@ -365,10 +403,14 @@ If you think this kind of thing is a relic of the decades past, you'd be dead wr
 <!-- VIS: ヽ(°〇°)ﾉ -->
 
 In 2018, Future PLC bought Purch, which owned many assets, including a well-trusted publication and tech forum called Anandtech.
-<!-- VIS, Cite: https://www.mediapost.com/publications/article/324817/future-plc-acquires-purchs-b2c-brands-b2b-divisi.html -->
+<!-- *VIS:
+- [In 2018, Future PLC bought Purch...] future_acquires_purch_press_release.png, future_acquires_purch_press_release_cropped.png, SCR-IMG: 20_scr-img_mediapost_future_purch.jpg | https://www.mediapost.com/publications/article/324817/future-plc-acquires-purchs-b2c-brands-b2b-divisi.html | crop: headline
+- [well-trusted publication and tech forum called Anandtech] LOGO: 21_logo_anandtech.png | AnandTech logo
+-->
 <!-- Cite: future_acquires_purch_press_release.png, future_acquires_purch_press_release_cropped.png - https://futureplc.com/news/future-to-gain-us-market-leadership-with-proposed-acquisition-of-purchs-consumer-division/ -->
 
 Then, they found out that, written media is not nearly as profitable as it once was, so they began cutting stuff.
+<!-- *VIS: SCR-IMG: 22_scr-img_arstechnica_anandtech_closes.jpg | https://arstechnica.com/gadgets/2024/08/anandtech-mainstay-of-computer-hardware-reviews-closes-after-27-years/ | crop: headline announcing AnandTech closing after 27 years -->
 <!-- Cite: https://arstechnica.com/gadgets/2024/08/anandtech-mainstay-of-computer-hardware-reviews-closes-after-27-years/ -->
 
 They promised to keep the Anandtech archive indefinitely.
@@ -381,7 +423,7 @@ Too bad, that's not what we promised~!
 <!-- VIS: ¯\_(ツ)_/¯ -->
 
 Now, there's more to this exact story, but none of it really matters for our topic here.
-<!-- VIS -->
+<!-- *VIS: STK-IMG: 23_stk-img_tossing_papers.jpg | Person tossing a stack of papers aside -->
 
 Twenty-seven years of high-quality articles about technology, was just gone!
 <!-- TEXT: 27 years -->
@@ -393,7 +435,10 @@ But what if nobody thought to archive it?
 It's just gone?
 Yeah!
 It's just gone.
-<!-- VIS -->
+<!-- *VIS:
+- [But what if nobody...] TEXT: "What if nobody archived it?"
+- [It's just gone? / Yeah! It's just gone.] MEME: 24_meme_confused_travolta.gif | Confused John Travolta looking around an empty room GIF
+-->
 
 ---
 
@@ -407,6 +452,11 @@ Unsustainable Capitalism.
 *Twenty-seven years* of high-quality articles.
 
 Gone overnight. Just like that.
+<!-- *VIS:
+- [Millions of users'...] geocities_user_site_ads_cropped.png | Show GeoCities user webpage
+- [Twenty-seven years...] anandtech_archive_lostweb_cropped.png | Show AnandTech articles alongside it
+- [Gone overnight. Just like that.] EDIT: Cut both to black / CRT turn-off effect
+-->
 
 ## 4 - Forum Wars
 
@@ -436,14 +486,15 @@ But not only that; they rebuilt the entire thing from scratch with the launch of
 <!-- VIS: digg_homepage_2007_cropped.png, digg_homepage_2007.png, digg_homepage_2010_v4_cropped.png, digg_homepage_2010_v4.png - Digg homepage in 2007 vs in 2010 -->
 
 This overhaul, and the many changes that preceded it, made it abundantly clear for its users that they were *not* the priority anymore.
-<!-- VIS: why_i_gave_up_on_digg_cnet_cropped.png, why_i_gave_up_on_digg_cnet.png - https://www.cnet.com/culture/why-i-gave-up-on-digg/#:~:text=The%20latest%20redesign%20put%20the%20power%20of%20submission%20largely%20in%20the%20hands%20of%20publishers%2E -->
+<!-- VIS: why_i_gave_up_on_digg_cnet_cropped.png, why_i_gave_up_on_digg_cnet.png - https://www.cnet.com/culture/why-i-gave-up-on-digg/ -->
 
 They went and prioritized commercial entities over individuals!
 It seemed like they wanted the place to become a hotspot for online articles,
 and therefore drive advertising and investment into their platform.
-<!-- VIS:
+<!-- *VIS:
 - [They went and...] ヽ(°〇°)ﾉ
-- [It seemed like...] (idk)
+- [It seemed like...] ICON: 01_icon_news_article.png | Online news article / publisher icons flooding the screen
+- [and therefore drive advertising...] ICON: 02_icon_megaphone_ad.png, 03_icon_money_bag.png | Advertising megaphone and investment money bag icons
 -->
 
 A huge chunk of their users were outraged over this.
@@ -463,6 +514,11 @@ The platform tried to roll back many of the changes, but by then, it was already
 <!-- VIS/Cite: digg_redesign_fixes_cnet.png, digg_redesign_fixes_cnet_cropped.png - https://www.cnet.com/culture/changes-and-fixes-coming-to-diggs-redesign/ -->
 
 Digg went from 164 million valuation and plummeted to *just* 500 thousand... or about 20 Honda Civics.
+<!-- *VIS:
+- [Digg went from 164 million...] TEXT: "$164,000,000 -> $500,000"
+- [plummeted to just 500 thousand...] SCR-IMG: 04_scr-img_forbes_digg_500k.jpg | https://www.forbes.com/sites/jeffbercovici/2012/07/12/digg-once-worth-164-million-sold-to-betaworks-for-500k/ | crop: headline showing $164M to $500K sale
+- [or about 20 Honda Civics] DL-IMG: 05_dl-img_honda_civic.png | Photo of a Honda Civic duplicated 20 times in a grid
+-->
 <!-- Cite: https://www.forbes.com/sites/jeffbercovici/2012/07/12/digg-once-worth-164-million-sold-to-betaworks-for-500k/ -->
 <!-- Cite: https://automobiles.honda.com/civic-sedan -->
 
@@ -470,9 +526,11 @@ It was since bought by BuySellAds,
 very... confidence inspring,
 and bought again, this time, by Kevin Rose himself and Reddit co-founder, Alexis Ohanian.
 *Actually* confidence inspiring.
-<!-- VIS/Cite:
-- [It was since...] https://www.fastcompany.com/40564131/digg-was-just-bought-by-an-ad-tech-company-called-buysellads
+<!-- *VIS:
+- [It was since...] SCR-IMG: 06_scr-img_fastcompany_digg_buysellads.jpg | https://www.fastcompany.com/40564131/digg-was-just-bought-by-an-ad-tech-company-called-buysellads | crop: headline
+- [very... confidence inspiring] TEXT: (≖_≖)
 - [and bought again...] rose_ohanian_acquire_digg_techcrunch.png, rose_ohanian_acquire_digg_techcrunch_cropped.png - https://techcrunch.com/2025/03/05/kevin-rose-and-alexis-ohanian-acquire-digg/
+- [Actually confidence inspiring] TEXT: ദ്ദി( • ᴗ < )
 -->
 
 That said, old threads remain inaccessible at this time.
@@ -488,7 +546,7 @@ Ever notice how more and more websites lock their content behind sign-ups or pay
 <!-- VIS: rtings_alienware_aw3226q_paywall.png, rtings_alienware_aw3226q_paywall_cropped.png, rtings_alienware_aw3226q.png, rtings_alienware_aw3226q_cropped.png - https://www.rtings.com/monitor/reviews/dell/alienware-aw3226q (click on any blurred thing) -->
 
 It seems the internet is not only forgetting, but the parts it does remember are becoming increasingly segmented!
-<!-- VIS: https://discussingdisability.wordpress.com/wp-content/uploads/2013/05/walledgardens1.jpg?w=390 -->
+<!-- VIS: walledgardens1.jpg - https://discussingdisability.wordpress.com/wp-content/uploads/2013/05/walledgardens1.jpg -->
 
 We'll talk about that another time, so get subscribed.
 <!-- VIS: Subscribe button -->
@@ -505,6 +563,10 @@ It actually wasn't until the third quarter of 2024 until the platform reported i
 <!-- VIS/Cite: reddit_q3_2024_results.png, reddit_q3_2024_results_cropped.png - https://investor.redditinc.com/news-events/news-releases/news-details/2024/Reddit-Announces-Third-Quarter-2024-Results/ -->
 
 This was in large part thanks to strong growth in advertising and AI data licensing deals.
+<!-- *VIS:
+- [strong growth in advertising] ICON: 07_icon_advertising_growth.png | Advertising megaphone / rising revenue chart icon
+- [and AI data licensing deals] SCR-IMG: 08_scr-img_techcrunch_reddit_ai_deal.jpg | https://techcrunch.com/2024/02/23/reddit-downplays-risks-of-developer-backlash-decentralized-social-media-in-its-ipo-filing/ | crop: headline on Reddit AI data licensing deals
+-->
 
 What people were mad about was the changes to API access.
 From hereon out, every 1000 API calls would cost 24 cents, up from 0 cents.
@@ -534,6 +596,10 @@ Other apps like Sync, Reddplant, and Reddit is Fun have since also shut down, ci
 
 Despite the backlash, Reddit CEO Steve Huffman stood his ground,
 and confirmed there are no plans to revise the changes.
+<!-- *VIS:
+- [Reddit CEO Steve Huffman...] DL-IMG: 09_dl-img_steve_huffman.jpg | Photo of Reddit CEO Steve Huffman
+- [confirmed there are no plans...] TEXT: "No."
+-->
 
 On June 12, 2023, nearly 7000 subreddits were privated, severely affecting Reddit's usability for the next 48 hours.
 <!-- VIS: reddit_blackout_statistics.jpg - https://preview.redd.it/the-statistics-of-how-much-content-on-reddit-goes-dark-v0-7dujuedgti5b1.jpg?width=1080&crop=smart&auto=webp&s=2749d5ef714da0618486fff8627f1bcb0e15d520 -->
@@ -557,7 +623,7 @@ others switched to 18-plus-only so Reddit can't put ads, which Reddit obviously 
 -->
 
 Skipping a **ton** of details, we're here now today.
-<!-- VIS -->
+<!-- *VIS: STK-VID: 10_stk-vid_calendar_flipping.mp4 | Fast-forwarding through calendar pages / timeline to the present -->
 
 Reddit is still alive, but just about every other thread has deleted or poisoned content!
 <!-- VIS: reddit_boycott_example_2.png -->
@@ -568,7 +634,7 @@ Leaving us in a situation exactly like this.
 Many communities have since moved to Discord, a platform that's *inherently* not designed to be publicly searchable, **even** with their recent changes.
 <!-- VIS:
 - discord.png - Discord logo
-- [even with their...] https://discord.com/blog/making-content-from-discoverable-servers-easier-to-discover
+- [even with their...] discord_discoverable_servers_blog.png, discord_discoverable_servers_blog_cropped.png - https://discord.com/blog/making-content-from-discoverable-servers-easier-to-discover
 -->
 
 ---
@@ -606,14 +672,19 @@ Can we have some good news?
 <!-- VIS: \(”˚☐˚)/ -->
 
 Let's have some good news.
+<!-- *VIS: TEXT: ٩(ˊᗜˋ*)و -->
 
 ## 5 - Media Formats
 
 ### 5.1 - Flash Games
 
-<!-- VIS: Playing Boxhead 2Play with someone (flash game) https://www.y8.com/games/box_head_2play -->
+<!-- *VIS: SCR-VID: 01_scr-vid_boxhead_2play_gameplay.mkv | https://www.y8.com/games/box_head_2play | Playing Boxhead 2Play co-op gameplay -->
 
 This game is one of many I used to play since I was 18, the age I submitted when I was 7.
+<!-- *VIS:
+- [since I was 18...] SCR-IMG: 02_scr-img_age_verification_18.jpg | Classic website age-gate dropdown with year set to 1900 / "I am 18 or older"
+- [the age I submitted when I was 7] STK-IMG: 03_stk-img_seven_year_old_at_pc.jpg | Smug young kid sitting at a desktop computer
+-->
 
 It ran on Adobe Flash, which many of you would know, is gone-.
 <!-- VIS: kid_fading_away_meme.gif, macromedia_flash.png, flash_player.png - Black kid fading away meme; Adobe Flash logo overlaid on his face, also fades out -->
@@ -621,7 +692,7 @@ It ran on Adobe Flash, which many of you would know, is gone-.
 This meant I suddenly couldn't play Boxhead on the school computer!
 This was a huge problem.
 What do you expect me to do, pay attention in class?!
-<!-- VIS: Stock photo of a kid on a school computer; boxhead 2play gameplay edited in on the screen -->
+<!-- VIS: kid_on_school_computer.jpg - Stock photo of a kid on a school computer; boxhead 2play gameplay edited in on the screen -->
 
 To be fair, there were valid reasons behind this move.
 HTML5 and JavaScript were getting capable enough that you could make *far* more complex games without having to pay for a several-hundred-dollar license for Adobe Flash...
@@ -634,17 +705,26 @@ Of course, many just obtained it through... *alternative means*.
 <!-- VIS: tricorn_hat.png, pirate_hook.png - PNGs of a tricorn hat and a hand hook -->
 
 There were also *massive* security issues, and it performed so poorly that Steve Jobs himself published an article explaining why Apple doesn't allow Flash on their devices.
+<!-- *VIS:
+- [There were also massive security issues] ICON: 04_icon_security_warning.png | Security alert / unlocked padlock warning icon
+- [and it performed so poorly] ICON: 05_icon_loading_spinner.png | Lagging buffering wheel / high CPU usage icon
+- [Steve Jobs himself published an article...] DL-IMG: 06_dl-img_steve_jobs.jpg | Photo of Steve Jobs, followed by steve_jobs_letter_flash_abcnews.png, steve_jobs_letter_flash_abcnews_cropped.png
+-->
 <!-- Cite: steve_jobs_letter_flash_abcnews.png, steve_jobs_letter_flash_abcnews_cropped.png - https://abcnews.com/Technology/apples-steve-jobs-posts-public-letter-adobe-flash/story?id=10508997 -->
 
 So, in late 2020, Adobe stopped supporting Flash entirely, and browsers did the same soon after, leaving us with *millions* of *unplayable* Flash games.
-<!-- VIS: adobe_flash_eol.png, adobe_flash_eol_cropped.png, adobe_flash_broken.png - https://www.adobe.com/products/flashplayer/end-of-life-alternative.html#:~:text=Adobe%20Flash%20Player%20EOL%20General%20Information -->
+<!-- VIS: adobe_flash_eol.png, adobe_flash_eol_cropped.png, adobe_flash_broken.png - https://www.adobe.com/products/flashplayer/end-of-life-alternative.html -->
 
 People were *not* thrilled about this.
 <!-- VIS: adobe_animate_discontinued_reddit.png, adobe_animate_discontinued_reddit_cropped.png - https://www.reddit.com/r/webdev/comments/1qu7yqc/adobe_animate_formerly_flash_will_be_discontinued/ -->
 
 Online denizens won't let that be, of course.
 Some clickity clackity later, Flash emulators were born, and we're able to play our childhood games once more.
-<!-- See: Ruffle and Flashpoint -->
+<!-- *VIS:
+- [Some clickity clackity later] STK-VID: 07_stk-vid_fast_typing_code.mp4 | Hands furiously typing code on a keyboard
+- [Flash emulators were born...] LOGO: 08_logo_ruffle.png, 09_logo_flashpoint.png | Ruffle and Flashpoint Archive logos
+- [play our childhood games once more] SCR-IMG: 10_scr-img_ruffle_homepage.jpg | https://ruffle.rs/ | crop: hero section explaining Flash Player emulator
+-->
 
 <!-- CLIP: Continue clip snippet(s) of us playing Boxhead 2Play for 5 more seconds -->
 
@@ -658,7 +738,7 @@ Fair enough to them; it's not like the games themselves are gone, but if there's
 
 Not that many people outside the small country of *Canada*, have heard of Reboot&mdash;
 <!-- Purposely mispronounce Canada as /ca-nay-dah/ -->
-<!-- VIS: r_place_canada_maple_leaf.png - Reddit failing to draw a maple leaf in r/place -->
+<!-- VIS: r_place_canada_maple_leaf.gif - Reddit failing to draw a maple leaf in r/place -->
 <!-- VIS: reboot_1994_logo.png - Choose a logo here https://www.google.com/search?q=reboot+1994&sclient=img&udm=2 -->
 a show that pioneered long-format computer animations, in a time when those are limited to short music videos and commercials.
 <!-- VIS:
@@ -673,7 +753,7 @@ Having understood the importance of it, a documentary named ReBoot ReWind was la
 They *probably* didn't expect that this whole thing would become a larger undertaking, however,<!-- next VIS starts after this line -->
 when they found out that the original master tapes were still with Mainframe Studios,
 who&mdash;might I add&mdash;granted them access with *zero* licensing cost.
-<!-- VIS: mainframe_studios.png, d1_tapes.jpg - Stock image of a guy. Overlay the face with Mainframe's logo. Place the D-1 tapes on stock image shelves (it doesnt have to look natural at all) -->
+<!-- *VIS: mainframe_studios.png, d1_tapes.jpg, stock_shelf.jpg, STK-IMG: 11_stk-img_standing_guy.jpg - Stock image of a guy. Overlay the face with Mainframe's logo. Place the D-1 tapes on stock image shelves (it doesnt have to look natural at all) -->
 
 This meant they won't have to rely on low quality copies that they did still have.
 <!-- VIS: reboot_clip_3_low_quality.mkv - A 4-second screen recording of this video https://www.youtube.com/watch?v=fuEJWmxWkKw -->
@@ -686,17 +766,17 @@ If they want that original captured, they're gonna have to move fast?, and they'
 
 Mainframe recommended that they get the same Bosch machines that the tapes were written with, to maximize their success,
 and because those machines are, themselves, decaying&mdash;not to mention, are niche, heavy, and are as large as an oven&mdash;you'd be hard-pressed to find one for cheap!
-<!-- VIS:
-- [Mainframe recommended...] mainframe_studios.png, bosch_bts_dcr300.jpg, bosch_bts_dcr500.jpg, sony_d1_vtr.jpg - The same guy stock image + logo from earlier, with text "Use these". Beside him are Bosch BTS DCR-300 and DCR-500.
+<!-- *VIS:
+- [Mainframe recommended...] mainframe_studios.png, 11_stk-img_standing_guy.jpg, bosch_bts_dcr300.jpg, bosch_bts_dcr500.jpg, sony_d1_vtr.jpg - The same guy stock image + logo from earlier, with text "Use these". Beside him are Bosch BTS DCR-300 and DCR-500.
 - [Decaying--not to mention...] smoke_green_screen.mp4 - The machines are smoking.
-- [You'd be hard-pressed...] Anything to signify that it's expensive
+- [You'd be hard-pressed...] ICON: 12_icon_expensive_price_tag.png | Comically large $$$ price tag icon slapped onto the Bosch machines
 -->
 <!-- SFX: Play Minecraft anvil sound on [heavy] -->
 
 But they bought 3 of them anyway from some guy in Germany, and shipped them *all the way* to Canada.
 Cus what're they gonna do, *not* get the originals?
 <!-- VIS: bosch_bts_dcr300.jpg, bosch_bts_dcr500.jpg, global_map.png - Bosch BTS DCR-300 & DCR-500 in Germany, flown to Vancouver, Canada. -->
-<!-- Linked video: LTT ReBoot ReWind video -->
+<!-- *VIS: YT: 13_yt_ltt_reboot_d1_machines.mkv | https://www.youtube.com/watch?v=GlkJFOw-99U | Bosch D-1 machines arriving from Germany -->
 
 Surprise-surprise, it didn't work.
 They got help from a vertically-challenged Canadian in sourcing parts and manuals, then got a specialist to repair and operate the machines.
@@ -707,7 +787,7 @@ They got help from a vertically-challenged Canadian in sourcing parts and manual
 -->
 
 That's to say, **it wasn't cheap**!
-<!-- VIS: Empty wallet meme or smth -->
+<!-- VIS: empty_wallet_meme.jpg - Empty wallet meme or smth -->
 
 This whole endeavor, was **only** possible thanks to the contributions from Telus Storyhive, their GoFundMe, logistical help from Linus Media Group, and expressed permission from Mainframe Studios.
 <!-- VIS (logos):
@@ -728,6 +808,7 @@ Dead formats.
 <!-- Add "Dead Formats" to the list -->
 
 The very containers we trust to keep our past?, are leaving them, *stuck* in the past.
+<!-- *VIS: STK-IMG: 14_stk-img_dusty_tape_archive.jpg | Dusty magnetic tapes and old storage media sitting on dark archive shelves -->
 
 ## 6 - Apple
 
@@ -735,7 +816,7 @@ The very containers we trust to keep our past?, are leaving them, *stuck* in the
 
 <!-- MUSIC: PROJECT ACES - Yinshi Valley -->
 
-<!-- CAM: iPhone Stock Footage -->
+<!-- VIS: iphone_stock_1.mp4, iphone_stock_2.mp4, iphone_stock_3.mp4, iphone_stock_4.mp4 - iPhone Stock Footage -->
 
 You can't deny Apple's dominance in consumer tech.
 
@@ -762,6 +843,7 @@ And then they also made wireless earphones the norm.
 -->
 
 Because as Apple does, so does the rest of the industry.
+<!-- *VIS: LOGO: apple.png, 01_logo_samsung.png, google.png | Apple logo in front, followed by Samsung and Google logos copying/following in a line -->
 
 ---
 
@@ -774,10 +856,16 @@ One such attempt was the *Unofficial* Apple Archive.
 
 It was a **trove** of Apple ads, keynotes, and TV commercials, across many decades,
 which of course includes all the great things they did, and the not-so-good.
+<!-- *VIS:
+- [trove of Apple ads, keynotes, and TV commercials...] DL-IMG: 02_dl-img_apple_1984_commercial.jpg, 03_dl-img_steve_jobs_iphone_keynote_2007.jpg | Stills from Apple's iconic 1984 commercial and 2007 iPhone keynote
+- [and the not-so-good] SCR-IMG: 04_scr-img_apple_antennagate_wikipedia.jpg | https://en.wikipedia.org/wiki/IPhone_4#Antenna | crop: Antennagate section ("You're holding it wrong")
+-->
 
 It's gone-.
+<!-- *VIS: EDIT: Cut unofficial_apple_archive.png abruptly to black with TEXT: "Gone." -->
 
 If I know **one** thing about Apple, it's that they have a *tight-grip* control over everything they make.
+<!-- *VIS: STK-IMG: 05_stk-img_iron_fist_grip.jpg | Clenched fist / tight grip (with apple.png overlaid) -->
 
 They don't want some passionate fan to show their history; they'll show *everything*!
 They only want people to see the *good* things-!
@@ -794,7 +882,7 @@ Ever heard of the Streissand Effect?
 <!-- VIS/Cite: streisand_effect_britannica.png, streisand_effect_britannica_cropped.png - https://www.britannica.com/topic/Streisand-effect -->
 
 It's far easier to just DMCA the sites that host their content!
-<!-- VIS: https://www.iphoneincanada.ca/2020/01/27/apple-archive/ -->
+<!-- *VIS: SCR-IMG: 06_scr-img_apple_archive_dmca_9to5mac.jpg | https://9to5mac.com/2020/01/27/the-unofficial-apple-archive/ | crop: headline reporting Apple's DMCA takedown of Unofficial Apple Archive -->
 
 ---
 
@@ -848,6 +936,7 @@ They're exercising their right to control their platforms as they see fit!
 <!-- VIS: apple.png - Apple logo -->
 
 It's not like they promised that they'll keep it around&ndash; as far as I know.
+<!-- *VIS: SCR-IMG: 07_scr-img_apple_terms_of_service.jpg | https://www.apple.com/legal/internet-services/terms/site.html | crop: clause stating Apple reserves the right to modify or discontinue site features without notice -->
 
 But just because it's legal, doesn't mean we have to like it.
 <!-- VIS: (¬_¬) -->
@@ -856,6 +945,7 @@ Legal action.
 <!-- List item: Legal action -->
 
 Apple ain't the only one to do it, but dammit, they sure aren't nice about it.
+<!-- *VIS: LOGO: apple.png, nintendo.png, 08_logo_disney.png | Apple logo alongside Nintendo and Disney logos -->
 
 ## 7 - Why worry?
 
@@ -868,28 +958,33 @@ Well, let me flip that on its head!
 
 With the amount of problems we have to deal with every day,
 won't it be nice to be able to get on your computer and experience things how they once were?
-<!-- VIS: Stock video of someone calmly using their computer -->
+<!-- VIS: calmly_using_computer.mp4 - Stock video of someone calmly using their computer -->
 
 As much as people like to dismiss it, the things that give us nostalgia let us relive our past,
 when things felt... simpler.
 <!-- VIS:
-- [As much as...] A popular ad from the 2000s
+- [As much as...] popular_2000s_ad.jpg - A popular ad from the 2000s
 - [when things felt...] classic_facebook_login_cropped.png, classic_facebook_login.png - A screenshot of the classic Facebook login screen
 -->
 
 You like to preserve family photos, don't you?
 It's more or less the same thing(~).
-<!-- VIS: Stock image of a family photo -->
+<!-- VIS: family_photo.jpg - Stock image of a family photo -->
 
 I, personally, didn't have that fast of a computer when I was a toddler,
 so all I had were Flash games and whatever malware my sister copied over from the Internet Cafe.
 <!-- VIS:
-- [I, personally, didn't...] Toddler using a computer
+- [I, personally, didn't...] toddler_using_computer.jpg - Toddler using a computer
 - [So all I had...] malware_screenshot_1.png, malware_screenshot_1_cropped.png, malware_screenshot_2.png, malware_screenshot_3.png - Various screenshots of malware
 -->
 
 A decade or so later, if I wanted to play those games again, and had those emulators not existed,
 those experiences would just be long gone, like someone whose voice you don't even remember anymore.
+<!-- *VIS:
+- [if I wanted to play those games again...] adobe_flash_broken.png | Show broken Flash plugin screen
+- [had those emulators not existed] 08_logo_ruffle.png, 09_logo_flashpoint.png | Fade out Ruffle and Flashpoint logos
+- [like someone whose voice you don't even remember anymore] STK-VID: 01_stk-vid_fading_old_photograph.mp4 | Nostalgic slow-motion shot of dust motes or a blurred silhouette walking away
+-->
 
 Even putting personal attachment aside, someone's old Macbook could still function as a home server.
 But with the forum shut down, that one helpful thread&mdash;as rare as it was&mdash;would've kept the laptop away from the landfill.
@@ -904,7 +999,7 @@ Then, going back to the intro, these guys would not have faced consequences had 
 
 And let's not forget that companies and governments alike **constantly** try to(,) sweep things under the rug(,) whenever it's convenient!
 <!-- VIS:
-- Stock video of sweeping things under the rug.
+- sweeping_under_rug.mp4 - Stock video of sweeping things under the rug.
 -->
 
 Then again, keeping years of seemingly mundane info from the grand majority of users is indeed a tad silly, don't you think?
@@ -928,7 +1023,7 @@ Most are clearly slop nobody wants, some are divisive, and some get a pass cus i
 And if you think about it more, humans generate a lot of slop themselves.
 <!-- VIS:
 - [Most are clearly...] shrimp_jesus_ai_slop.jpg - https://en.wikipedia.org/wiki/AI_slop#/media/File:Shrimp_Jesus_example.jpg\
-- [some are divisive] divisive_ai_tiktok.png, divisive_ai_tiktok_cropped.png - https://www.tiktok.com/@martins.ai.tales/video/7677882228508036374
+- [some are divisive] divisive_ai_tiktok.mkv, divisive_ai_tiktok.png, divisive_ai_tiktok_cropped.png - https://www.tiktok.com/@martins.ai.tales/video/7677882228508036374
 - [and some get...] tung_tung_tung_sahur.png - https://en.wikipedia.org/wiki/File:Full_image_of_Tung_Tung_Tung_Sahur.png
 -->
 
@@ -974,6 +1069,10 @@ These NAS boxes are ready to go, and they're getting cheaper.
 <!-- TEXT: I don't care which one you get; I'm not paid to say this lmao. -->
 
 If you've got some spare cash, why not donate to archive groups and open-source projects?
+<!-- *VIS:
+- [donate to archive groups...] SCR-IMG: 01_scr-img_internet_archive_donate.jpg | https://archive.org/donate | crop: Internet Archive donation banner
+- [and open-source projects] LOGO: internet_archive.png, 08_logo_ruffle.png, 02_logo_opensource_initiative.png | Internet Archive, Ruffle, and Open Source Initiative logos
+-->
 
 Got nothing to spare?
 You can still keep the giants in check(!), because alternatives often exist, and you might even like it better.
