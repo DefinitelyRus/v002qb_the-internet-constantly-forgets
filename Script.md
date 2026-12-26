@@ -296,7 +296,7 @@ Geocities was actually ahead of its time with this one, as it accurately represe
 
 As it turns out, those ads and subscriptions weren't even **close** to covering the expenses of running the servers!
 <!-- *VIS:
-- [those ads and...] ICON: 02_icon_burning_money.png | Burning cash / financial loss icon
+- [those ads and...] STK-VID: 02_stk-vid_burning_cash.mp4 | Burning cash / banknotes on fire
 - [expenses of running...] STK-IMG: 03_stk-img_server_room.jpg | Rows of server racks in a data center
 -->
 
@@ -304,6 +304,7 @@ They were only still afloat because of corporate sponsorships!
 <!-- VIS: corporate_making_deal.mp4 - Stock footage of corporate people making deals -->
 
 Yet, in 1999, Yahoo bought Geocities for 3.6 **billion** dollars in stocks.
+<!-- *VIS: SCR-IMG: yahoo_buys_geocities_cnet.png, yahoo_buys_geocities_cnet_cropped.png | https://www.cnet.com/tech/services-and-software/yahoo-buys-geocities/ | crop: headline -->
 <!-- Cite: yahoo_buys_geocities_cnet.png, yahoo_buys_geocities_cnet_cropped.png - https://www.cnet.com/tech/services-and-software/yahoo-buys-geocities/ -->
 
 <!-- VO: X -->
@@ -311,7 +312,7 @@ Yet, in 1999, Yahoo bought Geocities for 3.6 **billion** dollars in stocks.
 Wait, they're not even profitable!
 Why would anyone want to buy it?
 Surely, they checked before making an offer, right?
-<!-- *VIS: MEME: 04_meme_confused_nick_young.jpg | Confused Nick Young ("???") reaction meme -->
+<!-- *VIS: MEME: 04_meme_cereal_guy_spitting.jpg | Cereal Guy eating cereal then spitting it out meme template -->
 
 <!-- VO: Rus -->
 
@@ -319,13 +320,17 @@ Yeah, so... Geocities never really wanted to become profitable...? Sort of.
 They knew they had something corporations *really wanted*, so they just waited for a big enough offer, then sold out.
 <!-- *VIS:
 - [Geocities never really...] LOGO: geocities.png | GeoCities logo with a shrug kaomoji ¯\_(ツ)_/¯
-- [waited for a big enough offer, then sold out] LOGO: 05_logo_yahoo.png | Yahoo! (1999) logo
-- [waited for a big enough offer, then sold out] STK-IMG: 06_stk-img_money_bag.jpg | Sack of money / briefcase full of cash handed over
+- [They knew they...] TEXT: 🤤👔
+- [waited for a...] LOGO: 05_logo_yahoo.png | Yahoo! (1999) logo
+- [waited for a...] STK-IMG: 06_stk-img_money_bag.jpg | Sack of money / briefcase full of cash handed over
 -->
 
 That *something* was the *sheer volume* of users they had.
 Which, to an acquiring company, is basically synonymous to humans whose wallets shall be harvested.
-<!-- VIS: thesaurus_user_edited.png, thesaurus_user_edited_cropped.png - Inspect Element on Thesaurus.com: "User" = "Human whose wallet shall be harvested" -->
+<!-- *VIS:
+- [That something was...] STK-IMG: 07_stk-img_crowded_space_topdown.jpg | A top-down view of a densely crowded space
+- [Which, to an...] SCR-IMG: thesaurus_user_edited.png, thesaurus_user_edited_cropped.png | Inspect Element on Thesaurus.com: "User" = "Human whose wallet shall be harvested"
+-->
 
 What, did you think they bought a crippling business out of the goodness of their hearts?
 You must be new here!
@@ -335,7 +340,7 @@ You must be new here!
 -->
 
 By law, a publicly-traded company is required to answer to its shareholders.
-<!-- *VIS: SCR-IMG: 07_scr-img_sarbanes_oxley_act.jpg | https://www.dol.gov/agencies/oalj/PUBLIC/WHISTLEBLOWER/REFERENCES/STATUTES/SARBANES_OXLEY_ACT_OF_2002 | crop: document title and opening statutory header -->
+<!-- *VIS: SCR-IMG: 08_scr-img_sarbanes_oxley_act.jpg | https://www.dol.gov/agencies/oalj/PUBLIC/WHISTLEBLOWER/REFERENCES/STATUTES/SARBANES_OXLEY_ACT_OF_2002 | crop: document title and opening statutory header -->
 <!-- TEXT: Not legal advice. I'm not a lawyer; I'm not even entirely sure if it's correct enough. -->
 <!-- Cite: https://www.dol.gov/agencies/oalj/PUBLIC/WHISTLEBLOWER/REFERENCES/STATUTES/SARBANES_OXLEY_ACT_OF_2002 -->
 
@@ -343,23 +348,24 @@ By law, a publicly-traded company is required to answer to its shareholders.
 say, for example, that the CEO decided to lose money now to invest on long-term results&mdash;
 the shareholders could demand for the CEO to be replaced, because the line **must** go up.
 <!-- *VIS:
-- [If the shareholders...] STK-IMG: 08_stk-img_angry_boardroom.jpg | Shareholders / executives in a boardroom looking displeased
-- [say, for example, that the CEO...] STK-IMG: 09_stk-img_ceo_presenting.jpg | CEO in a suit pointing at a whiteboard or presentation
-- [demand for the CEO to be replaced...] EDIT: Boot / kick the CEO image off-screen
-- [because the line must go up] MEME: 10_meme_stonks.jpg | Stonks meme ("line must go up")
+- [If the shareholders...] STK-IMG: 09_stk-img_angry_boardroom.jpg | Shareholders / executives in a boardroom looking displeased
+- [say, for example...] DL-IMG: 10_dl-img_pat_gelsinger.jpg | Photo of former Intel CEO Pat Gelsinger
+- [lose money now...] SCR-IMG: 11_scr-img_pat_gelsinger_intel_plan.jpg, 11_scr-img_pat_gelsinger_intel_plan_cropped.jpg | https://www.straitstimes.com/business/intel-ceo-gelsinger-forced-out-after-board-lost-confidence-in-turnaround-plan | crop: headline on Intel turnaround plan and board pressure
+- [demand for the...] EDIT: Boot / kick the CEO image off-screen
+- [because the line...] MEME: 12_meme_stonks.jpg | Stonks meme ("line must go up")
 -->
 
 They're essentially **forced** to be soulless and driven *primarily* by profit.
 Thanks, Wall Street.
 <!-- *VIS:
-- [forced to be soulless...] STK-IMG: 11_stk-img_corporate_robot_suit.jpg | Faceless businessman in a suit holding money
-- [Thanks, Wall Street.] DL-IMG: 12_dl-img_wall_street_sign.jpg | Wall Street street sign outside the New York Stock Exchange
+- [forced to be...] STK-IMG: 13_stk-img_businessman_holding_cash.jpg | Faceless businessman in a suit holding cash
+- [Thanks, Wall Street.] DL-IMG: 14_dl-img_wall_street_sign.jpg | Wall Street street sign outside the New York Stock Exchange
 -->
 
 And since Yahoo is one such company, you **bet** their investment meant squeezing every penny out of Geocities.
 <!-- *VIS:
 - [And since Yahoo...] LOGO: 05_logo_yahoo.png | Yahoo! logo
-- [squeezing every penny...] STK-IMG: 13_stk-img_squeezing_lemon.jpg | Hand squeezing a lemon (overlay geocities.png on the lemon, coins/pennies dropping out)
+- [squeezing every penny...] STK-IMG: 15_stk-img_squeezing_lemon.jpg | Hand squeezing a lemon (overlay geocities.png on the lemon, coins/pennies dropping out)
 -->
 
 Users, felt that they've been tricked, that they've been backstabbed, and that they've been&mdash;quite possibly&mdash;bamboozled.
@@ -378,24 +384,24 @@ Angelfire, its competitor at the time, may have still been alive less than a yea
 
 Even if *they* didn't pull a Thanos on user webpages, they still expire inactive accounts~, along with the content associated with them.
 <!-- *VIS:
-- [pull a Thanos...] MEME: 14_meme_thanos_snap.gif | Thanos snapping his fingers GIF
-- [expire inactive accounts...] ICON: 15_icon_expired_account.png | User profile icon with a clock / delete cross symbol, fading into dust
+- [pull a Thanos...] MEME: 16_meme_thanos_snap.gif | Thanos snapping his fingers GIF
+- [expire inactive accounts...] ICON: 17_icon_expired_account.png | User profile icon with a clock / delete cross symbol, fading into dust
 -->
 
 And even for **active** accounts on **active** platforms, the content themselves aren't safe either.
-<!-- *VIS: ICON: 16_icon_broken_image.png | Classic broken image / missing file placeholder icon -->
+<!-- *VIS: ICON: 18_icon_broken_image.png | Classic broken image / missing file placeholder icon -->
 
 Media sites like Photobucket and Webshots ran on similar business models: burn money now, profit later&ndash; maybe-.
 <!-- *VIS:
-- [Media sites like Photobucket and Webshots...] LOGO: 17_logo_photobucket.png, 18_logo_webshots.png | Photobucket and Webshots logos
-- [burn money now, profit later– maybe-] TEXT: "Burn money now -> ??? -> Profit?"
+- [Media sites like...] LOGO: 19_logo_photobucket.png, 20_logo_webshots.png | Photobucket and Webshots logos
+- [burn money now...] TEXT: "Burn money now -> ??? -> Profit?"
 -->
 
 Most of them eventually either died or pulled some level 1 Mafia moves. <!-- tried to coerce users into paying -->
 <!-- VIS: mafia_city_lvl1_lvl100.jpg - Lvl 1, Lvl 100 Mafia meme -->
 
 So now, you'll see forum threads from 13 years ago with dead links.
-<!-- *VIS: SCR-IMG: 19_scr-img_ltt_dead_image_links.jpg | https://linustechtips.com/topic/312-count-to-1000-with-pictures/ | crop: old forum posts showing broken Photobucket/hotlinked image embeds -->
+<!-- *VIS: SCR-IMG: 21_scr-img_ltt_dead_image_links.jpg | https://linustechtips.com/topic/312-count-to-1000-with-pictures/ | crop: old forum posts showing broken Photobucket/hotlinked image embeds -->
 
 ### 3.2 - Modern-day Acquisition
 
@@ -404,13 +410,13 @@ If you think this kind of thing is a relic of the decades past, you'd be dead wr
 
 In 2018, Future PLC bought Purch, which owned many assets, including a well-trusted publication and tech forum called Anandtech.
 <!-- *VIS:
-- [In 2018, Future PLC bought Purch...] future_acquires_purch_press_release.png, future_acquires_purch_press_release_cropped.png, SCR-IMG: 20_scr-img_mediapost_future_purch.jpg | https://www.mediapost.com/publications/article/324817/future-plc-acquires-purchs-b2c-brands-b2b-divisi.html | crop: headline
-- [well-trusted publication and tech forum called Anandtech] LOGO: 21_logo_anandtech.png | AnandTech logo
+- [In 2018, Future...] SCR-IMG: future_acquires_purch_press_release.png, future_acquires_purch_press_release_cropped.png, 22_scr-img_mediapost_future_purch.jpg, 22_scr-img_mediapost_future_purch_cropped.jpg | https://www.mediapost.com/publications/article/324817/future-plc-acquires-purchs-b2c-brands-b2b-divisi.html | crop: headline
+- [well-trusted publication and...] LOGO: 23_logo_anandtech.png | AnandTech logo
 -->
 <!-- Cite: future_acquires_purch_press_release.png, future_acquires_purch_press_release_cropped.png - https://futureplc.com/news/future-to-gain-us-market-leadership-with-proposed-acquisition-of-purchs-consumer-division/ -->
 
 Then, they found out that, written media is not nearly as profitable as it once was, so they began cutting stuff.
-<!-- *VIS: SCR-IMG: 22_scr-img_arstechnica_anandtech_closes.jpg | https://arstechnica.com/gadgets/2024/08/anandtech-mainstay-of-computer-hardware-reviews-closes-after-27-years/ | crop: headline announcing AnandTech closing after 27 years -->
+<!-- *VIS: SCR-IMG: 24_scr-img_arstechnica_anandtech_closes.jpg, 24_scr-img_arstechnica_anandtech_closes_cropped.jpg | https://arstechnica.com/gadgets/2024/08/anandtech-mainstay-of-computer-hardware-reviews-closes-after-27-years/ | crop: headline announcing AnandTech closing after 27 years -->
 <!-- Cite: https://arstechnica.com/gadgets/2024/08/anandtech-mainstay-of-computer-hardware-reviews-closes-after-27-years/ -->
 
 They promised to keep the Anandtech archive indefinitely.
@@ -423,7 +429,7 @@ Too bad, that's not what we promised~!
 <!-- VIS: ¯\_(ツ)_/¯ -->
 
 Now, there's more to this exact story, but none of it really matters for our topic here.
-<!-- *VIS: STK-IMG: 23_stk-img_tossing_papers.jpg | Person tossing a stack of papers aside -->
+<!-- *VIS: STK-IMG: 25_stk-img_tossing_papers.jpg | Person tossing a stack of papers aside -->
 
 Twenty-seven years of high-quality articles about technology, was just gone!
 <!-- TEXT: 27 years -->
@@ -436,8 +442,8 @@ It's just gone?
 Yeah!
 It's just gone.
 <!-- *VIS:
-- [But what if nobody...] TEXT: "What if nobody archived it?"
-- [It's just gone? / Yeah! It's just gone.] MEME: 24_meme_confused_travolta.gif | Confused John Travolta looking around an empty room GIF
+- [But what if...] TEXT: "What if nobody archived it?"
+- [It's just gone?] MEME: 26_meme_confused_travolta.gif | Confused John Travolta looking around an empty room GIF
 -->
 
 ---
@@ -453,9 +459,9 @@ Unsustainable Capitalism.
 
 Gone overnight. Just like that.
 <!-- *VIS:
-- [Millions of users'...] geocities_user_site_ads_cropped.png | Show GeoCities user webpage
-- [Twenty-seven years...] anandtech_archive_lostweb_cropped.png | Show AnandTech articles alongside it
-- [Gone overnight. Just like that.] EDIT: Cut both to black / CRT turn-off effect
+- [Millions of users'...] SCR-IMG: geocities_user_site_ads_cropped.png | Show GeoCities user webpage
+- [Twenty-seven years...] SCR-IMG: anandtech_archive_lostweb_cropped.png | Show AnandTech articles alongside it
+- [Gone overnight. Just...] EDIT: Cut both to black / CRT turn-off effect
 -->
 
 ## 4 - Forum Wars
@@ -515,9 +521,9 @@ The platform tried to roll back many of the changes, but by then, it was already
 
 Digg went from 164 million valuation and plummeted to *just* 500 thousand... or about 20 Honda Civics.
 <!-- *VIS:
-- [Digg went from 164 million...] TEXT: "$164,000,000 -> $500,000"
-- [plummeted to just 500 thousand...] SCR-IMG: 04_scr-img_forbes_digg_500k.jpg | https://www.forbes.com/sites/jeffbercovici/2012/07/12/digg-once-worth-164-million-sold-to-betaworks-for-500k/ | crop: headline showing $164M to $500K sale
-- [or about 20 Honda Civics] DL-IMG: 05_dl-img_honda_civic.png | Photo of a Honda Civic duplicated 20 times in a grid
+- [Digg went from...] TEXT: "$164,000,000 -> $500,000"
+- [plummeted to just...] SCR-IMG: 04_scr-img_forbes_digg_500k.jpg, 04_scr-img_forbes_digg_500k_cropped.jpg | https://www.forbes.com/sites/jeffbercovici/2012/07/12/digg-once-worth-164-million-sold-to-betaworks-for-500k/ | crop: headline showing $164M to $500K sale
+- [or about 20...] DL-IMG: 05_dl-img_honda_civic.png | Transparent cutout of a silver Honda Civic duplicated 20 times in a grid
 -->
 <!-- Cite: https://www.forbes.com/sites/jeffbercovici/2012/07/12/digg-once-worth-164-million-sold-to-betaworks-for-500k/ -->
 <!-- Cite: https://automobiles.honda.com/civic-sedan -->
@@ -527,9 +533,9 @@ very... confidence inspring,
 and bought again, this time, by Kevin Rose himself and Reddit co-founder, Alexis Ohanian.
 *Actually* confidence inspiring.
 <!-- *VIS:
-- [It was since...] SCR-IMG: 06_scr-img_fastcompany_digg_buysellads.jpg | https://www.fastcompany.com/40564131/digg-was-just-bought-by-an-ad-tech-company-called-buysellads | crop: headline
+- [It was since...] SCR-IMG: 06_scr-img_fastcompany_digg_buysellads.jpg, 06_scr-img_fastcompany_digg_buysellads_cropped.jpg | https://www.fastcompany.com/40564131/digg-was-just-bought-by-an-ad-tech-company-called-buysellads | crop: headline
 - [very... confidence inspiring] TEXT: (≖_≖)
-- [and bought again...] rose_ohanian_acquire_digg_techcrunch.png, rose_ohanian_acquire_digg_techcrunch_cropped.png - https://techcrunch.com/2025/03/05/kevin-rose-and-alexis-ohanian-acquire-digg/
+- [and bought again...] SCR-IMG: rose_ohanian_acquire_digg_techcrunch.png, rose_ohanian_acquire_digg_techcrunch_cropped.png | https://techcrunch.com/2025/03/05/kevin-rose-and-alexis-ohanian-acquire-digg/ | crop: headline
 - [Actually confidence inspiring] TEXT: ദ്ദി( • ᴗ < )
 -->
 
@@ -706,9 +712,10 @@ Of course, many just obtained it through... *alternative means*.
 
 There were also *massive* security issues, and it performed so poorly that Steve Jobs himself published an article explaining why Apple doesn't allow Flash on their devices.
 <!-- *VIS:
-- [There were also massive security issues] ICON: 04_icon_security_warning.png | Security alert / unlocked padlock warning icon
-- [and it performed so poorly] ICON: 05_icon_loading_spinner.png | Lagging buffering wheel / high CPU usage icon
-- [Steve Jobs himself published an article...] DL-IMG: 06_dl-img_steve_jobs.jpg | Photo of Steve Jobs, followed by steve_jobs_letter_flash_abcnews.png, steve_jobs_letter_flash_abcnews_cropped.png
+- [There were also...] ICON: 04_icon_security_warning.png | Security alert warning shield icon
+- [and it performed...] ICON: 05_icon_loading_spinner.png | Lagging buffering wheel / high CPU usage icon
+- [Steve Jobs himself...] DL-IMG: 06_dl-img_steve_jobs.jpg | Photo of Steve Jobs
+- [published an article...] SCR-IMG: steve_jobs_letter_flash_abcnews.png, steve_jobs_letter_flash_abcnews_cropped.png | https://abcnews.com/Technology/apples-steve-jobs-posts-public-letter-adobe-flash/story?id=10508997 | crop: headline
 -->
 <!-- Cite: steve_jobs_letter_flash_abcnews.png, steve_jobs_letter_flash_abcnews_cropped.png - https://abcnews.com/Technology/apples-steve-jobs-posts-public-letter-adobe-flash/story?id=10508997 -->
 
@@ -753,7 +760,11 @@ Having understood the importance of it, a documentary named ReBoot ReWind was la
 They *probably* didn't expect that this whole thing would become a larger undertaking, however,<!-- next VIS starts after this line -->
 when they found out that the original master tapes were still with Mainframe Studios,
 who&mdash;might I add&mdash;granted them access with *zero* licensing cost.
-<!-- *VIS: mainframe_studios.png, d1_tapes.jpg, stock_shelf.jpg, STK-IMG: 11_stk-img_standing_guy.jpg - Stock image of a guy. Overlay the face with Mainframe's logo. Place the D-1 tapes on stock image shelves (it doesnt have to look natural at all) -->
+<!-- *VIS:
+- [when they found...] DL-IMG: d1_tapes.jpg | D-1 master tapes
+- [still with Mainframe...] STK-IMG: 11_stk-img_standing_guy.jpg, stock_shelf.jpg | Stock image of a standing guy with Mainframe logo overlaid and D-1 tapes placed on shelf
+- [Mainframe Studios...] LOGO: mainframe_studios.png | Mainframe Studios logo overlaid on guy's face
+-->
 
 This meant they won't have to rely on low quality copies that they did still have.
 <!-- VIS: reboot_clip_3_low_quality.mkv - A 4-second screen recording of this video https://www.youtube.com/watch?v=fuEJWmxWkKw -->
@@ -767,16 +778,18 @@ If they want that original captured, they're gonna have to move fast?, and they'
 Mainframe recommended that they get the same Bosch machines that the tapes were written with, to maximize their success,
 and because those machines are, themselves, decaying&mdash;not to mention, are niche, heavy, and are as large as an oven&mdash;you'd be hard-pressed to find one for cheap!
 <!-- *VIS:
-- [Mainframe recommended...] mainframe_studios.png, 11_stk-img_standing_guy.jpg, bosch_bts_dcr300.jpg, bosch_bts_dcr500.jpg, sony_d1_vtr.jpg - The same guy stock image + logo from earlier, with text "Use these". Beside him are Bosch BTS DCR-300 and DCR-500.
-- [Decaying--not to mention...] smoke_green_screen.mp4 - The machines are smoking.
-- [You'd be hard-pressed...] ICON: 12_icon_expensive_price_tag.png | Comically large $$$ price tag icon slapped onto the Bosch machines
+- [Mainframe recommended...] LOGO: mainframe_studios.png | Mainframe Studios logo overlaid on guy with text "Use these"
+- [Mainframe recommended...] STK-IMG: 11_stk-img_standing_guy.jpg | Same standing guy stock image from earlier
+- [Mainframe recommended...] DL-IMG: bosch_bts_dcr300.jpg, bosch_bts_dcr500.jpg, sony_d1_vtr.jpg | Bosch BTS DCR-300, DCR-500, and Sony D-1 VTR machines beside him
+- [Decaying--not to mention...] DL-VID: smoke_green_screen.mp4 | Smoke effect over the machines
+- [You'd be hard-pressed...] ICON: 12_icon_expensive_price_tag.png | Comically large $ price tag icon slapped onto the Bosch machines
 -->
 <!-- SFX: Play Minecraft anvil sound on [heavy] -->
 
 But they bought 3 of them anyway from some guy in Germany, and shipped them *all the way* to Canada.
 Cus what're they gonna do, *not* get the originals?
 <!-- VIS: bosch_bts_dcr300.jpg, bosch_bts_dcr500.jpg, global_map.png - Bosch BTS DCR-300 & DCR-500 in Germany, flown to Vancouver, Canada. -->
-<!-- *VIS: YT: 13_yt_ltt_reboot_d1_machines.mkv | https://www.youtube.com/watch?v=GlkJFOw-99U | Bosch D-1 machines arriving from Germany -->
+<!-- *VIS: YT: 13_yt_ltt_reboot_d1_machines.mkv | https://www.youtube.com/watch?v=GlkJFOw-99U | 4:56-5:06 -->
 
 Surprise-surprise, it didn't work.
 They got help from a vertically-challenged Canadian in sourcing parts and manuals, then got a specialist to repair and operate the machines.
@@ -857,8 +870,8 @@ One such attempt was the *Unofficial* Apple Archive.
 It was a **trove** of Apple ads, keynotes, and TV commercials, across many decades,
 which of course includes all the great things they did, and the not-so-good.
 <!-- *VIS:
-- [trove of Apple ads, keynotes, and TV commercials...] DL-IMG: 02_dl-img_apple_1984_commercial.jpg, 03_dl-img_steve_jobs_iphone_keynote_2007.jpg | Stills from Apple's iconic 1984 commercial and 2007 iPhone keynote
-- [and the not-so-good] SCR-IMG: 04_scr-img_apple_antennagate_wikipedia.jpg | https://en.wikipedia.org/wiki/IPhone_4#Antenna | crop: Antennagate section ("You're holding it wrong")
+- [trove of Apple...] DL-IMG: 02_dl-img_apple_1984_commercial.jpg, 03_dl-img_steve_jobs_iphone_keynote_2007.jpg | Stills from Apple's iconic 1984 commercial and 2007 iPhone keynote
+- [and the not-so-good] SCR-IMG: 04_scr-img_apple_antennagate_wikipedia.jpg, 04_scr-img_apple_antennagate_wikipedia_cropped.jpg | https://en.wikipedia.org/wiki/IPhone_4#Antenna | crop: Antennagate section ("You're holding it wrong")
 -->
 
 It's gone-.
@@ -936,7 +949,7 @@ They're exercising their right to control their platforms as they see fit!
 <!-- VIS: apple.png - Apple logo -->
 
 It's not like they promised that they'll keep it around&ndash; as far as I know.
-<!-- *VIS: SCR-IMG: 07_scr-img_apple_terms_of_service.jpg | https://www.apple.com/legal/internet-services/terms/site.html | crop: clause stating Apple reserves the right to modify or discontinue site features without notice -->
+<!-- *VIS: SCR-IMG: 07_scr-img_apple_terms_of_service.jpg, 07_scr-img_apple_terms_of_service_cropped.jpg | https://www.apple.com/legal/internet-services/terms/site.html | crop: clause stating Apple reserves the right to modify or discontinue site features without notice -->
 
 But just because it's legal, doesn't mean we have to like it.
 <!-- VIS: (¬_¬) -->
@@ -981,9 +994,9 @@ so all I had were Flash games and whatever malware my sister copied over from th
 A decade or so later, if I wanted to play those games again, and had those emulators not existed,
 those experiences would just be long gone, like someone whose voice you don't even remember anymore.
 <!-- *VIS:
-- [if I wanted to play those games again...] adobe_flash_broken.png | Show broken Flash plugin screen
-- [had those emulators not existed] 08_logo_ruffle.png, 09_logo_flashpoint.png | Fade out Ruffle and Flashpoint logos
-- [like someone whose voice you don't even remember anymore] STK-VID: 01_stk-vid_fading_old_photograph.mp4 | Nostalgic slow-motion shot of dust motes or a blurred silhouette walking away
+- [if I wanted...] SCR-IMG: adobe_flash_broken.png | Show broken Flash plugin screen
+- [had those emulators...] LOGO: 08_logo_ruffle.png, 09_logo_flashpoint.png | Fade out Ruffle and Flashpoint logos
+- [like someone whose...] STK-VID: 01_stk-vid_fading_old_photograph.mp4 | Nostalgic slow-motion shot of warm dust motes floating in light
 -->
 
 Even putting personal attachment aside, someone's old Macbook could still function as a home server.
