@@ -906,27 +906,9 @@ URL: <https://pixabay.com/photos/image-10134495/>
 
 ---
 
-Source: Businessman writing a success plan on a whiteboard with idea concept\
-Provider: Pixabay\
-URL: <https://pixabay.com/photos/business-plan-success-successful-3683769/>
-
----
-
-Source: Robot businessman technology\
-Provider: Pixabay\
-URL: <https://pixabay.com/photos/robot-businessman-technology-3609533/>
-
----
-
 Source: Lemon Fruit Squeeze Hand Citrus\
 Provider: Pixabay\
 URL: <https://pixabay.com/photos/lemon-fruit-squeeze-hand-citrus-6346052/>
-
----
-
-Source: Tossing Papers\
-Provider: Pixabay\
-URL: <https://pixabay.com/images/search/tossing%20papers/>
 
 ---
 
@@ -954,14 +936,206 @@ URL: <https://pixabay.com/photos/fist-power-protest-strength-anger-5616129/>
 
 ---
 
-Source: Politician with microphone on stage photo\
-Provider: Pixabay\
-URL: <https://www.pixabay.com/photos/politics-gop-point-flag-usa-2679002/>
-
----
-
 Source: Majestic Tall Ship Sailing on the Open Sea\
 Provider: Pexels\
 URL: <https://www.pexels.com/photo/majestic-tall-ship-sailing-on-the-open-sea-33183533/>
+
+---
+
+Source: File:Yahoo! (2009-2013).svg - Wikimedia Commons\
+Provider: Wikimedia Commons\
+URL: <https://commons.wikimedia.org/wiki/File:Yahoo!_(2009-2013).svg>
+
+---
+
+Source: File:Photobucket Logo.svg - Wikimedia Commons\
+Provider: Wikimedia Commons\
+URL: <https://commons.wikimedia.org/wiki/File:Photobucket_Logo.svg>
+
+---
+
+Source: File:Webshots logo (January 2014).png - Wikipedia\
+Provider: Wikipedia\
+URL: <https://en.wikipedia.org/wiki/File:Webshots_logo_(January_2014).png>
+
+---
+
+Source: File:AnandTech logo.png - Wikipedia\
+Provider: Wikipedia\
+URL: <https://en.wikipedia.org/wiki/File:AnandTech_logo.png>
+
+---
+
+Source: File:Samsung Logo.svg - Wikimedia Commons\
+Provider: Wikimedia Commons\
+URL: <https://commons.wikimedia.org/wiki/File:Samsung_Logo.svg>
+
+---
+
+Source: File:Disney wordmark.svg - Wikimedia Commons\
+Provider: Wikimedia Commons\
+URL: <https://commons.wikimedia.org/wiki/File:Disney_wordmark.svg>
+
+---
+
+Source: File:Open Source Initiative keyhole.svg - Wikimedia Commons\
+Provider: Wikimedia Commons\
+URL: <https://commons.wikimedia.org/wiki/File:Open_Source_Initiative_keyhole.svg>
+
+---
+
+Source: File:Pat Gelsinger December 2025 (cropped).jpg - Wikimedia Commons\
+Provider: Wikimedia Commons\
+URL: <https://commons.wikimedia.org/wiki/File:Pat_Gelsinger_December_2025_(cropped).jpg>
+
+---
+
+Source: File:Ad apple 1984.jpg - Wikipedia\
+Provider: Wikipedia\
+URL: <https://en.wikipedia.org/wiki/File:Ad_apple_1984.jpg>
+
+---
+
+Source: File:USB-C port of iPhone 15 - 1.jpg - Wikimedia Commons\
+Provider: Kyu3 / Wikimedia Commons\
+URL: <https://commons.wikimedia.org/wiki/File:USB-C_port_of_iPhone_15_-_1.jpg>
+
+---
+
+Source: File:USB-C port of iPhone 15 Pro - 1.jpg - Wikimedia Commons\
+Provider: Kyu3 / Wikimedia Commons\
+URL: <https://commons.wikimedia.org/wiki/File:USB-C_port_of_iPhone_15_Pro_-_1.jpg>
+
+---
+
+Source: Money Moneybag Euro Coins\
+Provider: Pixabay\
+URL: <https://pixabay.com/photos/money-moneybag-euro-coins-2156131/>
+
+---
+
+Source: Large crowd in city square from above\
+Provider: Pixabay\
+URL: <https://pixabay.com/photos/people-crowds-collection-group-ulm-592734/>
+
+---
+
+Source: Businessman with US dollars\
+Provider: Pixabay\
+URL: <https://pixabay.com/photos/businessman-kaufmann-money-dollar-3950117/>
+
+---
+
+Source: Data center server racks with active equipment\
+Provider: Pexels\
+URL: <https://www.pexels.com/photo/data-center-server-racks-with-active-equipment-37730212/>
+
+---
+
+Source: Russian Ruble Banknote Fire Bills\
+Provider: Pixabay\
+URL: <https://pixabay.com/videos/money-rubles-fire-bills-russia-4859/>
+
+---
+
+Source: Calendar Page-Turn Flip Animation\
+Provider: Pixabay\
+URL: <https://pixabay.com/videos/calendar-page-turn-flip-animation-370535/>
+
+---
+
+Source: Abstract Bokeh Particle Sparkle\
+Provider: Pixabay\
+URL: <https://pixabay.com/videos/abstract-bokeh-particle-sparkle-199558/>
+
+---
+
+Source: Icons8 Color Icons (Warning Shield, Price Tag USD, Remove User, Broken Image, News, Megaphone, Money Bag, Combo Chart, Loading)\
+Provider: Icons8\
+URL: <https://icons8.com/icons/set/color>
+
+---
+
+Source: Transparent Silver Honda Civic Sedan Cutout\
+Provider: PNGimg\
+URL: <https://pngimg.com/image/10334>
+
+---
+
+Source: Intel CEO Gelsinger forced out after board lost confidence in turnaround plan - The Straits Times\
+Provider: The Straits Times\
+URL: <https://www.straitstimes.com/business/intel-ceo-gelsinger-forced-out-after-board-lost-confidence-in-turnaround-plan>
+
+---
+
+Source: Future PLC Acquires Purch's B2C Brands - MediaPost (via Wayback Machine)\
+Provider: MediaPost / Internet Archive\
+URL: <https://www.mediapost.com/publications/article/324817/future-plc-acquires-purchs-b2c-brands-b2b-divisi.html>
+
+---
+
+Source: AnandTech, mainstay of computer hardware reviews, closes after 27 years - Ars Technica (via Wayback Machine)\
+Provider: Ars Technica / Internet Archive\
+URL: <https://arstechnica.com/gadgets/2024/08/anandtech-mainstay-of-computer-hardware-reviews-closes-after-27-years/>
+
+---
+
+Source: Digg, Once Worth $164 Million, Sold to Betaworks for $500K - Forbes (via Wayback Machine)\
+Provider: Forbes / Internet Archive\
+URL: <https://www.forbes.com/sites/jeffbercovici/2012/07/12/digg-once-worth-164-million-sold-to-betaworks-for-500k/>
+
+---
+
+Source: Digg Was Just Bought By An Ad-Tech Company Called BuySellAds - Fast Company (via Wayback Machine)\
+Provider: Fast Company / Internet Archive\
+URL: <https://www.fastcompany.com/40564131/digg-was-just-bought-by-an-ad-tech-company-called-buysellads>
+
+---
+
+Source: Reddit downplays risks of developer backlash, decentralized social media in its IPO filing - TechCrunch\
+Provider: TechCrunch\
+URL: <https://techcrunch.com/2024/02/23/reddit-downplays-risks-of-developer-backlash-decentralized-social-media-in-its-ipo-filing/>
+
+---
+
+Source: The Unofficial Apple Archive loses most of its videos after DMCA takedowns - 9to5Mac\
+Provider: 9to5Mac\
+URL: <https://9to5mac.com/2020/01/27/the-unofficial-apple-archive/>
+
+---
+
+Source: iPhone 4 (Antenna) - Wikipedia\
+Provider: Wikipedia\
+URL: <https://en.wikipedia.org/wiki/IPhone_4#Antenna>
+
+---
+
+Source: Apple Website Terms of Use\
+Provider: Apple Inc.\
+URL: <https://www.apple.com/legal/internet-services/terms/site.html>
+
+---
+
+Source: Donate to the Internet Archive\
+Provider: Internet Archive\
+URL: <https://archive.org/donate>
+
+---
+
+Source: Ruffle Flash Player Emulator\
+Provider: Ruffle\
+URL: <https://ruffle.rs/>
+
+---
+
+Source: This Was Almost Lost to History\
+Provider: Linus Tech Tips\
+URL: <https://www.youtube.com/watch?v=GlkJFOw-99U>
+
+---
+
+Source: Speed typing with dvorak\
+Provider: Enteryourname0000 / Wikimedia Commons (CC0)\
+URL: <https://commons.wikimedia.org/wiki/File:Speed_typing_with_dvorak.webm>
 
 ---
