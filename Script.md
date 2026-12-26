@@ -291,7 +291,10 @@ Among the biggest dot-coms at the time was Geocities which had a freemium model.
 
 Sites was made with a free account were inundated with ads.
 Geocities was actually ahead of its time with this one, as it accurately represented the modern internet.
-<!-- VIS: geocities_user_site_ads.png, geocities_user_site_ads_cropped.png - Geocities site littered with ads -->
+<!-- VIS:
+- [Sites was made...] SCR-IMG: geocities_user_site_ads.png, geocities_user_site_ads_cropped.png - Geocities site littered with ads (REDO: It should be a USER-MADE site with ads.)
+- [Geocities was actually...] SCR-IMG: modern site famous for having way too many ads
+-->
 <!-- TEXT: /s -->
 
 As it turns out, those ads and subscriptions weren't even **close** to covering the expenses of running the servers!
@@ -384,8 +387,9 @@ Angelfire, its competitor at the time, may have still been alive less than a yea
 
 Even if *they* didn't pull a Thanos on user webpages, they still expire inactive accounts~, along with the content associated with them.
 <!-- *VIS:
-- [pull a Thanos...] MEME: 16_meme_thanos_snap.gif | Thanos snapping his fingers GIF
+- [pull a Thanos...] MEME: 16_meme_thanos_snap.gif | Thanos snapping his fingers GIF (REDO: Too short; is not the popular Thanos GIF meme)
 - [expire inactive accounts...] ICON: 17_icon_expired_account.png | User profile icon with a clock / delete cross symbol, fading into dust
+- [along with the...] ICON: 18_icon_broken_image.png
 -->
 
 And even for **active** accounts on **active** platforms, the content themselves aren't safe either.
@@ -398,7 +402,10 @@ Media sites like Photobucket and Webshots ran on similar business models: burn m
 -->
 
 Most of them eventually either died or pulled some level 1 Mafia moves. <!-- tried to coerce users into paying -->
-<!-- VIS: mafia_city_lvl1_lvl100.jpg - Lvl 1, Lvl 100 Mafia meme -->
+<!-- VIS:
+- [Most of them...] dead emoji (custom sticker?) png
+- [or pulled some...] mafia_city_lvl1_lvl100.jpg - Lvl 1, Lvl 100 Mafia meme (REDO: Replace with a video clip of the meme itself)
+-->
 
 So now, you'll see forum threads from 13 years ago with dead links.
 <!-- *VIS: SCR-IMG: 21_scr-img_ltt_dead_image_links.jpg | https://linustechtips.com/topic/312-count-to-1000-with-pictures/ | crop: old forum posts showing broken Photobucket/hotlinked image embeds -->
@@ -406,7 +413,7 @@ So now, you'll see forum threads from 13 years ago with dead links.
 ### 3.2 - Modern-day Acquisition
 
 If you think this kind of thing is a relic of the decades past, you'd be dead wrong.
-<!-- VIS: ヽ(°〇°)ﾉ -->
+<!-- VIS -->
 
 In 2018, Future PLC bought Purch, which owned many assets, including a well-trusted publication and tech forum called Anandtech.
 <!-- *VIS:
